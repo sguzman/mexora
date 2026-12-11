@@ -362,5 +362,117 @@
     "kind": "organization_channel",
     "accessed_on": "2026-12-11",
     "note": "Organization channel announces collaboration with Nexis Oaxaca; partner event directory lists September 17 2026 collaboration."
+  },
+  {
+    "id": "s-python-cdmx-alliances",
+    "url": "https://pythoncdmx.org/comunidad/alianzas",
+    "kind": "organization_or_event_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Official alliance directory identifies 12 community partners, including PyTalavera, Sudo FCiencias and Fedora México."
+  },
+  {
+    "id": "s-python-cdmx-events",
+    "url": "https://www.meetup.com/python-mexico/",
+    "kind": "organization_or_event_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Group event archive lists September 19 2026 anniversary gathering in CDMX."
+  },
+  {
+    "id": "s-pyday-2026",
+    "url": "https://pyday.mx/",
+    "kind": "organization_or_event_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Conference website lists PyTalavera and October 3 Puebla edition."
+  },
+  {
+    "id": "s-pleblab-posadev",
+    "url": "https://es.linkedin.com/posts/posadev_posadev2026-pleblab-bitcoin-activity-7531085332268720129-KRC4",
+    "kind": "organization_or_event_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Posadev organizer identifies Austin-based PlebLab as allied participant."
+  },
+  {
+    "id": "s-pleblab-archive",
+    "url": "https://pleblab.substack.com/archive",
+    "kind": "organization_or_event_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Organization archive advertises Hackalajara 2.0 and Startup Day in Guadalajara."
+  },
+  {
+    "id": "s-sudo-posadev",
+    "url": "https://es.linkedin.com/posts/posadev_posadev2026-sudofciencias-techcommunity-activity-7531824632732033025-mKhR",
+    "kind": "organization_or_event_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Organizer identifies origin at UNAM Faculty of Sciences and education mission."
+  },
+  {
+    "id": "s-guayaba-playas",
+    "url": "https://www.linkedin.com/company/guayaba-devs",
+    "kind": "organization_or_event_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Group channel reproduces Playas on Tech anniversary alliance announcement naming Guayaba Devs."
+  },
+  {
+    "id": "s-upiita-cloud-collaboration",
+    "url": "https://es.linkedin.com/pulse/entusiasmo-y-conocimiento-en-la-10ma-reuni%C3%B3n-de-cloud-native-cdmx-o2edc",
+    "kind": "organization_or_event_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Event account names Open Source UPIITA and CHIDAS TECH participants in Cloud Native CDMX meeting."
+  },
+  {
+    "id": "s-open-source-upiita",
+    "url": "https://os.upiita.ipn.mx/que-es-open-source-upiita/",
+    "kind": "organization_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Official institutional site describes student community and mission."
+  },
+  {
+    "id": "s-playas-on-tech",
+    "url": "https://playasontech.com/aniversario/",
+    "kind": "organization_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Official seventh anniversary recap documents July 18 2026 Manzanillo meetup."
+  },
+  {
+    "id": "s-pleblab",
+    "url": "https://www.pleblab.dev/",
+    "kind": "organization_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Official site describes mission and Austin base; Mexican event connection separately sourced."
+  },
+  {
+    "id": "s-proyecto-ada",
+    "url": "https://www.linkedin.com/company/proyecto-ada",
+    "kind": "organization_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Organization channel describes May 2026 workshop at ISENCO and Playas on Tech anniversary alliance; location is documented activity, not headquarters."
+  },
+  {
+    "id": "s-pytalavera",
+    "url": "https://mx.linkedin.com/company/pytalavera",
+    "kind": "organization_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Organization profile describes local mission and PyDay 2026 workshop activity."
+  },
+  {
+    "id": "s-python-cdmx",
+    "url": "https://www.pythoncdmx.org/about/",
+    "kind": "organization_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Official about page identifies location and mission; recent activity separately sourced."
+  },
+  {
+    "id": "s-rainbow-tech-mx",
+    "url": "https://xitter.gq/posadev",
+    "kind": "secondary_archive",
+    "accessed_on": "2026-12-11",
+    "note": "Archived Posadev announcement describes group mission; independent group channel and geography not verified."
+  },
+  {
+    "id": "s-sudo-fciencias",
+    "url": "https://linktr.ee/Sudo_FCiencias",
+    "kind": "organization_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Group-controlled link directory lists workshops and September 2026 events; UNAM affiliation separately corroborated."
   }
 ]

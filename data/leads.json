@@ -297,8 +297,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "open-source-upiita"
   },
   {
     "id": "posadev-playas-on-tech",
@@ -307,8 +307,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "playas-on-tech"
   },
   {
     "id": "posadev-pleblab",
@@ -317,8 +317,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "pleblab"
   },
   {
     "id": "posadev-proyecto-ada",
@@ -327,8 +327,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "proyecto-ada"
   },
   {
     "id": "posadev-pytalavera",
@@ -337,8 +337,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "pytalavera"
   },
   {
     "id": "posadev-pythoncdmx",
@@ -347,8 +347,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "python-cdmx"
   },
   {
     "id": "posadev-rainbowtechmx",
@@ -357,8 +357,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "rainbow-tech-mx"
   },
   {
     "id": "posadev-sudo-fciencias",
@@ -367,8 +367,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "sudo-fciencias"
   },
   {
     "id": "posadev-techquiero",

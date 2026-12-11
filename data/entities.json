@@ -1264,5 +1264,361 @@
         "note": "Official collaboration directory names eight communities, two events and three educational institutions."
       }
     ]
+  },
+  {
+    "id": "open-source-upiita",
+    "name": "Open Source UPIITA-IPN",
+    "kind": "community",
+    "description": "Student community at UPIITA-IPN promoting free and open-source software.",
+    "topics": [
+      "open source",
+      "software education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Ciudad de México",
+        "city": "Ciudad de México",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Community service area"
+      }
+    ],
+    "website": "https://os.upiita.ipn.mx/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-open-source-upiita",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Official institutional site describes student community and mission."
+      }
+    ]
+  },
+  {
+    "id": "playas-on-tech",
+    "name": "Playas on Tech",
+    "kind": "community",
+    "description": "Pacific-coast technology community organizing meetups in Manzanillo.",
+    "topics": [
+      "software",
+      "technology networking"
+    ],
+    "scope": "local",
+    "status": "active",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Colima",
+        "city": "Manzanillo",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Community service area"
+      }
+    ],
+    "website": "https://playasontech.com/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-playas-on-tech",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website",
+          "status"
+        ],
+        "note": "Official seventh anniversary recap documents July 18 2026 Manzanillo meetup."
+      }
+    ]
+  },
+  {
+    "id": "pleblab",
+    "name": "PlebLab",
+    "kind": "makerspace",
+    "description": "Austin-based open-source hardware and software hackerspace and community accelerator with Mexican event involvement.",
+    "topics": [
+      "Bitcoin",
+      "open source",
+      "hardware"
+    ],
+    "scope": "international",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Documented event activity, not headquarters; organization based in Austin, Texas"
+      }
+    ],
+    "website": "https://www.pleblab.dev/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-pleblab",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Official site describes mission and Austin base; Mexican event connection separately sourced."
+      },
+      {
+        "source_id": "s-pleblab-posadev",
+        "fields": [
+          "description"
+        ],
+        "note": "Posadev organizer identifies Austin-based PlebLab as allied participant."
+      },
+      {
+        "source_id": "s-pleblab-archive",
+        "fields": [
+          "locations"
+        ],
+        "note": "Organization archive advertises Hackalajara 2.0 and Startup Day in Guadalajara."
+      }
+    ]
+  },
+  {
+    "id": "proyecto-ada",
+    "name": "Proyecto Ada",
+    "kind": "community",
+    "description": "Educational initiative promoting women's participation in technology and STEM.",
+    "topics": [
+      "technology education",
+      "STEM"
+    ],
+    "scope": "unknown",
+    "status": "active",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Colima",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Documented event activity, not headquarters"
+      }
+    ],
+    "website": "https://www.linkedin.com/company/proyecto-ada",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-proyecto-ada",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website",
+          "status"
+        ],
+        "note": "Organization channel describes May 2026 workshop at ISENCO and Playas on Tech anniversary alliance; location is documented activity, not headquarters."
+      }
+    ]
+  },
+  {
+    "id": "pytalavera",
+    "name": "PyTalavera",
+    "kind": "community",
+    "description": "Python community in Puebla supporting learning and technical exchange.",
+    "topics": [
+      "Python",
+      "software education"
+    ],
+    "scope": "local",
+    "status": "active",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Puebla",
+        "city": "Puebla",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Community service area"
+      }
+    ],
+    "website": "https://mx.linkedin.com/company/pytalavera",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-pytalavera",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website",
+          "status"
+        ],
+        "note": "Organization profile describes local mission and PyDay 2026 workshop activity."
+      },
+      {
+        "source_id": "s-pyday-2026",
+        "fields": [
+          "locations",
+          "status"
+        ],
+        "note": "Conference website lists PyTalavera and October 3 Puebla edition."
+      }
+    ]
+  },
+  {
+    "id": "python-cdmx",
+    "name": "Python CDMX",
+    "kind": "community",
+    "description": "Mexico City Python community organizing knowledge-sharing meetings and collaborations.",
+    "topics": [
+      "Python",
+      "software development"
+    ],
+    "scope": "local",
+    "status": "active",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Ciudad de México",
+        "city": "Ciudad de México",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Community service area"
+      }
+    ],
+    "website": "https://www.pythoncdmx.org/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-python-cdmx",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Official about page identifies location and mission; recent activity separately sourced."
+      },
+      {
+        "source_id": "s-python-cdmx-events",
+        "fields": [
+          "status"
+        ],
+        "note": "Group event archive lists September 19 2026 anniversary gathering in CDMX."
+      }
+    ]
+  },
+  {
+    "id": "rainbow-tech-mx",
+    "name": "RainbowTechMX",
+    "kind": "community",
+    "description": "Technology community supporting networking and experience sharing among LGBT+ technology professionals.",
+    "topics": [
+      "technology networking",
+      "inclusion"
+    ],
+    "scope": "unknown",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-rainbow-tech-mx",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics"
+        ],
+        "note": "Archived Posadev announcement describes group mission; independent group channel and geography not verified."
+      }
+    ]
+  },
+  {
+    "id": "sudo-fciencias",
+    "name": "Sudo FCiencias",
+    "kind": "community",
+    "description": "Student technology community associated with UNAM Faculty of Sciences, offering accessible technical learning.",
+    "topics": [
+      "Linux",
+      "cloud",
+      "software education"
+    ],
+    "scope": "local",
+    "status": "active",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Ciudad de México",
+        "city": "Ciudad de México",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Community service area"
+      }
+    ],
+    "website": "https://linktr.ee/Sudo_FCiencias",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-sudo-fciencias",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website",
+          "status"
+        ],
+        "note": "Group-controlled link directory lists workshops and September 2026 events; UNAM affiliation separately corroborated."
+      },
+      {
+        "source_id": "s-sudo-posadev",
+        "fields": [
+          "description",
+          "locations"
+        ],
+        "note": "Organizer identifies origin at UNAM Faculty of Sciences and education mission."
+      },
+      {
+        "source_id": "s-python-cdmx-alliances",
+        "fields": [
+          "locations"
+        ],
+        "note": "Official alliance directory identifies 12 community partners, including PyTalavera, Sudo FCiencias and Fedora México."
+      }
+    ]
   }
 ]
