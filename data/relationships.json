@@ -2644,5 +2644,95 @@
         "note": "CIBNOR official history identifies park as its strategic project located on its grounds."
       }
     ]
+  },
+  {
+    "id": "aditech-chiapas-partnered_with-cluster-ti-chiapas",
+    "from_id": "aditech-chiapas",
+    "to_id": "cluster-ti-chiapas",
+    "kind": "partnered_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-aditech-cluster-agreement",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Documented agreement April 2025; current validity not independently established."
+      }
+    ]
+  },
+  {
+    "id": "red-ecos-associated_with-sectei-cdmx",
+    "from_id": "red-ecos",
+    "to_id": "sectei-cdmx",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ecos-industrial",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official ministry working group site."
+      }
+    ]
+  },
+  {
+    "id": "cdit-vallejo-associated_with-red-ecos",
+    "from_id": "cdit-vallejo",
+    "to_id": "red-ecos",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ecos-smart-city",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Working group documents projects at Vallejo-i; no governance inference."
+      }
+    ]
+  },
+  {
+    "id": "seic-coahuila-part_of-coecyt-coahuila",
+    "from_id": "seic-coahuila",
+    "to_id": "coecyt-coahuila",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-seic-coahuila",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official system identifies COECYT as establishing institution."
+      }
+    ]
+  },
+  {
+    "id": "ciac-member_of-redcam",
+    "from_id": "ciac",
+    "to_id": "redcam",
+    "kind": "member_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redcam-ciac",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed in current national network directory."
+      }
+    ]
   }
 ]

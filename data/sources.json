@@ -1951,5 +1951,180 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-11",
     "note": "State investment portal identifies research infrastructure and strategic industries."
+  },
+  {
+    "id": "s-aditech-chiapas",
+    "url": "https://aditech.chiapas.gob.mx/nota/congreso-estado-oficializa-creacion-agencia-digital-tecnologica-estado",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State agency created by decree 174 published January 10, 2025, which abolished the former ICTI."
+  },
+  {
+    "id": "s-cluster-ti-chiapas",
+    "url": "https://clustertichiapas.com/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "IT industry cluster documenting agreements with technology institutes in Tuxtla Gutiérrez and Tapachula."
+  },
+  {
+    "id": "s-gdg-tapachula",
+    "url": "https://gdg.community.dev/gdg-tapachula-chiapas/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Local developer community organizing technology and learning events."
+  },
+  {
+    "id": "s-i2c-chihuahua",
+    "url": "https://i2c.com.mx/nosotros/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State-focused institute promoting scientific and technological capabilities through research, development and innovation projects."
+  },
+  {
+    "id": "s-chihuahua-it-cluster",
+    "url": "https://mx.linkedin.com/company/chihuahuait",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "IT industry cluster promoting collaboration with academia and government."
+  },
+  {
+    "id": "s-ciia-chihuahua",
+    "url": "https://www.ciia-chih.mx/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Industrial innovation center at Instituto Tecnológico de Chihuahua II supporting aerospace talent, product development and competitiveness."
+  },
+  {
+    "id": "s-coder-juarez",
+    "url": "https://coderjuarez.org/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Multisector regional development platform connecting business, academia, government and civil society."
+  },
+  {
+    "id": "s-sectei-cdmx",
+    "url": "https://www.sectei.cdmx.gob.mx/dependencia/acerca-de",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Mexico City ministry responsible for education, science, technology and innovation."
+  },
+  {
+    "id": "s-red-ecos",
+    "url": "https://redecos.cdmx.gob.mx/web/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Institutional network with working groups for industrial innovation, technology transfer, smart cities and nanotechnology."
+  },
+  {
+    "id": "s-cdit-vallejo",
+    "url": "https://gobierno.cdmx.gob.mx/acciones/vallejo-i/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Public industrial innovation project connecting data infrastructure, businesses and academic institutions in Vallejo."
+  },
+  {
+    "id": "s-coecyt-coahuila",
+    "url": "https://coecytcoahuila.gob.mx/quienes-somos/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Decentralized state public body supporting science, technology and innovation."
+  },
+  {
+    "id": "s-seic-coahuila",
+    "url": "https://www.redlab.seicytcoahuila.gob.mx/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State scientific infrastructure search system established through COECYT."
+  },
+  {
+    "id": "s-ciac",
+    "url": "https://ciac.mx/nosotros/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Automotive industry cluster supporting regional industrial coordination and competitiveness."
+  },
+  {
+    "id": "s-cluster-automotriz-laguna",
+    "url": "https://criccoahuila.com/cal/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Cross-state automotive cluster originating in Torreón, supporting collaboration across the Coahuila–Durango Laguna region."
+  },
+  {
+    "id": "s-aditech-cluster-agreement",
+    "url": "https://aditech.chiapas.gob.mx/nota/aditech-cluster-cti-chiapas-unen-fuerzas-impulsar-desarrollo-tecnologico",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "April 1, 2025 state announcement describes joint training, certification and technology transfer commitments."
+  },
+  {
+    "id": "s-icti-legacy-directory",
+    "url": "https://www.sistemas.chiapas.gob.mx/PortalTransparencia/PortalSO/RedesSocialesGob?idSO=9",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Legacy government directory still lists abolished ICTI; not evidence of continued operations."
+  },
+  {
+    "id": "s-gdg-tapachula-ai",
+    "url": "https://gdg.community.dev/events/details/google-gdg-tapachula-chiapas-presents-herramientas-de-ia-para-la-innovacion/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Official chapter event announcement on AI tools."
+  },
+  {
+    "id": "s-chiapas-observatorio",
+    "url": "https://cieti.org/observatorio",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Regional technology observatory with INEGI-derived municipal indicators; institution identity requires follow-up."
+  },
+  {
+    "id": "s-hub-tech-chiapas",
+    "url": "https://tuxtla.tecnm.mx/estudiantes-participan-en-talento-digital-2025-hub-tech-chiapas/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Campus report identifies HUB TECH Chiapas and Talento Digital 2025 event with cluster participation."
+  },
+  {
+    "id": "s-chihuahua-ciia-opening",
+    "url": "https://chihuahua.gob.mx/contenidos/inaugura-gobernador-centro-de-innovacion-industrial-para-el-sector-aeroespacial",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State announcement identifies aerospace center location at TecNM Chihuahua II."
+  },
+  {
+    "id": "s-chihuahua-it-pro",
+    "url": "https://prochihuahua.mx/chihuahua-it-cluster-a-c/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Partner directory corroborates four-sector collaboration mission."
+  },
+  {
+    "id": "s-chihuahua-design-center",
+    "url": "https://www.chihuahua.gob.mx/prensa/fortalece-chihuahua-su-infraestructura-tecnologica-con-nuevo-centro-de-ingenieria-y-diseno",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State report documents engineering/design center supported by IIC/FECTI; distinct facility candidate."
+  },
+  {
+    "id": "s-ecos-industrial",
+    "url": "https://redecos.cdmx.gob.mx/web/innovacion-industrial/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "SECTEI working group documents Vallejo-i industrial innovation presentations."
+  },
+  {
+    "id": "s-ecos-smart-city",
+    "url": "https://redecos.cdmx.gob.mx/web/tecnologias-para-una-ciudad-inteligente/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Working group documents Vallejo-i telemetry and Industry 4.0 labs."
+  },
+  {
+    "id": "s-redcam-ciac",
+    "url": "https://www.redcam.org.mx/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Official national network lists CIAC Coahuila."
   }
 ]

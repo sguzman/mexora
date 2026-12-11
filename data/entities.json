@@ -7390,5 +7390,562 @@
         "note": "University report documents October 15 AI hackathon with eleven teams working on local social challenges; year not asserted in registry."
       }
     ]
+  },
+  {
+    "id": "aditech-chiapas",
+    "name": "Agencia Digital Tecnológica del Estado (ADITECH)",
+    "kind": "other",
+    "description": "State agency created by decree 174 published January 10, 2025, which abolished the former ICTI.",
+    "topics": [
+      "digital technology",
+      "public innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Chiapas",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional city or service territory, not exact facility"
+      }
+    ],
+    "website": "https://aditech.chiapas.gob.mx/nota/congreso-estado-oficializa-creacion-agencia-digital-tecnologica-estado",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-aditech-chiapas",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "State agency created by decree 174 published January 10, 2025, which abolished the former ICTI."
+      }
+    ]
+  },
+  {
+    "id": "cluster-ti-chiapas",
+    "name": "Clúster TI Chiapas",
+    "kind": "industry_cluster",
+    "description": "IT industry cluster documenting agreements with technology institutes in Tuxtla Gutiérrez and Tapachula.",
+    "topics": [
+      "IT",
+      "industry collaboration"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Chiapas",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional city or service territory, not exact facility"
+      }
+    ],
+    "website": "https://clustertichiapas.com/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cluster-ti-chiapas",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "IT industry cluster documenting agreements with technology institutes in Tuxtla Gutiérrez and Tapachula."
+      }
+    ]
+  },
+  {
+    "id": "gdg-tapachula",
+    "name": "GDG Tapachula Chiapas",
+    "kind": "community",
+    "description": "Local developer community organizing technology and learning events.",
+    "topics": [
+      "software",
+      "AI",
+      "training"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Chiapas",
+        "city": "Tapachula",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional city or service territory, not exact facility"
+      }
+    ],
+    "website": "https://gdg.community.dev/gdg-tapachula-chiapas/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-gdg-tapachula",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Local developer community organizing technology and learning events."
+      }
+    ]
+  },
+  {
+    "id": "i2c-chihuahua",
+    "name": "Instituto de Innovación y Competitividad (I2C)",
+    "kind": "other",
+    "description": "State-focused institute promoting scientific and technological capabilities through research, development and innovation projects.",
+    "topics": [
+      "innovation",
+      "research"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Chihuahua",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional city or service territory, not exact facility"
+      }
+    ],
+    "website": "https://i2c.com.mx/nosotros/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-i2c-chihuahua",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "State-focused institute promoting scientific and technological capabilities through research, development and innovation projects."
+      }
+    ]
+  },
+  {
+    "id": "chihuahua-it-cluster",
+    "name": "Chihuahua IT Cluster A.C.",
+    "kind": "industry_cluster",
+    "description": "IT industry cluster promoting collaboration with academia and government.",
+    "topics": [
+      "IT",
+      "industry collaboration"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Chihuahua",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional city or service territory, not exact facility"
+      }
+    ],
+    "website": "https://mx.linkedin.com/company/chihuahuait",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-chihuahua-it-cluster",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "IT industry cluster promoting collaboration with academia and government."
+      }
+    ]
+  },
+  {
+    "id": "ciia-chihuahua",
+    "name": "Centro de Innovación Industrial para el Sector Aeroespacial (CIIA Chihuahua)",
+    "kind": "research_institution",
+    "description": "Industrial innovation center at Instituto Tecnológico de Chihuahua II supporting aerospace talent, product development and competitiveness.",
+    "topics": [
+      "aerospace",
+      "prototyping"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Chihuahua",
+        "city": "Chihuahua",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional city or service territory, not exact facility"
+      }
+    ],
+    "website": "https://www.ciia-chih.mx/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ciia-chihuahua",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Industrial innovation center at Instituto Tecnológico de Chihuahua II supporting aerospace talent, product development and competitiveness."
+      }
+    ]
+  },
+  {
+    "id": "coder-juarez",
+    "name": "CODER Juárez",
+    "kind": "coalition",
+    "description": "Multisector regional development platform connecting business, academia, government and civil society.",
+    "topics": [
+      "regional development",
+      "institutional collaboration"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Chihuahua",
+        "city": "Ciudad Juárez",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional city or service territory, not exact facility"
+      }
+    ],
+    "website": "https://coderjuarez.org/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-coder-juarez",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Multisector regional development platform connecting business, academia, government and civil society."
+      }
+    ]
+  },
+  {
+    "id": "sectei-cdmx",
+    "name": "Secretaría de Educación, Ciencia, Tecnología e Innovación (SECTEI)",
+    "kind": "other",
+    "description": "Mexico City ministry responsible for education, science, technology and innovation.",
+    "topics": [
+      "science policy",
+      "education",
+      "innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Ciudad de México",
+        "city": "Ciudad de México",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional city or service territory, not exact facility"
+      }
+    ],
+    "website": "https://www.sectei.cdmx.gob.mx/dependencia/acerca-de",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-sectei-cdmx",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Mexico City ministry responsible for education, science, technology and innovation."
+      }
+    ]
+  },
+  {
+    "id": "red-ecos",
+    "name": "Red ECOs",
+    "kind": "network",
+    "description": "Institutional network with working groups for industrial innovation, technology transfer, smart cities and nanotechnology.",
+    "topics": [
+      "industrial innovation",
+      "technology transfer",
+      "smart cities"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Ciudad de México",
+        "city": "Ciudad de México",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional city or service territory, not exact facility"
+      }
+    ],
+    "website": "https://redecos.cdmx.gob.mx/web/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-red-ecos",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Institutional network with working groups for industrial innovation, technology transfer, smart cities and nanotechnology."
+      }
+    ]
+  },
+  {
+    "id": "cdit-vallejo",
+    "name": "Centro de Desarrollo e Innovación Tecnológica Vallejo-i",
+    "kind": "research_institution",
+    "description": "Public industrial innovation project connecting data infrastructure, businesses and academic institutions in Vallejo.",
+    "topics": [
+      "industrial innovation",
+      "data infrastructure"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Ciudad de México",
+        "city": "Ciudad de México",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional city or service territory, not exact facility"
+      }
+    ],
+    "website": "https://gobierno.cdmx.gob.mx/acciones/vallejo-i/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cdit-vallejo",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Public industrial innovation project connecting data infrastructure, businesses and academic institutions in Vallejo."
+      }
+    ]
+  },
+  {
+    "id": "coecyt-coahuila",
+    "name": "Consejo Estatal de Ciencia y Tecnología de Coahuila (COECYT)",
+    "kind": "other",
+    "description": "Decentralized state public body supporting science, technology and innovation.",
+    "topics": [
+      "science policy",
+      "innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Coahuila",
+        "city": "Saltillo",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional city or service territory, not exact facility"
+      }
+    ],
+    "website": "https://coecytcoahuila.gob.mx/quienes-somos/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-coecyt-coahuila",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Decentralized state public body supporting science, technology and innovation."
+      }
+    ]
+  },
+  {
+    "id": "seic-coahuila",
+    "name": "Sistema Digital para la Gestión y Búsqueda de Infraestructura Científica y Tecnológica de Coahuila (SEIC)",
+    "kind": "public_program",
+    "description": "State scientific infrastructure search system established through COECYT.",
+    "topics": [
+      "scientific infrastructure",
+      "directory"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Coahuila",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional city or service territory, not exact facility"
+      }
+    ],
+    "website": "https://www.redlab.seicytcoahuila.gob.mx/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-seic-coahuila",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "State scientific infrastructure search system established through COECYT."
+      }
+    ]
+  },
+  {
+    "id": "ciac",
+    "name": "Clúster de la Industria Automotriz de Coahuila (CIAC)",
+    "kind": "industry_cluster",
+    "description": "Automotive industry cluster supporting regional industrial coordination and competitiveness.",
+    "topics": [
+      "automotive",
+      "manufacturing"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Coahuila",
+        "city": "Saltillo",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional city or service territory, not exact facility"
+      }
+    ],
+    "website": "https://ciac.mx/nosotros/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ciac",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Automotive industry cluster supporting regional industrial coordination and competitiveness."
+      }
+    ]
+  },
+  {
+    "id": "cluster-automotriz-laguna",
+    "name": "Clúster Automotriz Laguna (CAL)",
+    "kind": "industry_cluster",
+    "description": "Cross-state automotive cluster originating in Torreón, supporting collaboration across the Coahuila–Durango Laguna region.",
+    "topics": [
+      "automotive",
+      "regional collaboration"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Coahuila",
+        "city": "Torreón",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional city or service territory, not exact facility"
+      },
+      {
+        "state": "Durango",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Cross-state service territory"
+      }
+    ],
+    "website": "https://criccoahuila.com/cal/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cluster-automotriz-laguna",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Cross-state automotive cluster originating in Torreón, supporting collaboration across the Coahuila–Durango Laguna region."
+      }
+    ]
   }
 ]

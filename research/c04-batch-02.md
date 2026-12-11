@@ -1,0 +1,18 @@
+# C04 batch 02 — 2026-12-11
+
+- Agencia Digital Tecnológica del Estado (ADITECH) — State agency created by decree 174 published January 10, 2025, which abolished the former ICTI. [Source](https://aditech.chiapas.gob.mx/nota/congreso-estado-oficializa-creacion-agencia-digital-tecnologica-estado).
+- Clúster TI Chiapas — IT industry cluster documenting agreements with technology institutes in Tuxtla Gutiérrez and Tapachula. [Source](https://clustertichiapas.com/).
+- GDG Tapachula Chiapas — Local developer community organizing technology and learning events. [Source](https://gdg.community.dev/gdg-tapachula-chiapas/).
+- Instituto de Innovación y Competitividad (I2C) — State-focused institute promoting scientific and technological capabilities through research, development and innovation projects. [Source](https://i2c.com.mx/nosotros/).
+- Chihuahua IT Cluster A.C. — IT industry cluster promoting collaboration with academia and government. [Source](https://mx.linkedin.com/company/chihuahuait).
+- Centro de Innovación Industrial para el Sector Aeroespacial (CIIA Chihuahua) — Industrial innovation center at Instituto Tecnológico de Chihuahua II supporting aerospace talent, product development and competitiveness. [Source](https://www.ciia-chih.mx/).
+- CODER Juárez — Multisector regional development platform connecting business, academia, government and civil society. [Source](https://coderjuarez.org/).
+- Secretaría de Educación, Ciencia, Tecnología e Innovación (SECTEI) — Mexico City ministry responsible for education, science, technology and innovation. [Source](https://www.sectei.cdmx.gob.mx/dependencia/acerca-de).
+- Red ECOs — Institutional network with working groups for industrial innovation, technology transfer, smart cities and nanotechnology. [Source](https://redecos.cdmx.gob.mx/web/).
+- Centro de Desarrollo e Innovación Tecnológica Vallejo-i — Public industrial innovation project connecting data infrastructure, businesses and academic institutions in Vallejo. [Source](https://gobierno.cdmx.gob.mx/acciones/vallejo-i/).
+- Consejo Estatal de Ciencia y Tecnología de Coahuila (COECYT) — Decentralized state public body supporting science, technology and innovation. [Source](https://coecytcoahuila.gob.mx/quienes-somos/).
+- Sistema Digital para la Gestión y Búsqueda de Infraestructura Científica y Tecnológica de Coahuila (SEIC) — State scientific infrastructure search system established through COECYT. [Source](https://www.redlab.seicytcoahuila.gob.mx/).
+- Clúster de la Industria Automotriz de Coahuila (CIAC) — Automotive industry cluster supporting regional industrial coordination and competitiveness. [Source](https://ciac.mx/nosotros/).
+- Clúster Automotriz Laguna (CAL) — Cross-state automotive cluster originating in Torreón, supporting collaboration across the Coahuila–Durango Laguna region. [Source](https://criccoahuila.com/cal/).
+
+Four initial state surveys completed. ICTI abolished by January 2025 decree, not merely a rename; do not treat old directory as proof of current activity. CAL spans Coahuila and Durango; no duplicate for Durango. Discovery leads: CIETI observatory, HUB TECH Chiapas/Talento Digital, Chihuahua design center, Ciudad Juárez technical communities, Vallejo industrial association and Coahuila research facility directory. Current activity, exact addresses and complete municipal coverage not established. Next: Colima, Durango, Estado de México, Guanajuato.

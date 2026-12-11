@@ -29,23 +29,31 @@
   },
   {
     "state": "Chiapas",
-    "status": "not_started",
-    "notes": []
+    "status": "reviewed",
+    "notes": [
+      "2026-12-11: initial targeted search of public innovation bodies, industry networks and technology communities. ADITECH legal transition, Tuxtla cluster and Tapachula GDG; other municipalities and independent conference inventory pending."
+    ]
   },
   {
     "state": "Chihuahua",
-    "status": "not_started",
-    "notes": []
+    "status": "reviewed",
+    "notes": [
+      "2026-12-11: initial targeted search of public innovation bodies, industry networks and technology communities. I2C, aerospace center, IT cluster and Juárez coalition; existing GLUCH lead; further border and secondary-city institutions pending."
+    ]
   },
   {
     "state": "Ciudad de México",
-    "status": "not_started",
-    "notes": []
+    "status": "reviewed",
+    "notes": [
+      "2026-12-11: initial targeted search of public innovation bodies, industry networks and technology communities. SECTEI, Red ECOs and Vallejo-i; prior Python, AWS, CNCF and academic communities represented; borough-level/event inventory pending."
+    ]
   },
   {
     "state": "Coahuila",
-    "status": "not_started",
-    "notes": []
+    "status": "reviewed",
+    "notes": [
+      "2026-12-11: initial targeted search of public innovation bodies, industry networks and technology communities. COECYT, SEIC, CIAC Saltillo and Laguna/Torreón network; developer groups and other municipalities remain gaps."
+    ]
   },
   {
     "state": "Colima",
