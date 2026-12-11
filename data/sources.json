@@ -1657,5 +1657,89 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-11",
     "note": "Alliance identifies AMCID as ally."
+  },
+  {
+    "id": "s-femia",
+    "url": "https://femiamx.com/?module=femia&section=0",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Nonprofit aerospace industry federation established in 2007, providing sector coordination and technical events."
+  },
+  {
+    "id": "s-comea",
+    "url": "https://comea.org.mx/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Academic nonprofit founded in 2007 coordinating aerospace education and industry collaboration; website identifies 43 member institutions."
+  },
+  {
+    "id": "s-canieti-semiconductores",
+    "url": "https://canieti.org/mesa-directiva",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Specialized national semiconductor representation unit identified in CANIETI's governing directory."
+  },
+  {
+    "id": "s-foro-semiconductores-mx-us",
+    "url": "https://www.gob.mx/se/prensa/mexico-avanza-en-el-desarrollo-del-sector-de-semiconductores",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Bilateral semiconductor collaboration forum series connecting government, industry and academic actors."
+  },
+  {
+    "id": "s-index-about-2026-recheck",
+    "url": "https://index.org.mx/about-us/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Current national site with 2026 copyright reports 18 associations; older directory count 21 not reconciled by name."
+  },
+  {
+    "id": "s-index-roster-recheck",
+    "url": "https://intranet.index.org.mx/intranet3/web/directorioAsociaciones.html",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Directory repeats entries and contains placeholders; no personal names or contacts extracted. Does not reliably establish complete current roster."
+  },
+  {
+    "id": "s-index-legacy-roster-recheck",
+    "url": "https://index.org.mx/sobreIndex/asociaciones.html",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Legacy page repeats Tijuana contact data under multiple locations; unreliable for precise offices."
+  },
+  {
+    "id": "s-ieee-regional-councils-recheck",
+    "url": "https://r9.ieee.org/communities/councils/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Indexed result identifies Mexico Council; full page retrieval failed."
+  },
+  {
+    "id": "s-semiconductor-forum-san-diego",
+    "url": "https://www.gob.mx/se/prensa/mexico-y-ee-uu-fortalecen-su-alianza-estrategica-en-semiconductores-durante-el-septimo-foro-binacional-realizado-en-san-diego-california?idiom=es",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Government reports seventh bilateral forum and CANIETI representation."
+  },
+  {
+    "id": "s-semiconductor-forum-arizona",
+    "url": "https://www.gob.mx/se/prensa/mexico-y-estados-unidos-fortalecen-su-alianza-estrategica-en-semiconductores-con-participacion-historica-en-foro-binacional-en-arizona",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Government describes joint forum organization with CANIETI and other institutional partners."
+  },
+  {
+    "id": "s-oecd-semiconductor-2026",
+    "url": "https://www.oecd.org/en/publications/promoting-the-development-of-the-semiconductor-ecosystem-in-mexico_02c81dec-en/full-report/assessment-and-recommendations_a54f7797.html",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "OECD assessment identifies CANIETI master plan and semiconductor skills ecosystem."
+  },
+  {
+    "id": "s-space-program-2026-2030",
+    "url": "https://sidof.segob.gob.mx/notas/docFuente/5789481",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Official space program names regional aerospace clusters as discovery leads; verify organization identities before promotion."
   }
 ]

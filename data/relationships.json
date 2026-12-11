@@ -2410,5 +2410,59 @@
         "note": "Listed engineering umbrella member."
       }
     ]
+  },
+  {
+    "id": "comea-partnered_with-femia",
+    "from_id": "comea",
+    "to_id": "femia",
+    "kind": "partnered_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-comea",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Agreement signed at FAMEX 2021; joint vocational orientation program described."
+      }
+    ]
+  },
+  {
+    "id": "canieti-semiconductores-part_of-canieti",
+    "from_id": "canieti-semiconductores",
+    "to_id": "canieti",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-semiconductores",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "National vice presidency listed in chamber directory."
+      }
+    ]
+  },
+  {
+    "id": "foro-semiconductores-mx-us-associated_with-canieti",
+    "from_id": "foro-semiconductores-mx-us",
+    "to_id": "canieti",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-semiconductor-forum-arizona",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "CANIETI listed among joint organizers of Arizona forum; not exclusive organizer of every edition."
+      }
+    ]
   }
 ]

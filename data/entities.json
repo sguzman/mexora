@@ -6175,6 +6175,13 @@
           "website"
         ],
         "note": "National umbrella organization representing export manufacturing associations."
+      },
+      {
+        "source_id": "s-index-about-2026-recheck",
+        "fields": [
+          "description"
+        ],
+        "note": "Current about page states 18 associations; legacy 21 figure retained as discrepancy in research notes."
       }
     ]
   },
@@ -6338,6 +6345,125 @@
           "status"
         ],
         "note": "Member organization reports UJAI July 2026 engineering recognition event."
+      }
+    ]
+  },
+  {
+    "id": "femia",
+    "name": "Federación Mexicana de la Industria Aeroespacial (FEMIA)",
+    "kind": "trade_association",
+    "description": "Nonprofit aerospace industry federation established in 2007, providing sector coordination and technical events.",
+    "topics": [
+      "aerospace",
+      "advanced manufacturing"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://femiamx.com/?module=femia&section=0",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-femia",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Nonprofit aerospace industry federation established in 2007, providing sector coordination and technical events."
+      }
+    ]
+  },
+  {
+    "id": "comea",
+    "name": "Consejo Mexicano de Educación Aeroespacial (COMEA)",
+    "kind": "coalition",
+    "description": "Academic nonprofit founded in 2007 coordinating aerospace education and industry collaboration; website identifies 43 member institutions.",
+    "topics": [
+      "aerospace education",
+      "engineering"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://comea.org.mx/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-comea",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Academic nonprofit founded in 2007 coordinating aerospace education and industry collaboration; website identifies 43 member institutions."
+      }
+    ]
+  },
+  {
+    "id": "canieti-semiconductores",
+    "name": "CANIETI — Vicepresidencia Nacional de Semiconductores",
+    "kind": "other",
+    "description": "Specialized national semiconductor representation unit identified in CANIETI's governing directory.",
+    "topics": [
+      "semiconductors",
+      "industry coordination"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://canieti.org/mesa-directiva",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-semiconductores",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Specialized national semiconductor representation unit identified in CANIETI's governing directory."
+      }
+    ]
+  },
+  {
+    "id": "foro-semiconductores-mx-us",
+    "name": "Foros de Colaboración para Semiconductores México–Estados Unidos",
+    "kind": "conference_series",
+    "description": "Bilateral semiconductor collaboration forum series connecting government, industry and academic actors.",
+    "topics": [
+      "semiconductors",
+      "international collaboration"
+    ],
+    "scope": "international",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-foro-semiconductores-mx-us",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope"
+        ],
+        "note": "Bilateral semiconductor collaboration forum series connecting government, industry and academic actors."
       }
     ]
   }
