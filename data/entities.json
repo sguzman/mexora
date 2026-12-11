@@ -4067,5 +4067,447 @@
     ],
     "start_date": "2026-12-10",
     "end_date": "2026-12-12"
+  },
+  {
+    "id": "cei-cunorte",
+    "name": "Centro de Emprendimiento e Innovación CUNorte",
+    "kind": "other",
+    "description": "University innovation center supporting northern Jalisco through courses, workshops, advice and training.",
+    "topics": [
+      "entrepreneurship",
+      "training"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Colotlán",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional or event city"
+      }
+    ],
+    "website": "https://vicerrectoriaacademica.udg.mx/emprendimiento-e-innovacion/red-de-centros-de-emprendimiento/cunorte-centro-emprendimiento-e-innovacion-cunorte",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cei-cunorte",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "University innovation center supporting northern Jalisco through courses, workshops, advice and training."
+      }
+    ]
+  },
+  {
+    "id": "cei-el-grullo",
+    "name": "Centro de Emprendimiento e Innovación de El Grullo",
+    "kind": "other",
+    "description": "Innovation and entrepreneurship center listed at the regional preparatory school.",
+    "topics": [
+      "entrepreneurship",
+      "innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "El Grullo",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional or event city"
+      }
+    ],
+    "website": "https://vicerrectoriaacademica.udg.mx/emprendimiento-e-innovacion/red-de-centros-de-emprendimiento/preparatoria-regional-de-el-grullo-centro-de-emprendimiento-e-innovacion-de-el-grullo",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cei-el-grullo",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Innovation and entrepreneurship center listed at the regional preparatory school."
+      }
+    ]
+  },
+  {
+    "id": "ceicsur",
+    "name": "Centro de Emprendimiento e Innovación de la Costa Sur",
+    "kind": "other",
+    "description": "University innovation center serving Costa Sur.",
+    "topics": [
+      "entrepreneurship",
+      "innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Autlán de Navarro",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional or event city"
+      }
+    ],
+    "website": "https://vicerrectoriaacademica.udg.mx/emprendimiento-e-innovacion/red-de-centros-de-emprendimiento/cucsur-centro-de-emprendimiento-e-innovacion-de-la-costa-sur-ceicsur",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ceicsur",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "University innovation center serving Costa Sur."
+      }
+    ]
+  },
+  {
+    "id": "ciio-cualtos",
+    "name": "Centro de Investigación e Innovación para las Organizaciones (CIIO)",
+    "kind": "research_institution",
+    "description": "University center for organizational research and innovation.",
+    "topics": [
+      "organizational innovation",
+      "research"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Tepatitlán de Morelos",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional or event city"
+      }
+    ],
+    "website": "https://vicerrectoriaacademica.udg.mx/emprendimiento-e-innovacion/red-de-centros-de-emprendimiento/cualtos-centro-de-investigacion-e-innovacion-para-las-organizaciones-ciio",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ciio-cualtos",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "University center for organizational research and innovation."
+      }
+    ]
+  },
+  {
+    "id": "cide-cucosta",
+    "name": "Centro de Innovación y Desarrollo Emprendedor (CIDE)",
+    "kind": "other",
+    "description": "Entrepreneurship center providing business advice, workshops and public-private linkages.",
+    "topics": [
+      "entrepreneurship",
+      "training"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Puerto Vallarta",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional or event city"
+      }
+    ],
+    "website": "https://vicerrectoriaacademica.udg.mx/emprendimiento-e-innovacion/red-de-centros-de-emprendimiento/cucosta-centro-de-innovacion-y-desarrollo-emprendedor-cide",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cide-cucosta",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Entrepreneurship center providing business advice, workshops and public-private linkages."
+      }
+    ]
+  },
+  {
+    "id": "crece-cuvalles",
+    "name": "Centro Regional para la Calidad Empresarial (CReCE)",
+    "kind": "other",
+    "description": "CUValles center listed in university entrepreneurship network.",
+    "topics": [
+      "enterprise development"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional or event city"
+      }
+    ],
+    "website": "https://vicerrectoriaacademica.udg.mx/emprendimiento-e-innovacion/red-de-centros-de-emprendimiento/cuvalles-centro-regional-para-la-calidad-empresarial-crece",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-crece-cuvalles",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "CUValles center listed in university entrepreneurship network."
+      }
+    ]
+  },
+  {
+    "id": "cuvalles",
+    "name": "Centro Universitario de los Valles",
+    "kind": "academic_unit",
+    "description": "Regional university campus supporting entrepreneurship, sustainable development and interinstitutional cooperation.",
+    "topics": [
+      "technology education",
+      "regional development"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Ameca",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional or event city"
+      }
+    ],
+    "website": "https://www.udg.mx/centros-universitarios/cuvalles",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cuvalles",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Regional university campus supporting entrepreneurship, sustainable development and interinstitutional cooperation."
+      }
+    ]
+  },
+  {
+    "id": "cuvalles-hackathon-2026",
+    "name": "Hackathon CUValles 2026",
+    "kind": "event_edition",
+    "description": "Campus competition concluded April 21 2026 with five teams selected for national phase.",
+    "topics": [
+      "technology innovation",
+      "hackathon"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Ameca",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional or event city"
+      }
+    ],
+    "website": "https://www.cuvalles.udg.mx/noticias/cuvalles-realiza-hackathon-2026-y-selecciona-cinco-equipos-para-la-fase-nacional",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cuvalles-hackathon-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website",
+          "end_date"
+        ],
+        "note": "Campus competition concluded April 21 2026 with five teams selected for national phase."
+      }
+    ],
+    "end_date": "2026-04-21"
+  },
+  {
+    "id": "cuvalles-foro-ciencia",
+    "name": "Foro de Ciencia y Tecnología CUValles",
+    "kind": "conference_series",
+    "description": "Campus science and technology forum with prototype competition and multiple advertised 2026 editions.",
+    "topics": [
+      "science",
+      "technology prototypes"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Ameca",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional or event city"
+      }
+    ],
+    "website": "https://www.cuvalles.udg.mx/foro-de-ciencia-y-tecnologia-cuvalles-2026a",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cuvalles-foro-ciencia",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Campus science and technology forum with prototype competition and multiple advertised 2026 editions."
+      },
+      {
+        "source_id": "s-cuvalles-foro-b",
+        "fields": [
+          "kind",
+          "description"
+        ],
+        "note": "Second 2026 forum listing credits COECyTJAL support."
+      }
+    ]
+  },
+  {
+    "id": "cunorte-hackathon-excel",
+    "name": "Hackathón de Excel Fórmulas para la Victoria",
+    "kind": "event_edition",
+    "description": "Campus competition joining students, regional businesses and institutions to solve applied data challenges; awards reported May 27 2026.",
+    "topics": [
+      "data analysis",
+      "industry collaboration"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Colotlán",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional or event city"
+      }
+    ],
+    "website": "https://www.cunorte.udg.mx/es/noticias/cunorte-reconoce-talento-estudiantil-en-el-hackathon-de-excel-formulas-para-la-victoria",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cunorte-hackathon-excel",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Campus competition joining students, regional businesses and institutions to solve applied data challenges; awards reported May 27 2026."
+      }
+    ]
+  },
+  {
+    "id": "aniei-hackathon-2026",
+    "name": "Hackathón ANIEI 2026",
+    "kind": "event_edition",
+    "description": "Virtual hackathon advertised within national and international computing congress at CUCosta October 28–29 2026; occurrence not established.",
+    "topics": [
+      "computing",
+      "hackathon"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Puerto Vallarta",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Congress venue city; hackathon virtual"
+      }
+    ],
+    "website": "https://www.aniei.org.mx/eventos-aniei/congreso-nacional-e-internacional/12-hackaton-aniei-2026/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-aniei-hackathon-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Virtual hackathon advertised within national and international computing congress at CUCosta October 28–29 2026; occurrence not established."
+      }
+    ],
+    "start_date": "2026-10-28",
+    "end_date": "2026-10-29"
   }
 ]

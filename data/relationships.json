@@ -1672,5 +1672,77 @@
         "note": "Organizer describes state ministry alliance; historical timing not verified."
       }
     ]
+  },
+  {
+    "id": "crece-cuvalles-part_of-cuvalles",
+    "from_id": "crece-cuvalles",
+    "to_id": "cuvalles",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-crece-cuvalles",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "University directory places center under CUValles."
+      }
+    ]
+  },
+  {
+    "id": "cuvalles-hackathon-2026-organized_by-cuvalles",
+    "from_id": "cuvalles-hackathon-2026",
+    "to_id": "cuvalles",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cuvalles-hackathon-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Campus report."
+      }
+    ]
+  },
+  {
+    "id": "cuvalles-foro-ciencia-organized_by-cuvalles",
+    "from_id": "cuvalles-foro-ciencia",
+    "to_id": "cuvalles",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cuvalles-foro-ciencia",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Campus call."
+      }
+    ]
+  },
+  {
+    "id": "cuvalles-foro-ciencia-associated_with-coecytjal",
+    "from_id": "cuvalles-foro-ciencia",
+    "to_id": "coecytjal",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cuvalles-foro-b",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Financial/program support credited for 2026B edition only."
+      }
+    ]
   }
 ]

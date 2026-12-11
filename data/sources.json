@@ -1048,5 +1048,110 @@
     "kind": "primary_institutional_site",
     "accessed_on": "2026-12-11",
     "note": "Official metropolitan center site describes technology entrepreneurship and talent development."
+  },
+  {
+    "id": "s-cei-cunorte",
+    "url": "https://vicerrectoriaacademica.udg.mx/emprendimiento-e-innovacion/red-de-centros-de-emprendimiento/cunorte-centro-emprendimiento-e-innovacion-cunorte",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "University innovation center supporting northern Jalisco through courses, workshops, advice and training."
+  },
+  {
+    "id": "s-cei-el-grullo",
+    "url": "https://vicerrectoriaacademica.udg.mx/emprendimiento-e-innovacion/red-de-centros-de-emprendimiento/preparatoria-regional-de-el-grullo-centro-de-emprendimiento-e-innovacion-de-el-grullo",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Innovation and entrepreneurship center listed at the regional preparatory school."
+  },
+  {
+    "id": "s-ceicsur",
+    "url": "https://vicerrectoriaacademica.udg.mx/emprendimiento-e-innovacion/red-de-centros-de-emprendimiento/cucsur-centro-de-emprendimiento-e-innovacion-de-la-costa-sur-ceicsur",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "University innovation center serving Costa Sur."
+  },
+  {
+    "id": "s-ciio-cualtos",
+    "url": "https://vicerrectoriaacademica.udg.mx/emprendimiento-e-innovacion/red-de-centros-de-emprendimiento/cualtos-centro-de-investigacion-e-innovacion-para-las-organizaciones-ciio",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "University center for organizational research and innovation."
+  },
+  {
+    "id": "s-cide-cucosta",
+    "url": "https://vicerrectoriaacademica.udg.mx/emprendimiento-e-innovacion/red-de-centros-de-emprendimiento/cucosta-centro-de-innovacion-y-desarrollo-emprendedor-cide",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Entrepreneurship center providing business advice, workshops and public-private linkages."
+  },
+  {
+    "id": "s-crece-cuvalles",
+    "url": "https://vicerrectoriaacademica.udg.mx/emprendimiento-e-innovacion/red-de-centros-de-emprendimiento/cuvalles-centro-regional-para-la-calidad-empresarial-crece",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "CUValles center listed in university entrepreneurship network."
+  },
+  {
+    "id": "s-cuvalles",
+    "url": "https://www.udg.mx/centros-universitarios/cuvalles",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Regional university campus supporting entrepreneurship, sustainable development and interinstitutional cooperation."
+  },
+  {
+    "id": "s-cuvalles-hackathon-2026",
+    "url": "https://www.cuvalles.udg.mx/noticias/cuvalles-realiza-hackathon-2026-y-selecciona-cinco-equipos-para-la-fase-nacional",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Campus competition concluded April 21 2026 with five teams selected for national phase."
+  },
+  {
+    "id": "s-cuvalles-foro-ciencia",
+    "url": "https://www.cuvalles.udg.mx/foro-de-ciencia-y-tecnologia-cuvalles-2026a",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Campus science and technology forum with prototype competition and multiple advertised 2026 editions."
+  },
+  {
+    "id": "s-cunorte-hackathon-excel",
+    "url": "https://www.cunorte.udg.mx/es/noticias/cunorte-reconoce-talento-estudiantil-en-el-hackathon-de-excel-formulas-para-la-victoria",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Campus competition joining students, regional businesses and institutions to solve applied data challenges; awards reported May 27 2026."
+  },
+  {
+    "id": "s-aniei-hackathon-2026",
+    "url": "https://www.aniei.org.mx/eventos-aniei/congreso-nacional-e-internacional/12-hackaton-aniei-2026/",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Virtual hackathon advertised within national and international computing congress at CUCosta October 28–29 2026; occurrence not established."
+  },
+  {
+    "id": "s-cuvalles-foro-b",
+    "url": "https://www.cuvalles.udg.mx/foro-de-ciencia-y-tecnologia-cuvalles-2026b",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Second 2026 forum listing credits COECyTJAL support."
+  },
+  {
+    "id": "s-iieg-regions",
+    "url": "https://iieg.gob.mx/ns/?page_id=129",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Administrative regionalization maps; use 2014/2019 twelve-region scheme, not legacy split of coastal regions."
+  },
+  {
+    "id": "s-cucsur-ai",
+    "url": "https://www.cucsur.udg.mx/noticias/cucostasur-presenta-en-el-foro-ciencia-udeg-innovacion-con-inteligencia-artificial-para-el",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Recent AI research presentation; academic research candidate for C06."
+  },
+  {
+    "id": "s-el-grullo-tech-directory",
+    "url": "https://subses.jalisco.gob.mx/opds",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "State higher education directory identifies El Grullo as academic unit of Tecnológico Superior de Jalisco; avoid creating duplicate standalone legacy entity."
   }
 ]
