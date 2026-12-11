@@ -176,8 +176,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "guayaba-devs"
   },
   {
     "id": "posadev-hackast",
@@ -186,8 +186,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "hackast"
   },
   {
     "id": "posadev-hacker-garage",
@@ -217,8 +217,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "ketherlabs"
   },
   {
     "id": "posadev-linuxeros-zapopan",
@@ -237,8 +237,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "mexai-community"
   },
   {
     "id": "posadev-mobile-developer-community-mdc",
@@ -257,8 +257,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "movaira"
   },
   {
     "id": "posadev-n8n-io",
@@ -267,8 +267,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "n8n"
   },
   {
     "id": "posadev-nexis-oaxaca",
@@ -277,8 +277,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "nexis-oaxaca"
   },
   {
     "id": "posadev-oaxacaciberseguro",
@@ -287,8 +287,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "oaxaca-ciberseguro"
   },
   {
     "id": "posadev-open-source-upiita",

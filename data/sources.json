@@ -257,5 +257,110 @@
     "kind": "secondary_directory_or_archive",
     "accessed_on": "2026-12-11",
     "note": "Independent directory reports August 2025 in-person meeting in Chihuahua; current group-controlled channel unverified."
+  },
+  {
+    "id": "s-nexis-alliances",
+    "url": "https://nexisoaxaca.tech/alianzas/",
+    "kind": "primary_organization_or_event_site",
+    "accessed_on": "2026-12-11",
+    "note": "Official collaboration directory names eight communities, two events and three educational institutions."
+  },
+  {
+    "id": "s-nexis-events",
+    "url": "https://nexisoaxaca.tech/eventos/",
+    "kind": "primary_organization_or_event_site",
+    "accessed_on": "2026-12-11",
+    "note": "Official listings include September 17 collaboration and December 20 planned Salina Cruz event."
+  },
+  {
+    "id": "s-mexai-anniversary",
+    "url": "https://www.eventbrite.com.mx/e/mexai-comunidad-de-ia-sesion-de-segundo-aniversario-diciembre-2026-tickets-2005515729534",
+    "kind": "primary_organization_or_event_site",
+    "accessed_on": "2026-12-11",
+    "note": "Organizer listing advertises December 16 anniversary; future at review."
+  },
+  {
+    "id": "s-ketherlabs-home",
+    "url": "https://www.ketherlabs.com/",
+    "kind": "primary_organization_or_event_site",
+    "accessed_on": "2026-12-11",
+    "note": "Organization website confirms community identity."
+  },
+  {
+    "id": "s-hackast-gemforge",
+    "url": "https://gemforgelabs.io/es/chapters/sinaloa",
+    "kind": "primary_organization_or_event_site",
+    "accessed_on": "2026-12-11",
+    "note": "Partner chapter site identifies HackAst in community context."
+  },
+  {
+    "id": "s-n8n-posadev",
+    "url": "https://es.linkedin.com/posts/posadev_posadev2026-n8n-automation-activity-7529962930151333888-rn2n",
+    "kind": "primary_organization_or_event_site",
+    "accessed_on": "2026-12-11",
+    "note": "Organizer announcement identifies n8n event involvement; not a Mexican chapter."
+  },
+  {
+    "id": "s-mexai-distinct",
+    "url": "https://mexai.mx/",
+    "kind": "primary_organization_or_event_site",
+    "accessed_on": "2026-12-11",
+    "note": "Commercial automation landing page; identity with community not established, do not merge."
+  },
+  {
+    "id": "s-guayaba-devs",
+    "url": "https://guayabadev.com/",
+    "kind": "organization_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Official site describes origins in 2022 as Escihu Wizards and national chapter ambitions; event history includes Puebla, Hidalgo and CDMX."
+  },
+  {
+    "id": "s-hackast",
+    "url": "https://hackast.net/",
+    "kind": "organization_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Company website describes cybersecurity services and community involvement. GemForge partnership provides additional institutional relevance."
+  },
+  {
+    "id": "s-ketherlabs",
+    "url": "https://techyevents.com.mx/alianzas-comunidad-tecnologia/",
+    "kind": "supporting_source",
+    "accessed_on": "2026-12-11",
+    "note": "Partner directory describes Latin American community and practical workshops; own website corroborates community identity."
+  },
+  {
+    "id": "s-mexai-community",
+    "url": "https://www.eventbrite.com.mx/o/mexai-comunidad-de-ia-106303535081",
+    "kind": "organization_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Organizer profile identifies Guadalajara base since 2024; December 16 anniversary session advertised, not yet held."
+  },
+  {
+    "id": "s-movaira",
+    "url": "https://es.linkedin.com/posts/posadev_posadev2026-movaira-techcommunity-activity-7531447363681447936-r-lN",
+    "kind": "supporting_source",
+    "accessed_on": "2026-12-11",
+    "note": "Posadev organizer announcement identifies origin in Manzanillo; independent channel not verified."
+  },
+  {
+    "id": "s-n8n",
+    "url": "https://community.n8n.io/",
+    "kind": "supporting_source",
+    "accessed_on": "2026-12-11",
+    "note": "Official forum shows dated December 11 activity; Posadev announcement names n8n as allied participant. No Mexican chapter identity or headquarters established."
+  },
+  {
+    "id": "s-nexis-oaxaca",
+    "url": "https://nexisoaxaca.tech/",
+    "kind": "organization_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Official site and events directory describe regional mission and December 20 planned event in Salina Cruz."
+  },
+  {
+    "id": "s-oaxaca-ciberseguro",
+    "url": "https://mx.linkedin.com/company/oaxacaciberseguro",
+    "kind": "organization_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Organization channel announces collaboration with Nexis Oaxaca; partner event directory lists September 17 2026 collaboration."
   }
 ]

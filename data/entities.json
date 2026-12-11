@@ -900,5 +900,369 @@
         "note": "Independent directory reports August 2025 in-person meeting in Chihuahua; current group-controlled channel unverified."
       }
     ]
+  },
+  {
+    "id": "guayaba-devs",
+    "name": "Guayaba Devs",
+    "kind": "network",
+    "description": "Student-origin technology network connecting chapters and organizing hackathons, mentorship and workshops.",
+    "topics": [
+      "software",
+      "technical education"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Puebla",
+        "city": "Puebla",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Documented event location, not headquarters"
+      },
+      {
+        "state": "Hidalgo",
+        "city": "Tlahuelilpan",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Documented event location, not headquarters"
+      },
+      {
+        "state": "Ciudad de México",
+        "city": "Ciudad de México",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Documented event location, not headquarters"
+      }
+    ],
+    "website": "https://guayabadev.com/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-guayaba-devs",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Official site describes origins in 2022 as Escihu Wizards and national chapter ambitions; event history includes Puebla, Hidalgo and CDMX."
+      }
+    ]
+  },
+  {
+    "id": "hackast",
+    "name": "HACKAST",
+    "kind": "other",
+    "description": "Cybersecurity and software services company included for its community training and partnership role, not as a generic commercial listing.",
+    "topics": [
+      "cybersecurity",
+      "software"
+    ],
+    "scope": "unknown",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://hackast.net/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-hackast",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Company website describes cybersecurity services and community involvement. GemForge partnership provides additional institutional relevance."
+      },
+      {
+        "source_id": "s-hackast-gemforge",
+        "fields": [
+          "description"
+        ],
+        "note": "Partner chapter site identifies HackAst in community context."
+      }
+    ]
+  },
+  {
+    "id": "ketherlabs",
+    "name": "KetherLabs",
+    "kind": "community",
+    "description": "Technology learning community focused on applied AI, automation and digital product development.",
+    "topics": [
+      "AI",
+      "automation",
+      "technical education"
+    ],
+    "scope": "international",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://www.ketherlabs.com/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ketherlabs",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope"
+        ],
+        "note": "Partner directory describes Latin American community and practical workshops; own website corroborates community identity."
+      },
+      {
+        "source_id": "s-ketherlabs-home",
+        "fields": [
+          "name",
+          "website"
+        ],
+        "note": "Organization website confirms community identity."
+      }
+    ]
+  },
+  {
+    "id": "mexai-community",
+    "name": "MexAI Comunidad de IA",
+    "kind": "community",
+    "description": "Guadalajara AI community organizing technical learning and networking across venues including HackerGarage.",
+    "topics": [
+      "AI",
+      "machine learning"
+    ],
+    "scope": "local",
+    "status": "active",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Community service area"
+      }
+    ],
+    "website": "https://www.eventbrite.com.mx/o/mexai-comunidad-de-ia-106303535081",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-mexai-community",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Organizer profile identifies Guadalajara base since 2024; December 16 anniversary session advertised, not yet held."
+      },
+      {
+        "source_id": "s-mexai-anniversary",
+        "fields": [
+          "status"
+        ],
+        "note": "Organizer listing advertises December 16 anniversary; future at review."
+      }
+    ]
+  },
+  {
+    "id": "movaira",
+    "name": "MOVAIRA",
+    "kind": "community",
+    "description": "Technology community originating in Manzanillo, focused on knowledge sharing and practical projects.",
+    "topics": [
+      "technology",
+      "technical education"
+    ],
+    "scope": "unknown",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Colima",
+        "city": "Manzanillo",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported origin, not verified current headquarters"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-movaira",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations"
+        ],
+        "note": "Posadev organizer announcement identifies origin in Manzanillo; independent channel not verified."
+      }
+    ]
+  },
+  {
+    "id": "n8n",
+    "name": "n8n",
+    "kind": "other",
+    "description": "International workflow automation project and community included only for its documented Posadev ecosystem involvement.",
+    "topics": [
+      "automation",
+      "AI"
+    ],
+    "scope": "international",
+    "status": "active",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://n8n.io/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-n8n",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "status"
+        ],
+        "note": "Official forum shows dated December 11 activity; Posadev announcement names n8n as allied participant. No Mexican chapter identity or headquarters established."
+      },
+      {
+        "source_id": "s-n8n-posadev",
+        "fields": [
+          "description"
+        ],
+        "note": "Organizer announcement identifies n8n event involvement; not a Mexican chapter."
+      }
+    ]
+  },
+  {
+    "id": "nexis-oaxaca",
+    "name": "Nexis Oaxaca",
+    "kind": "community",
+    "description": "Youth-led technology initiative in the Isthmus of Tehuantepec creating introductory learning and networking experiences.",
+    "topics": [
+      "technology education",
+      "software"
+    ],
+    "scope": "regional",
+    "status": "active",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Oaxaca",
+        "city": "Salina Cruz",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Documented event location, not headquarters"
+      }
+    ],
+    "website": "https://nexisoaxaca.tech/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-nexis-oaxaca",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Official site and events directory describe regional mission and December 20 planned event in Salina Cruz."
+      },
+      {
+        "source_id": "s-nexis-events",
+        "fields": [
+          "status",
+          "locations"
+        ],
+        "note": "Official listings include September 17 collaboration and December 20 planned Salina Cruz event."
+      },
+      {
+        "source_id": "s-nexis-alliances",
+        "fields": [
+          "scope"
+        ],
+        "note": "Official collaboration directory names eight communities, two events and three educational institutions."
+      }
+    ]
+  },
+  {
+    "id": "oaxaca-ciberseguro",
+    "name": "Oaxacaciberseguro",
+    "kind": "community",
+    "description": "Oaxaca initiative promoting cybersecurity awareness and digital safety education.",
+    "topics": [
+      "cybersecurity",
+      "digital literacy"
+    ],
+    "scope": "regional",
+    "status": "active",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Oaxaca",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Community service area"
+      }
+    ],
+    "website": "https://mx.linkedin.com/company/oaxacaciberseguro",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-oaxaca-ciberseguro",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Organization channel announces collaboration with Nexis Oaxaca; partner event directory lists September 17 2026 collaboration."
+      },
+      {
+        "source_id": "s-nexis-events",
+        "fields": [
+          "status"
+        ],
+        "note": "Official listings include September 17 collaboration and December 20 planned Salina Cruz event."
+      },
+      {
+        "source_id": "s-nexis-alliances",
+        "fields": [
+          "description",
+          "locations"
+        ],
+        "note": "Official collaboration directory names eight communities, two events and three educational institutions."
+      }
+    ]
   }
 ]

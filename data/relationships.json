@@ -376,5 +376,203 @@
         "note": "Jointly announced December 17 event with FinOps Foundation Mexico; event-specific planned collaboration, not standing partnership or completed event."
       }
     ]
+  },
+  {
+    "id": "guayaba-devs-promotes-posadev-2026",
+    "from_id": "guayaba-devs",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed allied participant; no sponsorship or formal membership inferred."
+      }
+    ]
+  },
+  {
+    "id": "hackast-promotes-posadev-2026",
+    "from_id": "hackast",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed allied participant; no sponsorship or formal membership inferred."
+      }
+    ]
+  },
+  {
+    "id": "ketherlabs-promotes-posadev-2026",
+    "from_id": "ketherlabs",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed allied participant; no sponsorship or formal membership inferred."
+      }
+    ]
+  },
+  {
+    "id": "mexai-community-promotes-posadev-2026",
+    "from_id": "mexai-community",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed allied participant; no sponsorship or formal membership inferred."
+      }
+    ]
+  },
+  {
+    "id": "movaira-promotes-posadev-2026",
+    "from_id": "movaira",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed allied participant; no sponsorship or formal membership inferred."
+      }
+    ]
+  },
+  {
+    "id": "n8n-promotes-posadev-2026",
+    "from_id": "n8n",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed allied participant; no sponsorship or formal membership inferred."
+      }
+    ]
+  },
+  {
+    "id": "nexis-oaxaca-promotes-posadev-2026",
+    "from_id": "nexis-oaxaca",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed allied participant; no sponsorship or formal membership inferred."
+      }
+    ]
+  },
+  {
+    "id": "oaxaca-ciberseguro-promotes-posadev-2026",
+    "from_id": "oaxaca-ciberseguro",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed allied participant; no sponsorship or formal membership inferred."
+      }
+    ]
+  },
+  {
+    "id": "nexis-collaborates-oaxaca-ciberseguro",
+    "from_id": "nexis-oaxaca",
+    "to_id": "oaxaca-ciberseguro",
+    "kind": "partnered_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-nexis-alliances",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed collaborator; specific joint event also documented."
+      }
+    ]
+  },
+  {
+    "id": "nexis-collaborates-linuxeros",
+    "from_id": "nexis-oaxaca",
+    "to_id": "linuxeros-zapopan",
+    "kind": "partnered_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-nexis-alliances",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed community collaborator; no formal membership inferred."
+      }
+    ]
+  },
+  {
+    "id": "mexai-meets-hackergarage",
+    "from_id": "mexai-community",
+    "to_id": "hacker-garage",
+    "kind": "hosted_at",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-mexai-community",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer profile describes recurring meetings at HackerGarage; not exclusive venue."
+      }
+    ]
   }
 ]
