@@ -6,8 +6,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "0xc-tech"
   },
   {
     "id": "posadev-aws-colima",
@@ -56,8 +56,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "calzada-code"
   },
   {
     "id": "posadev-chidas-tech",
@@ -66,8 +66,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "chidas-tech"
   },
   {
     "id": "posadev-cloud-native-cdmx",
@@ -86,8 +86,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "code-miu"
   },
   {
     "id": "posadev-codificadas",
@@ -96,8 +96,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "codificadas-mx"
   },
   {
     "id": "posadev-cyberkittys",
@@ -106,8 +106,18 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "unresolved",
+    "resolved_entity_id": null,
+    "rationale": "Organizer roster and announcement confirm label but no independent identity, location or mission; cybersecurity specialization cannot be inferred from name.",
+    "review_evidence": [
+      {
+        "source_id": "s-cyberkittys-announcement",
+        "fields": [
+          "name"
+        ],
+        "note": "Archived Posadev November 20 announcement names Cyberkittys but supplies no specific mission."
+      }
+    ]
   },
   {
     "id": "posadev-embedded-systems-geeks",
@@ -126,8 +136,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "es-blockchain"
   },
   {
     "id": "posadev-gdg-guadalajara",
@@ -156,8 +166,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "gluch"
   },
   {
     "id": "posadev-guayaba-devs",

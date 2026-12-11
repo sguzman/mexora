@@ -642,5 +642,263 @@
         "note": "Official GDG listing identifies collaborative second 2026 coding session with MDC at HackerGarage."
       }
     ]
+  },
+  {
+    "id": "0xc-tech",
+    "name": "0xC",
+    "kind": "community",
+    "description": "Student-origin technology community promoting access to technology and peer learning.",
+    "topics": [
+      "software",
+      "student learning"
+    ],
+    "scope": "unknown",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://www.linkedin.com/company/0xcommunity",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-0xc-tech",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "website"
+        ],
+        "note": "Organization profile describes student origins and Posadev 2025 participation."
+      }
+    ]
+  },
+  {
+    "id": "calzada-code",
+    "name": "Calzada Code",
+    "kind": "community",
+    "description": "Software engineering community organizing technical talks and networking, with a stated monthly meetup schedule.",
+    "topics": [
+      "software engineering"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Guanajuato",
+        "city": "León",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Community service area"
+      }
+    ],
+    "website": "https://calzadacode.dev/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-calzada-code",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Official site states third-Wednesday meetings at Estación Madero; León corroborated by archived organizational social posts."
+      },
+      {
+        "source_id": "s-calzada-leon",
+        "fields": [
+          "locations",
+          "scope"
+        ],
+        "note": "Archived organizational posts identify León OpenHack and Estación Madero."
+      }
+    ],
+    "recurrence": "Third Wednesday of each month, as stated on official site"
+  },
+  {
+    "id": "chidas-tech",
+    "name": "CHIDAS TECH",
+    "kind": "community",
+    "description": "Technology community participating in collaborative learning and networking events in Mexico.",
+    "topics": [
+      "technology",
+      "professional networking"
+    ],
+    "scope": "unknown",
+    "status": "active",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Ciudad de México",
+        "city": "Ciudad de México",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Documented event location, not headquarters"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-chidas-tech",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "status"
+        ],
+        "note": "Co-organized Posada 404 listing for December 17 2026 in CDMX; location is event activity, not headquarters."
+      }
+    ]
+  },
+  {
+    "id": "code-miu",
+    "name": "Code Miu",
+    "kind": "community",
+    "description": "Technology community identified by Posadev as a participant in knowledge sharing and networking.",
+    "topics": [
+      "technology"
+    ],
+    "scope": "unknown",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-code-miu",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics"
+        ],
+        "note": "Tech Quiero repost of Posadev announcement confirms name and general community role; own channel and specific mission unverified."
+      }
+    ]
+  },
+  {
+    "id": "codificadas-mx",
+    "name": "Codificadas MX",
+    "kind": "community",
+    "description": "Community for women interested in programming and technology, as described by Posadev.",
+    "topics": [
+      "programming",
+      "technology education"
+    ],
+    "scope": "unknown",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-codificadas-mx",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics"
+        ],
+        "note": "Archived Posadev November 14 announcement explicitly names Codificadas MX; do not merge with similarly named TCS competitive programming contest."
+      }
+    ]
+  },
+  {
+    "id": "es-blockchain",
+    "name": "Es Blockchain",
+    "kind": "community",
+    "description": "Educational initiative offering blockchain and related technology courses, workshops and events, especially for university learners.",
+    "topics": [
+      "blockchain",
+      "Web3",
+      "AI"
+    ],
+    "scope": "national",
+    "status": "active",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Puebla",
+        "city": "Puebla",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Documented event location, not headquarters"
+      }
+    ],
+    "website": "https://www.linkedin.com/company/3sblockchain",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-es-blockchain",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website",
+          "status"
+        ],
+        "note": "Organization profile describes education mission and 2026 event partnerships; official Puebla hackathon site supports event location."
+      },
+      {
+        "source_id": "s-es-blockchain-puebla",
+        "fields": [
+          "locations",
+          "scope"
+        ],
+        "note": "Official event site describes Puebla chapter and Mexican blockchain education."
+      }
+    ]
+  },
+  {
+    "id": "gluch",
+    "name": "Grupo de Usuarios de Linux de Chihuahua",
+    "kind": "community",
+    "description": "Linux and free-software community in Chihuahua.",
+    "topics": [
+      "Linux",
+      "open source"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Chihuahua",
+        "city": "Chihuahua",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Community service area"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-gluch",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations"
+        ],
+        "note": "Independent directory reports August 2025 in-person meeting in Chihuahua; current group-controlled channel unverified."
+      }
+    ]
   }
 ]

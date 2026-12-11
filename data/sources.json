@@ -180,5 +180,82 @@
     "kind": "primary_event_or_group_site",
     "accessed_on": "2026-12-11",
     "note": "Group announces official CNCF chapter status."
+  },
+  {
+    "id": "s-calzada-leon",
+    "url": "https://igdatahub.com/profile/calzada.code/",
+    "kind": "secondary_archive",
+    "accessed_on": "2026-12-11",
+    "note": "Archived organizational posts identify León OpenHack and Estación Madero."
+  },
+  {
+    "id": "s-es-blockchain-puebla",
+    "url": "https://aleph-hackathon.esblockchain.org/",
+    "kind": "primary_event_site",
+    "accessed_on": "2026-12-11",
+    "note": "Official event site describes Puebla chapter and Mexican blockchain education."
+  },
+  {
+    "id": "s-codificadas-tcs",
+    "url": "https://tcscodificadas.com/",
+    "kind": "primary_event_site",
+    "accessed_on": "2026-12-11",
+    "note": "Separate TCS regional contest; no evidence it is identical to Codificadas MX."
+  },
+  {
+    "id": "s-cyberkittys-announcement",
+    "url": "https://www.xitter.gq/posadev",
+    "kind": "secondary_archive",
+    "accessed_on": "2026-12-11",
+    "note": "Archived Posadev November 20 announcement names Cyberkittys but supplies no specific mission."
+  },
+  {
+    "id": "s-0xc-tech",
+    "url": "https://www.linkedin.com/company/0xcommunity",
+    "kind": "organization_or_event_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Organization profile describes student origins and Posadev 2025 participation."
+  },
+  {
+    "id": "s-calzada-code",
+    "url": "https://calzadacode.dev/",
+    "kind": "organization_or_event_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Official site states third-Wednesday meetings at Estación Madero; León corroborated by archived organizational social posts."
+  },
+  {
+    "id": "s-chidas-tech",
+    "url": "https://luma.com/4e5w6dgi",
+    "kind": "organization_or_event_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Co-organized Posada 404 listing for December 17 2026 in CDMX; location is event activity, not headquarters."
+  },
+  {
+    "id": "s-code-miu",
+    "url": "https://mx.linkedin.com/company/tech-quiero",
+    "kind": "secondary_directory_or_archive",
+    "accessed_on": "2026-12-11",
+    "note": "Tech Quiero repost of Posadev announcement confirms name and general community role; own channel and specific mission unverified."
+  },
+  {
+    "id": "s-codificadas-mx",
+    "url": "https://www.nitter.gq/posadev",
+    "kind": "secondary_directory_or_archive",
+    "accessed_on": "2026-12-11",
+    "note": "Archived Posadev November 14 announcement explicitly names Codificadas MX; do not merge with similarly named TCS competitive programming contest."
+  },
+  {
+    "id": "s-es-blockchain",
+    "url": "https://www.linkedin.com/company/3sblockchain",
+    "kind": "organization_or_event_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Organization profile describes education mission and 2026 event partnerships; official Puebla hackathon site supports event location."
+  },
+  {
+    "id": "s-gluch",
+    "url": "https://github.com/manuel-rabade/comunidades",
+    "kind": "secondary_directory_or_archive",
+    "accessed_on": "2026-12-11",
+    "note": "Independent directory reports August 2025 in-person meeting in Chihuahua; current group-controlled channel unverified."
   }
 ]

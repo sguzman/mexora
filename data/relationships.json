@@ -232,5 +232,149 @@
         "note": "Event-specific coding session collaboration; not a standing partnership."
       }
     ]
+  },
+  {
+    "id": "0xc-tech-promotes-posadev-2026",
+    "from_id": "0xc-tech",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed among allied communities supporting promotion; no sponsorship inferred."
+      }
+    ]
+  },
+  {
+    "id": "calzada-code-promotes-posadev-2026",
+    "from_id": "calzada-code",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed among allied communities supporting promotion; no sponsorship inferred."
+      }
+    ]
+  },
+  {
+    "id": "chidas-tech-promotes-posadev-2026",
+    "from_id": "chidas-tech",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed among allied communities supporting promotion; no sponsorship inferred."
+      }
+    ]
+  },
+  {
+    "id": "code-miu-promotes-posadev-2026",
+    "from_id": "code-miu",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed among allied communities supporting promotion; no sponsorship inferred."
+      }
+    ]
+  },
+  {
+    "id": "codificadas-mx-promotes-posadev-2026",
+    "from_id": "codificadas-mx",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed among allied communities supporting promotion; no sponsorship inferred."
+      }
+    ]
+  },
+  {
+    "id": "es-blockchain-promotes-posadev-2026",
+    "from_id": "es-blockchain",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed among allied communities supporting promotion; no sponsorship inferred."
+      }
+    ]
+  },
+  {
+    "id": "gluch-promotes-posadev-2026",
+    "from_id": "gluch",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed among allied communities supporting promotion; no sponsorship inferred."
+      }
+    ]
+  },
+  {
+    "id": "chidas-tech-cloud-native-cdmx-posada-404",
+    "from_id": "chidas-tech",
+    "to_id": "cloud-native-cdmx",
+    "kind": "partnered_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-chidas-tech",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Jointly announced December 17 event with FinOps Foundation Mexico; event-specific planned collaboration, not standing partnership or completed event."
+      }
+    ]
   }
 ]
