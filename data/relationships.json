@@ -70,5 +70,167 @@
         "note": "Listed among communities supporting promotion of the 2026 event; not evidence of sponsorship or formal membership."
       }
     ]
+  },
+  {
+    "id": "aws-ug-colima-promotes-posadev-2026",
+    "from_id": "aws-ug-colima",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed allied community; no sponsorship or formal membership inferred."
+      }
+    ]
+  },
+  {
+    "id": "aws-sbg-univa-promotes-posadev-2026",
+    "from_id": "aws-sbg-univa",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed allied community; no sponsorship or formal membership inferred."
+      }
+    ]
+  },
+  {
+    "id": "aws-sbg-unam-promotes-posadev-2026",
+    "from_id": "aws-sbg-unam",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed allied community; no sponsorship or formal membership inferred."
+      }
+    ]
+  },
+  {
+    "id": "aws-ug-mariachi-builders-promotes-posadev-2026",
+    "from_id": "aws-ug-mariachi-builders",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed allied community; no sponsorship or formal membership inferred."
+      }
+    ]
+  },
+  {
+    "id": "cloud-native-cdmx-promotes-posadev-2026",
+    "from_id": "cloud-native-cdmx",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed allied community; no sponsorship or formal membership inferred."
+      }
+    ]
+  },
+  {
+    "id": "gdg-tijuana-promotes-posadev-2026",
+    "from_id": "gdg-tijuana",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed allied community; no sponsorship or formal membership inferred."
+      }
+    ]
+  },
+  {
+    "id": "embedded-geeks-guadalajara-promotes-posadev-2026",
+    "from_id": "embedded-geeks-guadalajara",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed allied community; no sponsorship or formal membership inferred."
+      }
+    ]
+  },
+  {
+    "id": "mobile-developer-community-promotes-posadev-2026",
+    "from_id": "mobile-developer-community",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed allied community; no sponsorship or formal membership inferred."
+      }
+    ]
+  },
+  {
+    "id": "mdc-collaborated-with-gdg-gdl-2026",
+    "from_id": "mobile-developer-community",
+    "to_id": "gdg-guadalajara",
+    "kind": "partnered_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-mdc-gdg-coding",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Event-specific coding session collaboration; not a standing partnership."
+      }
+    ]
   }
 ]

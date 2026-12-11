@@ -103,5 +103,82 @@
     "kind": "historical_event_listing",
     "accessed_on": "2026-12-11",
     "note": "Lists GDL DevComms and Guadalajara Java Users Group among participating communities."
+  },
+  {
+    "id": "s-aws-ug-colima",
+    "url": "https://www.meetup.com/es-es/aws-user-group-colima/",
+    "kind": "organization_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Group listing and Meetup topic directory identify Colima; recent dated activity not checked."
+  },
+  {
+    "id": "s-aws-sbg-univa",
+    "url": "https://www.meetup.com/aws-sbg-at-atemajac-valley-university-zapopan-campus/",
+    "kind": "organization_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Group page identifies Atemajac Valley University Zapopan campus and lists October 2026 events. Student Community Day site erroneously expands UNIVA as Universidad del Valle de México; use group page."
+  },
+  {
+    "id": "s-aws-sbg-unam",
+    "url": "https://www.meetup.com/aws-sbg-at-unam/",
+    "kind": "organization_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Student-run group page describes cloud learning and links shared AWS UNAM channels; multiple campus listings exist; umbrella/campus boundaries need follow-up."
+  },
+  {
+    "id": "s-aws-ug-mariachi-builders",
+    "url": "https://www.meetup.com/aws-user-group-mariachi-builders/",
+    "kind": "organization_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Group page describes inaugural event in Ocotlán with TecNM student group CardenalITOs; city is event location, not established headquarters."
+  },
+  {
+    "id": "s-cloud-native-cdmx",
+    "url": "https://ocgroups.dev/cncf/group/e5vgp72",
+    "kind": "organization_channel",
+    "accessed_on": "2026-12-11",
+    "note": "CNCF community platform describes official chapter and lists November 10 2026 platform engineering event; official chapter announcement corroborates affiliation."
+  },
+  {
+    "id": "s-gdg-tijuana",
+    "url": "https://gdg.community.dev/gdg-tijuana/",
+    "kind": "organization_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Official chapter describes local developer mission and lists DevFest November 13 2026; no upcoming events shown at review."
+  },
+  {
+    "id": "s-embedded-geeks-guadalajara",
+    "url": "https://es.linkedin.com/posts/posadev_posadev2026-embeddedgeeksguadalajara-embeddedsystems-activity-7531804564627456000-zdRB",
+    "kind": "event_organizer_source",
+    "accessed_on": "2026-12-11",
+    "note": "Posadev organizer identifies group and technical focus; independent group channel not established."
+  },
+  {
+    "id": "s-mobile-developer-community",
+    "url": "https://linktr.ee/mdcommunity",
+    "kind": "organization_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Group channel describes mobile specialization; GDG event page confirms 2026 collaborative coding session at HackerGarage in Guadalajara."
+  },
+  {
+    "id": "s-mdc-gdg-coding",
+    "url": "https://gdg.community.dev/events/details/google-gdg-guadalajara-presents-code-amp-chill/",
+    "kind": "primary_event_or_group_site",
+    "accessed_on": "2026-12-11",
+    "note": "Official GDG listing identifies collaborative second 2026 coding session with MDC at HackerGarage."
+  },
+  {
+    "id": "s-aws-student-day-2026",
+    "url": "https://studentcommunitydaymexico.com/en",
+    "kind": "primary_event_or_group_site",
+    "accessed_on": "2026-12-11",
+    "note": "Event discovery: seven organizing student groups; UNIVA expansion conflicts with its own group page."
+  },
+  {
+    "id": "s-cloud-native-cdmx-announcement",
+    "url": "https://es.linkedin.com/posts/cloud-native-mexico-city_tenemos-una-gran-noticia-para-la-comunidad-activity-7434651316393508864-pUtm",
+    "kind": "primary_event_or_group_site",
+    "accessed_on": "2026-12-11",
+    "note": "Group announces official CNCF chapter status."
   }
 ]

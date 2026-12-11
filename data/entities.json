@@ -299,5 +299,348 @@
         "note": "Organizer recap reports third Guadalajara edition in 2026; precise umbrella structure and geographic remit remain unknown."
       }
     ]
+  },
+  {
+    "id": "aws-ug-colima",
+    "name": "AWS User Group Colima",
+    "kind": "community",
+    "description": "AWS User Group Colima: developer community focused on AWS, cloud.",
+    "topics": [
+      "AWS",
+      "cloud"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Colima",
+        "city": "Colima",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Community service area"
+      }
+    ],
+    "website": "https://www.meetup.com/es-es/aws-user-group-colima/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-aws-ug-colima",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Group listing and Meetup topic directory identify Colima; recent dated activity not checked."
+      }
+    ]
+  },
+  {
+    "id": "aws-sbg-univa",
+    "name": "AWS Student Builder Group UNIVA",
+    "kind": "community",
+    "description": "AWS Student Builder Group UNIVA: student-led learning group focused on AWS, cloud, student learning.",
+    "topics": [
+      "AWS",
+      "cloud",
+      "student learning"
+    ],
+    "scope": "local",
+    "status": "active",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Zapopan",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Community service area"
+      }
+    ],
+    "website": "https://www.meetup.com/aws-sbg-at-atemajac-valley-university-zapopan-campus/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-aws-sbg-univa",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website",
+          "status"
+        ],
+        "note": "Group page identifies Atemajac Valley University Zapopan campus and lists October 2026 events. Student Community Day site erroneously expands UNIVA as Universidad del Valle de México; use group page."
+      }
+    ]
+  },
+  {
+    "id": "aws-sbg-unam",
+    "name": "AWS Student Builder Group UNAM",
+    "kind": "community",
+    "description": "AWS Student Builder Group UNAM: student-led learning group focused on AWS, cloud, AI, security.",
+    "topics": [
+      "AWS",
+      "cloud",
+      "AI",
+      "security"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Ciudad de México",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Community service area"
+      }
+    ],
+    "website": "https://www.meetup.com/aws-sbg-at-unam/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-aws-sbg-unam",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Student-run group page describes cloud learning and links shared AWS UNAM channels; multiple campus listings exist; umbrella/campus boundaries need follow-up."
+      }
+    ]
+  },
+  {
+    "id": "aws-ug-mariachi-builders",
+    "name": "AWS User Group Mariachi Builders",
+    "kind": "community",
+    "description": "AWS User Group Mariachi Builders: developer community focused on AWS, cloud, engineering.",
+    "topics": [
+      "AWS",
+      "cloud",
+      "engineering"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Ocotlán",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Documented event location, not headquarters"
+      }
+    ],
+    "website": "https://www.meetup.com/aws-user-group-mariachi-builders/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-aws-ug-mariachi-builders",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Group page describes inaugural event in Ocotlán with TecNM student group CardenalITOs; city is event location, not established headquarters."
+      }
+    ]
+  },
+  {
+    "id": "cloud-native-cdmx",
+    "name": "Cloud Native CDMX",
+    "kind": "community",
+    "description": "Cloud Native CDMX: developer community focused on Kubernetes, DevOps, observability, open source.",
+    "topics": [
+      "Kubernetes",
+      "DevOps",
+      "observability",
+      "open source"
+    ],
+    "scope": "local",
+    "status": "active",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Ciudad de México",
+        "city": "Ciudad de México",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Community service area"
+      }
+    ],
+    "website": "https://ocgroups.dev/cncf/group/e5vgp72",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cloud-native-cdmx",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website",
+          "status"
+        ],
+        "note": "CNCF community platform describes official chapter and lists November 10 2026 platform engineering event; official chapter announcement corroborates affiliation."
+      },
+      {
+        "source_id": "s-cloud-native-cdmx-announcement",
+        "fields": [
+          "description"
+        ],
+        "note": "Group announces official CNCF chapter status."
+      }
+    ]
+  },
+  {
+    "id": "gdg-tijuana",
+    "name": "GDG Tijuana",
+    "kind": "community",
+    "description": "GDG Tijuana: developer community focused on software development, AI, security.",
+    "topics": [
+      "software development",
+      "AI",
+      "security"
+    ],
+    "scope": "local",
+    "status": "active",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Baja California",
+        "city": "Tijuana",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Community service area"
+      }
+    ],
+    "website": "https://gdg.community.dev/gdg-tijuana/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-gdg-tijuana",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website",
+          "status"
+        ],
+        "note": "Official chapter describes local developer mission and lists DevFest November 13 2026; no upcoming events shown at review."
+      }
+    ]
+  },
+  {
+    "id": "embedded-geeks-guadalajara",
+    "name": "Embedded Geeks Guadalajara",
+    "kind": "community",
+    "description": "Embedded Geeks Guadalajara: technical community focused on embedded systems.",
+    "topics": [
+      "embedded systems"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Community service area"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-embedded-geeks-guadalajara",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations"
+        ],
+        "note": "Posadev organizer identifies group and technical focus; independent group channel not established."
+      }
+    ]
+  },
+  {
+    "id": "mobile-developer-community",
+    "name": "Mobile Developer Community",
+    "kind": "community",
+    "description": "Mobile Developer Community: developer community focused on mobile software development.",
+    "topics": [
+      "mobile software development"
+    ],
+    "scope": "local",
+    "status": "active",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Documented event location"
+      }
+    ],
+    "website": "https://linktr.ee/mdcommunity",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-mobile-developer-community",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website",
+          "status"
+        ],
+        "note": "Group channel describes mobile specialization; GDG event page confirms 2026 collaborative coding session at HackerGarage in Guadalajara."
+      },
+      {
+        "source_id": "s-mdc-gdg-coding",
+        "fields": [
+          "locations",
+          "status"
+        ],
+        "note": "Official GDG listing identifies collaborative second 2026 coding session with MDC at HackerGarage."
+      }
+    ]
   }
 ]

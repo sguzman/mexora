@@ -16,8 +16,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "aws-ug-colima"
   },
   {
     "id": "posadev-aws-sbg-univa",
@@ -26,8 +26,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "aws-sbg-univa"
   },
   {
     "id": "posadev-aws-student-builder-group-unam",
@@ -36,8 +36,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "aws-sbg-unam"
   },
   {
     "id": "posadev-aws-ug-mariachi-builders",
@@ -46,8 +46,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "aws-ug-mariachi-builders"
   },
   {
     "id": "posadev-calzada-code",
@@ -76,8 +76,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "cloud-native-cdmx"
   },
   {
     "id": "posadev-code-miu",
@@ -116,8 +116,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "embedded-geeks-guadalajara"
   },
   {
     "id": "posadev-es-blockchain",
@@ -146,8 +146,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "gdg-tijuana"
   },
   {
     "id": "posadev-gluch",
@@ -237,8 +237,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "mobile-developer-community"
   },
   {
     "id": "posadev-movaira",
