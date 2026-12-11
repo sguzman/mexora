@@ -15,13 +15,13 @@
     "id": "C02",
     "name": "Jalisco ecosystem",
     "acceptance": "Research regional coalitions, chambers, associations, communities, conferences and workshops across municipalities",
-    "status": "active"
+    "status": "complete"
   },
   {
     "id": "C03",
     "name": "National umbrella organizations",
     "acceptance": "Trade bodies, engineering societies, alliances, industry clusters and national professional networks",
-    "status": "queued"
+    "status": "active"
   },
   {
     "id": "C04",

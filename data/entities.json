@@ -2246,6 +2246,14 @@
         "latitude": null,
         "longitude": null,
         "note": "Officially listed center municipality; exact venue unverified"
+      },
+      {
+        "state": "Jalisco",
+        "city": "Lagos de Moreno",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported inaugurated May 2025; omitted from current central directory; operating status unknown"
       }
     ],
     "website": "https://redi.jalisco.gob.mx/",
@@ -2263,6 +2271,20 @@
           "website"
         ],
         "note": "Official network page lists 11 municipalities and services."
+      },
+      {
+        "source_id": "s-redi-lagos-opening",
+        "fields": [
+          "locations"
+        ],
+        "note": "May 2025 independent report identifies new site as twelfth center."
+      },
+      {
+        "source_id": "s-redi-directory-recheck",
+        "fields": [
+          "locations"
+        ],
+        "note": "Central directory still enumerates eleven municipalities; omission does not establish closure."
       }
     ]
   },
@@ -2832,7 +2854,10 @@
     "topics": [
       "innovation",
       "entrepreneurship",
-      "training"
+      "training",
+      "agroindustry",
+      "tourism",
+      "commerce"
     ],
     "scope": "local",
     "status": "unknown",
@@ -2847,7 +2872,7 @@
         "note": "Municipality-level location only"
       }
     ],
-    "website": "https://redi.jalisco.gob.mx/blog/eventos-redi-cocula/",
+    "website": "https://redicocula.jalisco.gob.mx/",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -2867,6 +2892,14 @@
           "website"
         ],
         "note": "Official center-specific page or event archive."
+      },
+      {
+        "source_id": "s-redi-cocula-recheck",
+        "fields": [
+          "website",
+          "topics"
+        ],
+        "note": "Official center page describes agroindustrial, tourism and commercial innovation and labels region Lagunas; administrative scheme may differ."
       }
     ]
   },
@@ -2956,7 +2989,10 @@
     "topics": [
       "innovation",
       "entrepreneurship",
-      "training"
+      "training",
+      "agroindustry",
+      "livestock",
+      "fisheries"
     ],
     "scope": "local",
     "status": "unknown",
@@ -2971,7 +3007,7 @@
         "note": "Municipality-level location only"
       }
     ],
-    "website": "https://redi.jalisco.gob.mx/reditamazula/",
+    "website": "https://reditamazula.jalisco.gob.mx/",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -2991,6 +3027,14 @@
           "website"
         ],
         "note": "Official center-specific page or event archive."
+      },
+      {
+        "source_id": "s-redi-tamazula-recheck",
+        "fields": [
+          "website",
+          "topics"
+        ],
+        "note": "Official center page identifies Sureste and agroindustrial, livestock and fisheries innovation."
       }
     ]
   },
@@ -4509,5 +4553,279 @@
     ],
     "start_date": "2026-10-28",
     "end_date": "2026-10-29"
+  },
+  {
+    "id": "line-culagos",
+    "name": "Laboratorio de Innovación y Emprendimiento (LINE)",
+    "kind": "other",
+    "description": "University laboratory supporting entrepreneurial projects in Altos Norte.",
+    "topics": [
+      "innovation",
+      "entrepreneurship"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Lagos de Moreno",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional or regional service area; exact coordinates unverified"
+      }
+    ],
+    "website": "https://www.vicerrectoriaacademica.udg.mx/emprendimiento-e-innovacion/red-de-centros-de-emprendimiento/culagos-laboratorio-de-innovacion-y-emprendimiento-line",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-line-culagos",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "University laboratory supporting entrepreneurial projects in Altos Norte."
+      }
+    ]
+  },
+  {
+    "id": "culagos",
+    "name": "Centro Universitario de los Lagos",
+    "kind": "academic_unit",
+    "description": "Regional university campus providing science and technology education in Altos Norte.",
+    "topics": [
+      "science",
+      "technology education"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Lagos de Moreno",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional or regional service area; exact coordinates unverified"
+      }
+    ],
+    "website": "https://udg.mx/centros-universitarios/culagos",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-culagos",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Regional university campus providing science and technology education in Altos Norte."
+      }
+    ]
+  },
+  {
+    "id": "redi-lagos-de-moreno",
+    "name": "REDi Lagos de Moreno",
+    "kind": "other",
+    "description": "Innovation center inaugurated in May 2025 at Tecnológico Superior de Jalisco; reported as twelfth REDi center, absent from current central directory. Current operating status unknown.",
+    "topics": [
+      "innovation",
+      "coworking",
+      "prototyping"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Lagos de Moreno",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional or regional service area; exact coordinates unverified"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redi-lagos-de-moreno",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations"
+        ],
+        "note": "Innovation center inaugurated in May 2025 at Tecnológico Superior de Jalisco; reported as twelfth REDi center, absent from current central directory. Current operating status unknown."
+      }
+    ]
+  },
+  {
+    "id": "ceidtam-jalisco",
+    "name": "Comité Estatal de Investigación y Desarrollo Tecnológico Agropecuario y del Mar (CEIDTAM)",
+    "kind": "coalition",
+    "description": "Committee supporting research, science and technology at agricultural and maritime technical education institutions in Jalisco; directory includes CBTA 19 in Sayula.",
+    "topics": [
+      "agricultural technology",
+      "research",
+      "technical education"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional or regional service area; exact coordinates unverified"
+      }
+    ],
+    "website": "https://ceidtamjalisco.gob.mx/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ceidtam-jalisco",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Committee supporting research, science and technology at agricultural and maritime technical education institutions in Jalisco; directory includes CBTA 19 in Sayula."
+      }
+    ]
+  },
+  {
+    "id": "cbta-19-sayula",
+    "name": "Centro de Bachillerato Tecnológico Agropecuario 19",
+    "kind": "academic_unit",
+    "description": "Agricultural technical education institution listed in the state committee directory.",
+    "topics": [
+      "agricultural technology",
+      "technical education"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Sayula",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional or regional service area; exact coordinates unverified"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cbta-19-sayula",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations"
+        ],
+        "note": "Agricultural technical education institution listed in the state committee directory."
+      }
+    ]
+  },
+  {
+    "id": "tecnologico-tamazula",
+    "name": "Tecnológico Mario Molina — Unidad Académica Tamazula",
+    "kind": "academic_unit",
+    "description": "State technical higher education unit incorporated into Tecnológico Mario Molina by 2016 decree; serves regional productive and social sectors.",
+    "topics": [
+      "engineering",
+      "technical education"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Tamazula de Gordiano",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional or regional service area; exact coordinates unverified"
+      }
+    ],
+    "website": "https://transparencia.info.jalisco.gob.mx/transparencia/organismo/109",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-tecnologico-tamazula",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "State technical higher education unit incorporated into Tecnológico Mario Molina by 2016 decree; serves regional productive and social sectors."
+      }
+    ]
+  },
+  {
+    "id": "hackathon-jalisco-internacional",
+    "name": "Hackathon Jalisco Internacional",
+    "kind": "hackathon",
+    "description": "Technical challenge event connecting students and recent graduates with industrial and social problems; participant roster includes a school in Zacoalco de Torres.",
+    "topics": [
+      "engineering",
+      "innovation",
+      "collaboration"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional or regional service area; exact coordinates unverified"
+      }
+    ],
+    "website": "https://solacyt.org/plataforma/index.php/hackathon",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-hackathon-jalisco-internacional",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Technical challenge event connecting students and recent graduates with industrial and social problems; participant roster includes a school in Zacoalco de Torres."
+      }
+    ]
   }
 ]

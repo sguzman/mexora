@@ -1744,5 +1744,59 @@
         "note": "Financial/program support credited for 2026B edition only."
       }
     ]
+  },
+  {
+    "id": "line-culagos-part_of-culagos",
+    "from_id": "line-culagos",
+    "to_id": "culagos",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-line-culagos",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "University directory identifies laboratory as part of campus."
+      }
+    ]
+  },
+  {
+    "id": "redi-lagos-de-moreno-part_of-redi-jalisco",
+    "from_id": "redi-lagos-de-moreno",
+    "to_id": "redi-jalisco",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redi-lagos-opening",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Historical inauguration of branch; current operations unconfirmed."
+      }
+    ]
+  },
+  {
+    "id": "cbta-19-sayula-associated_with-ceidtam-jalisco",
+    "from_id": "cbta-19-sayula",
+    "to_id": "ceidtam-jalisco",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ceidtam-jalisco",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Committee directory lists institution; no legal membership inference."
+      }
+    ]
   }
 ]

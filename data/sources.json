@@ -1153,5 +1153,96 @@
     "kind": "primary_institutional_site",
     "accessed_on": "2026-12-11",
     "note": "State higher education directory identifies El Grullo as academic unit of Tecnológico Superior de Jalisco; avoid creating duplicate standalone legacy entity."
+  },
+  {
+    "id": "s-line-culagos",
+    "url": "https://www.vicerrectoriaacademica.udg.mx/emprendimiento-e-innovacion/red-de-centros-de-emprendimiento/culagos-laboratorio-de-innovacion-y-emprendimiento-line",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "University laboratory supporting entrepreneurial projects in Altos Norte."
+  },
+  {
+    "id": "s-culagos",
+    "url": "https://udg.mx/centros-universitarios/culagos",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Regional university campus providing science and technology education in Altos Norte."
+  },
+  {
+    "id": "s-redi-lagos-de-moreno",
+    "url": "https://www.cronica.com.mx/jalisco/guadalajara/2025/05/15/inauguran-centro-redi-en-lagos-de-moreno/",
+    "kind": "supporting_source",
+    "accessed_on": "2026-12-11",
+    "note": "Innovation center inaugurated in May 2025 at Tecnológico Superior de Jalisco; reported as twelfth REDi center, absent from current central directory. Current operating status unknown."
+  },
+  {
+    "id": "s-ceidtam-jalisco",
+    "url": "https://ceidtamjalisco.gob.mx/",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Committee supporting research, science and technology at agricultural and maritime technical education institutions in Jalisco; directory includes CBTA 19 in Sayula."
+  },
+  {
+    "id": "s-cbta-19-sayula",
+    "url": "https://ceidtamjalisco.gob.mx/",
+    "kind": "supporting_source",
+    "accessed_on": "2026-12-11",
+    "note": "Agricultural technical education institution listed in the state committee directory."
+  },
+  {
+    "id": "s-tecnologico-tamazula",
+    "url": "https://transparencia.info.jalisco.gob.mx/transparencia/organismo/109",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "State technical higher education unit incorporated into Tecnológico Mario Molina by 2016 decree; serves regional productive and social sectors."
+  },
+  {
+    "id": "s-hackathon-jalisco-internacional",
+    "url": "https://solacyt.org/plataforma/index.php/hackathon",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Technical challenge event connecting students and recent graduates with industrial and social problems; participant roster includes a school in Zacoalco de Torres."
+  },
+  {
+    "id": "s-redi-lagos-opening",
+    "url": "https://siker.com.mx/jalisco/red-de-centros-de-innovacion-y-emprendimiento-estrena-sede-en-lagos-de-moreno/",
+    "kind": "institutional_or_supporting_source",
+    "accessed_on": "2026-12-11",
+    "note": "May 2025 independent report identifies new site as twelfth center."
+  },
+  {
+    "id": "s-redi-directory-recheck",
+    "url": "https://redi.jalisco.gob.mx/",
+    "kind": "institutional_or_supporting_source",
+    "accessed_on": "2026-12-11",
+    "note": "Central directory still enumerates eleven municipalities; omission does not establish closure."
+  },
+  {
+    "id": "s-redi-tamazula-recheck",
+    "url": "https://reditamazula.jalisco.gob.mx/",
+    "kind": "institutional_or_supporting_source",
+    "accessed_on": "2026-12-11",
+    "note": "Official center page identifies Sureste and agroindustrial, livestock and fisheries innovation."
+  },
+  {
+    "id": "s-redi-cocula-recheck",
+    "url": "https://redicocula.jalisco.gob.mx/",
+    "kind": "institutional_or_supporting_source",
+    "accessed_on": "2026-12-11",
+    "note": "Official center page describes agroindustrial, tourism and commercial innovation and labels region Lagunas; administrative scheme may differ."
+  },
+  {
+    "id": "s-lagunas-territorial",
+    "url": "https://ordenamientoterritorial.jalisco.gob.mx/lagunas",
+    "kind": "institutional_or_supporting_source",
+    "accessed_on": "2026-12-11",
+    "note": "Territorial planning page lists eight municipalities including Sayula and Zacoalco; different regionalization scheme from IIEG twelve-region survey."
+  },
+  {
+    "id": "s-redi-nauta-2025",
+    "url": "https://sicyt.jalisco.gob.mx/prensa/noticias/conoce-los-emprendimientos-y-empresas-seleccionad-2339",
+    "kind": "institutional_or_supporting_source",
+    "accessed_on": "2026-12-11",
+    "note": "State 2025 program selection includes Lagos de Moreno. No individual names copied."
   }
 ]
