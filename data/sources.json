@@ -1552,5 +1552,110 @@
     "kind": "primary_organization_site",
     "accessed_on": "2026-12-11",
     "note": "Civil society directory identifies Monterrey origin and office city."
+  },
+  {
+    "id": "s-index-nacional",
+    "url": "https://index.org.mx/quienes-somos/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "National umbrella organization representing export manufacturing associations."
+  },
+  {
+    "id": "s-clutig",
+    "url": "https://clutig.com/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Regional ICT business cluster participating in Guanajuato's industrial cluster strategy."
+  },
+  {
+    "id": "s-amcid",
+    "url": "https://www.amcid.org/page/acerca-de-2",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Academic association developing cybersecurity capabilities and promoting digital rights and legal research."
+  },
+  {
+    "id": "s-iaap-mexico",
+    "url": "https://iaapchapters.org/mexico/sobre-nosotros/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Mexican chapter of the International Association of Accessibility Professionals, founded in 2018, promoting professional education and accessibility."
+  },
+  {
+    "id": "s-ujai",
+    "url": "https://culagos.udg.mx/noticias/otorgan-reconocimiento-como-ingeniero-del-ano-2024-al-doctor-carlos-pelayo-ortiz-director",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Engineering association umbrella legally constituted in 2006, supporting collaboration among professional organizations and public and private institutions."
+  },
+  {
+    "id": "s-index-associations",
+    "url": "https://index.org.mx/asociaciones/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Current association directory; current about page reports 18 associations."
+  },
+  {
+    "id": "s-index-occidente-directory",
+    "url": "https://intranet.index.org.mx/intranet3/web/directorioAsociaciones.html",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Directory explicitly lists index Occidente; no personal contact details extracted."
+  },
+  {
+    "id": "s-index-legacy-count",
+    "url": "https://www.index.org.mx/files/index.html",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Legacy page reports 21 associations; date and roster changes unresolved."
+  },
+  {
+    "id": "s-amcid-legal-name",
+    "url": "https://www.amcid.org/page/terminos-y-condiciones-de-uso-aviso-legal",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Legal notice gives Academia Mexicana de Ciberseguridad y Derecho Digital A.C."
+  },
+  {
+    "id": "s-amcid-amcs-project",
+    "url": "https://www.amcid.org/page/ciberseguridad",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Academy names AMCS as collaborator in cybersecurity initiative."
+  },
+  {
+    "id": "s-fiadi-amcid",
+    "url": "https://www.fiadi.org/page/asociaciones",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "FIADI lists AMCID under variant Asociación Mexicana de Ciberseguridad y Derechos Digitales."
+  },
+  {
+    "id": "s-iaap-membership",
+    "url": "https://iaapchapters.org/mexico/membresia/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Chapter describes certification, education and professional networking."
+  },
+  {
+    "id": "s-clutig-state",
+    "url": "https://invierte.guanajuato.gob.mx/tecnologias-informacion/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State investment portal corroborates regional IT cluster context."
+  },
+  {
+    "id": "s-ujai-2026",
+    "url": "https://comicij.org.mx/2026/07/03/ing-bernardo-gutierrez-castillo-es-galardonado-con-la-medalla-ambrosio-ulloa/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Member organization reports UJAI July 2026 engineering recognition event."
+  },
+  {
+    "id": "s-amcs-allies-2026-12-11",
+    "url": "https://mexicociberseguro.org.mx/page/aliados",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Alliance identifies AMCID as ally."
   }
 ]

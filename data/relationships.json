@@ -2338,5 +2338,77 @@
         "note": "Historical agreement, current validity unknown."
       }
     ]
+  },
+  {
+    "id": "index-occidente-part_of-index-nacional",
+    "from_id": "index-occidente",
+    "to_id": "index-nacional",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-index-occidente-directory",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed regional association; not legal ownership."
+      }
+    ]
+  },
+  {
+    "id": "amcid-member_of-fiadi",
+    "from_id": "amcid",
+    "to_id": "fiadi",
+    "kind": "member_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-fiadi-amcid",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Federation lists AMCID under name variant; academy legal name retained."
+      }
+    ]
+  },
+  {
+    "id": "amcid-partnered_with-alianza-mexico-ciberseguro",
+    "from_id": "amcid",
+    "to_id": "alianza-mexico-ciberseguro",
+    "kind": "partnered_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-amcs-allies-2026-12-11",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed ally."
+      }
+    ]
+  },
+  {
+    "id": "ujai-member_of-umai",
+    "from_id": "ujai",
+    "to_id": "umai",
+    "kind": "member_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-umai-members",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed engineering umbrella member."
+      }
+    ]
   }
 ]

@@ -6147,5 +6147,198 @@
         "note": "Industry association representing financial technology businesses and promoting sector innovation."
       }
     ]
+  },
+  {
+    "id": "index-nacional",
+    "name": "Consejo Nacional de la Industria Maquiladora y Manufacturera de Exportación A.C. (index)",
+    "kind": "coalition",
+    "description": "National umbrella organization representing export manufacturing associations.",
+    "topics": [
+      "export manufacturing",
+      "industrial policy"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://index.org.mx/quienes-somos/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-index-nacional",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "National umbrella organization representing export manufacturing associations."
+      }
+    ]
+  },
+  {
+    "id": "clutig",
+    "name": "Clúster de Tecnologías de Información de Guanajuato (CLUTIG)",
+    "kind": "industry_cluster",
+    "description": "Regional ICT business cluster participating in Guanajuato's industrial cluster strategy.",
+    "topics": [
+      "IT",
+      "communications"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Guanajuato",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Service territory only"
+      }
+    ],
+    "website": "https://clutig.com/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-clutig",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Regional ICT business cluster participating in Guanajuato's industrial cluster strategy."
+      }
+    ]
+  },
+  {
+    "id": "amcid",
+    "name": "Academia Mexicana de Ciberseguridad y Derecho Digital A.C. (AMCID)",
+    "kind": "professional_society",
+    "description": "Academic association developing cybersecurity capabilities and promoting digital rights and legal research.",
+    "topics": [
+      "cybersecurity",
+      "digital law"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://www.amcid.org/page/acerca-de-2",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-amcid",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Academic association developing cybersecurity capabilities and promoting digital rights and legal research."
+      },
+      {
+        "source_id": "s-amcid-legal-name",
+        "fields": [
+          "name"
+        ],
+        "note": "Legal notice gives Academia Mexicana de Ciberseguridad y Derecho Digital A.C."
+      },
+      {
+        "source_id": "s-fiadi-amcid",
+        "fields": [
+          "aliases"
+        ],
+        "note": "FIADI lists AMCID under variant Asociación Mexicana de Ciberseguridad y Derechos Digitales."
+      }
+    ],
+    "aliases": [
+      "Asociación Mexicana de Ciberseguridad y Derechos Digitales (FIADI directory wording)"
+    ]
+  },
+  {
+    "id": "iaap-mexico",
+    "name": "IAAP Mexico Chapter",
+    "kind": "professional_society",
+    "description": "Mexican chapter of the International Association of Accessibility Professionals, founded in 2018, promoting professional education and accessibility.",
+    "topics": [
+      "digital accessibility",
+      "universal design"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://iaapchapters.org/mexico/sobre-nosotros/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-iaap-mexico",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Mexican chapter of the International Association of Accessibility Professionals, founded in 2018, promoting professional education and accessibility."
+      }
+    ]
+  },
+  {
+    "id": "ujai",
+    "name": "Unión Jalisciense de Agrupaciones de Ingenieros A.C.",
+    "kind": "coalition",
+    "description": "Engineering association umbrella legally constituted in 2006, supporting collaboration among professional organizations and public and private institutions.",
+    "topics": [
+      "engineering",
+      "professional collaboration"
+    ],
+    "scope": "regional",
+    "status": "active",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Service territory only"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ujai",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations"
+        ],
+        "note": "Engineering association umbrella legally constituted in 2006, supporting collaboration among professional organizations and public and private institutions."
+      },
+      {
+        "source_id": "s-ujai-2026",
+        "fields": [
+          "status"
+        ],
+        "note": "Member organization reports UJAI July 2026 engineering recognition event."
+      }
+    ]
   }
 ]

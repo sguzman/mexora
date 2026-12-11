@@ -1,0 +1,9 @@
+# C03 batch 04 — 2026-12-11
+
+- Consejo Nacional de la Industria Maquiladora y Manufacturera de Exportación A.C. (index) — National umbrella organization representing export manufacturing associations. [Source](https://index.org.mx/quienes-somos/).
+- Clúster de Tecnologías de Información de Guanajuato (CLUTIG) — Regional ICT business cluster participating in Guanajuato's industrial cluster strategy. [Source](https://clutig.com/).
+- Academia Mexicana de Ciberseguridad y Derecho Digital A.C. (AMCID) — Academic association developing cybersecurity capabilities and promoting digital rights and legal research. [Source](https://www.amcid.org/page/acerca-de-2).
+- IAAP Mexico Chapter — Mexican chapter of the International Association of Accessibility Professionals, founded in 2018, promoting professional education and accessibility. [Source](https://iaapchapters.org/mexico/sobre-nosotros/).
+- Unión Jalisciense de Agrupaciones de Ingenieros A.C. — Engineering association umbrella legally constituted in 2006, supporting collaboration among professional organizations and public and private institutions. [Source](https://culagos.udg.mx/noticias/otorgan-reconocimiento-como-ingeniero-del-ano-2024-al-doctor-carlos-pelayo-ortiz-director).
+
+index current about page reports 18 associations while legacy page reports 21. No blanket branch expansion until current roster reconciled. AMCID uses Academia in its legal notice, FIADI uses Asociación; retain name variant without duplicate. IAAP certification and training documented; CIAPEM event relationship not independently rechecked in this batch. UJAI confirmed member of UMAI and recent July 2026 activity. CLUTIG membership in AMCS not reverified in this batch; no edge added. Next: index current association roster, national semiconductor and aerospace coalitions, IEEE section directory, bounded C03 completion assessment. No personal records or coordinates.
