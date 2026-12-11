@@ -1,0 +1,162 @@
+[
+  {
+    "state": "Aguascalientes",
+    "status": "not_started",
+    "notes": []
+  },
+  {
+    "state": "Baja California",
+    "status": "not_started",
+    "notes": []
+  },
+  {
+    "state": "Baja California Sur",
+    "status": "not_started",
+    "notes": []
+  },
+  {
+    "state": "Campeche",
+    "status": "not_started",
+    "notes": []
+  },
+  {
+    "state": "Chiapas",
+    "status": "not_started",
+    "notes": []
+  },
+  {
+    "state": "Chihuahua",
+    "status": "not_started",
+    "notes": []
+  },
+  {
+    "state": "Ciudad de México",
+    "status": "not_started",
+    "notes": []
+  },
+  {
+    "state": "Coahuila",
+    "status": "not_started",
+    "notes": []
+  },
+  {
+    "state": "Colima",
+    "status": "not_started",
+    "notes": []
+  },
+  {
+    "state": "Durango",
+    "status": "not_started",
+    "notes": []
+  },
+  {
+    "state": "Estado de México",
+    "status": "not_started",
+    "notes": []
+  },
+  {
+    "state": "Guanajuato",
+    "status": "not_started",
+    "notes": []
+  },
+  {
+    "state": "Guerrero",
+    "status": "not_started",
+    "notes": []
+  },
+  {
+    "state": "Hidalgo",
+    "status": "not_started",
+    "notes": []
+  },
+  {
+    "state": "Jalisco",
+    "status": "not_started",
+    "notes": []
+  },
+  {
+    "state": "Michoacán",
+    "status": "not_started",
+    "notes": []
+  },
+  {
+    "state": "Morelos",
+    "status": "not_started",
+    "notes": []
+  },
+  {
+    "state": "Nayarit",
+    "status": "not_started",
+    "notes": []
+  },
+  {
+    "state": "Nuevo León",
+    "status": "not_started",
+    "notes": []
+  },
+  {
+    "state": "Oaxaca",
+    "status": "not_started",
+    "notes": []
+  },
+  {
+    "state": "Puebla",
+    "status": "not_started",
+    "notes": []
+  },
+  {
+    "state": "Querétaro",
+    "status": "not_started",
+    "notes": []
+  },
+  {
+    "state": "Quintana Roo",
+    "status": "not_started",
+    "notes": []
+  },
+  {
+    "state": "San Luis Potosí",
+    "status": "not_started",
+    "notes": []
+  },
+  {
+    "state": "Sinaloa",
+    "status": "not_started",
+    "notes": []
+  },
+  {
+    "state": "Sonora",
+    "status": "not_started",
+    "notes": []
+  },
+  {
+    "state": "Tabasco",
+    "status": "not_started",
+    "notes": []
+  },
+  {
+    "state": "Tamaulipas",
+    "status": "not_started",
+    "notes": []
+  },
+  {
+    "state": "Tlaxcala",
+    "status": "not_started",
+    "notes": []
+  },
+  {
+    "state": "Veracruz",
+    "status": "not_started",
+    "notes": []
+  },
+  {
+    "state": "Yucatán",
+    "status": "not_started",
+    "notes": []
+  },
+  {
+    "state": "Zacatecas",
+    "status": "not_started",
+    "notes": []
+  }
+]

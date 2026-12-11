@@ -1,0 +1,74 @@
+[
+  {
+    "id": "C00",
+    "name": "Bootstrap",
+    "acceptance": "Schema, research protocol, source registry, validator and handoff",
+    "status": "complete"
+  },
+  {
+    "id": "C01",
+    "name": "Posadev network",
+    "acceptance": "Resolve all 47 source leads; distinguish events, organizations, sponsors and affiliations; record unresolved cases",
+    "status": "active"
+  },
+  {
+    "id": "C02",
+    "name": "Jalisco ecosystem",
+    "acceptance": "Research regional coalitions, chambers, associations, communities, conferences and workshops across municipalities",
+    "status": "queued"
+  },
+  {
+    "id": "C03",
+    "name": "National umbrella organizations",
+    "acceptance": "Trade bodies, engineering societies, alliances, industry clusters and national professional networks",
+    "status": "queued"
+  },
+  {
+    "id": "C04",
+    "name": "Regional coverage",
+    "acceptance": "Audit all 32 federal entities; search capitals and secondary cities; document gaps",
+    "status": "queued"
+  },
+  {
+    "id": "C05",
+    "name": "Events and learning",
+    "acceptance": "Recurring conferences, workshops, hackathons, meetup series and calendars; distinguish editions",
+    "status": "queued"
+  },
+  {
+    "id": "C06",
+    "name": "Research and industry interfaces",
+    "acceptance": "Labs, universities, tech parks, accelerators and public programs with ecosystem-facing activities",
+    "status": "queued"
+  },
+  {
+    "id": "C07",
+    "name": "Relationships",
+    "acceptance": "Evidence-backed membership, chapter, organizing, venue, sponsor and partnership edges",
+    "status": "queued"
+  },
+  {
+    "id": "C08",
+    "name": "Directory and analysis",
+    "acceptance": "Searchable profiles, filters, coverage dashboard, sector and regional summaries, exports",
+    "status": "queued"
+  },
+  {
+    "id": "C09",
+    "name": "Map and graph",
+    "acceptance": "Geographic precision-aware map and organization relationship graph",
+    "status": "queued"
+  },
+  {
+    "id": "C10",
+    "name": "Participation and opportunities",
+    "acceptance": "Public calls, memberships, workshops, grants and collaboration routes; no outreach without approval",
+    "status": "queued"
+  },
+  {
+    "id": "C11",
+    "name": "Quality and refresh",
+    "acceptance": "Deduplication, stale records, event lifecycle and coverage audits",
+    "status": "queued"
+  }
+]

@@ -1,0 +1,473 @@
+[
+  {
+    "id": "posadev-0xc",
+    "name": "0xc",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-aws-colima",
+    "name": "AWS Colima",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-aws-sbg-univa",
+    "name": "AWS SBG Univa",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-aws-student-builder-group-unam",
+    "name": "AWS Student Builder Group UNAM",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-aws-ug-mariachi-builders",
+    "name": "AWS UG Mariachi Builders",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-calzada-code",
+    "name": "Calzada Code",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-chidas-tech",
+    "name": "Chidas Tech",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-cloud-native-cdmx",
+    "name": "Cloud Native CDMX",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-code-miu",
+    "name": "Code Miu",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-codificadas",
+    "name": "Codificadas",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-cyberkittys",
+    "name": "Cyberkittys",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-embedded-systems-geeks",
+    "name": "Embedded Systems Geeks",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-es-blockchain",
+    "name": "Es Blockchain",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-gdg-guadalajara",
+    "name": "GDG Guadalajara",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-gdg-tijuana",
+    "name": "GDG Tijuana",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-gluch",
+    "name": "GLUCH",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-guayaba-devs",
+    "name": "Guayaba Devs",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-hackast",
+    "name": "Hackast",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-hacker-garage",
+    "name": "Hacker Garage",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-kcd-mexico",
+    "name": "KCD Mexico",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community",
+      "organizer_affiliation"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-ketherlabs",
+    "name": "KetherLabs",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-linuxeros-zapopan",
+    "name": "Linuxeros Zapopan",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-mexai",
+    "name": "MexAI",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-mobile-developer-community-mdc",
+    "name": "Mobile Developer Community (MDC)",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-movaira",
+    "name": "Movaira",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-n8n-io",
+    "name": "n8n.io",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-nexis-oaxaca",
+    "name": "Nexis Oaxaca",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-oaxacaciberseguro",
+    "name": "OaxacaCiberseguro",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-open-source-upiita",
+    "name": "Open Source UPIITA",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-playas-on-tech",
+    "name": "Playas on tech",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-pleblab",
+    "name": "Pleblab",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-proyecto-ada",
+    "name": "Proyecto Ada",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-pytalavera",
+    "name": "PyTalavera",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-pythoncdmx",
+    "name": "PythonCDMX",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-rainbowtechmx",
+    "name": "RainbowTechMX",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-sudo-fciencias",
+    "name": "Sudo FCiencias",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-techquiero",
+    "name": "TechQuiero",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-tecnolatinas",
+    "name": "Tecnolatinas",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-tocinotech",
+    "name": "TocinoTech",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-webdevtalks",
+    "name": "WebDevTalks",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-wosec-mexico",
+    "name": "WOSEC MEXICO",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "allied_community"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-fedora-mexico",
+    "name": "Fedora Mexico",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "organizer_affiliation"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-interaction-design-association-guadalajara",
+    "name": "Interaction Design Association Guadalajara",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "organizer_affiliation"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-jug-gdl",
+    "name": "JUG GDL",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "organizer_affiliation"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-j4guanatos",
+    "name": "J4Guanatos",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "organizer_affiliation"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-gdldevcoms",
+    "name": "GDLDevcoms",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "organizer_affiliation"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  },
+  {
+    "id": "posadev-kug-gdl",
+    "name": "KUG GDL",
+    "source_id": "s-posadev-2026",
+    "listed_roles": [
+      "organizer_affiliation"
+    ],
+    "status": "pending",
+    "resolved_entity_id": null
+  }
+]

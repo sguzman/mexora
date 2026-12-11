@@ -1,0 +1,11 @@
+# Data model v0.1
+
+JSON arrays in data/ are canonical. IDs are stable lower-case slug strings. Sources are shared. Lead IDs are separate from entity IDs. Entity records: id, name, kind, description, topics, scope (local/regional/national/international/online/unknown), status (active/dormant/defunct/unknown), verification (source_supported/primary_verified/corroborated), locations, website, last_reviewed, evidence. Optional aliases, institutional_contacts, participation, event dates, recurrence, language and role attribution. An event series and its edition have distinct IDs. Every claim of current activity needs dated evidence; source_supported does not imply independent verification.
+
+Locations: state, city, optional venue, precision (venue/city/region/online/unknown), latitude/longitude (both null or both numeric; never impute an exact position). Multiple locations allowed. All fields may remain unknown where appropriate. Coordinates require a source. For national/online groups without verified physical locations, use an empty location array or non-mappable record.
+
+Evidence: source_id, fields (list of claims/field paths), note (what source actually supports). Sources: id, url, kind, accessed_on, note. Relationships: id, from_id, to_id, kind, evidence, last_reviewed, optional effective date. Leads: id, name, source_id, listed_roles, status (pending/resolved/unresolved/excluded), resolved_entity_id, optional rationale (required for unresolved/excluded). Unknown is not a negative finding.
+
+Entity kinds: community, coalition, trade_association, professional_society, industry_cluster, conference_series, workshop_series, event_edition, hackathon, makerspace, research_institution, academic_unit, incubator, accelerator, public_program, technology_park, network, other.
+
+Coverage file holds all 32 entities of Mexico; status not_started/in_progress/reviewed with search notes. Reviewed means a documented search pass, not exhaustive coverage. Data fields and implementation may evolve through documented migrations.

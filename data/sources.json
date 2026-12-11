@@ -1,0 +1,51 @@
+[
+  {
+    "id": "s-posadev-2026",
+    "url": "https://posadev.org/",
+    "kind": "primary_event_site",
+    "accessed_on": "2026-12-11",
+    "note": "Indexed 2026 page: 41 allied communities; organizer affiliations listed separately; direct page text not accessible in retrieval. Event claims are organizer-reported."
+  },
+  {
+    "id": "s-mx-tech-community",
+    "url": "https://techcommunities.dev/communities",
+    "kind": "directory",
+    "accessed_on": "2026-12-11",
+    "note": "Community directory; verify individual entries against primary sources."
+  },
+  {
+    "id": "s-mx-tech-events",
+    "url": "https://techcommunities.dev/events",
+    "kind": "directory",
+    "accessed_on": "2026-12-11",
+    "note": "Event discovery directory."
+  },
+  {
+    "id": "s-comunidades-dev",
+    "url": "https://comunidades.dev/",
+    "kind": "directory",
+    "accessed_on": "2026-12-11",
+    "note": "Spanish-language community directory with data feeds; verify Mexican entries."
+  },
+  {
+    "id": "s-casa-comunidades",
+    "url": "https://casadelascomunidades.mx/call-for-communities/",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Community venue and event collaboration discovery."
+  },
+  {
+    "id": "s-mexico-in-tech",
+    "url": "https://mxintech.org/",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Community and event discovery."
+  },
+  {
+    "id": "s-techmex",
+    "url": "https://somostechmex.com/directorio",
+    "kind": "directory",
+    "accessed_on": "2026-12-11",
+    "note": "Sinaloa ecosystem discovery; exclude personal profiles by default."
+  }
+]

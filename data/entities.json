@@ -1,0 +1,44 @@
+[
+  {
+    "id": "event-posadev-2026",
+    "name": "Posadev 2026",
+    "kind": "event_edition",
+    "description": "Software conference listed by its organizers for 28 November 2026.",
+    "topics": [
+      "software development"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Zapopan",
+        "venue": "Holiday Inn Guadalajara Expo",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://posadev.org/",
+    "start_date": "2026-11-28",
+    "end_date": "2026-11-28",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Organizer page advertises date, venue and software conference focus; actual occurrence not independently confirmed."
+      }
+    ]
+  }
+]
