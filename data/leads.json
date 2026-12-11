@@ -136,8 +136,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "gdg-guadalajara"
   },
   {
     "id": "posadev-gdg-tijuana",
@@ -186,8 +186,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "hacker-garage"
   },
   {
     "id": "posadev-kcd-mexico",
@@ -197,8 +197,8 @@
       "allied_community",
       "organizer_affiliation"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "kcd-mexico"
   },
   {
     "id": "posadev-ketherlabs",
@@ -217,8 +217,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "linuxeros-zapopan"
   },
   {
     "id": "posadev-mexai",
@@ -417,8 +417,8 @@
     "listed_roles": [
       "organizer_affiliation"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "fedora-mexico"
   },
   {
     "id": "posadev-interaction-design-association-guadalajara",
@@ -437,8 +437,8 @@
     "listed_roles": [
       "organizer_affiliation"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "jug-gdl"
   },
   {
     "id": "posadev-j4guanatos",
@@ -457,8 +457,18 @@
     "listed_roles": [
       "organizer_affiliation"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "unresolved",
+    "resolved_entity_id": null,
+    "rationale": "2018 Posadev roster and 2026 organizer affiliation support identity label, but no independent current organizational mission or official channel was verified. Revisit during regional discovery.",
+    "review_evidence": [
+      {
+        "source_id": "s-posadev-2018",
+        "fields": [
+          "name"
+        ],
+        "note": "Historical spelling GDL DevComms."
+      }
+    ]
   },
   {
     "id": "posadev-kug-gdl",
@@ -467,7 +477,7 @@
     "listed_roles": [
       "organizer_affiliation"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "kug-gdl"
   }
 ]

@@ -1,1 +1,74 @@
-[]
+[
+  {
+    "id": "linuxeros-zapopan-promotes-posadev-2026",
+    "from_id": "linuxeros-zapopan",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed among communities supporting promotion of the 2026 event; not evidence of sponsorship or formal membership."
+      }
+    ]
+  },
+  {
+    "id": "hacker-garage-promotes-posadev-2026",
+    "from_id": "hacker-garage",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed among communities supporting promotion of the 2026 event; not evidence of sponsorship or formal membership."
+      }
+    ]
+  },
+  {
+    "id": "gdg-guadalajara-promotes-posadev-2026",
+    "from_id": "gdg-guadalajara",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed among communities supporting promotion of the 2026 event; not evidence of sponsorship or formal membership."
+      }
+    ]
+  },
+  {
+    "id": "kcd-mexico-promotes-posadev-2026",
+    "from_id": "kcd-mexico",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed among communities supporting promotion of the 2026 event; not evidence of sponsorship or formal membership."
+      }
+    ]
+  }
+]

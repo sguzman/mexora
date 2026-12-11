@@ -40,5 +40,264 @@
         "note": "Organizer page advertises date, venue and software conference focus; actual occurrence not independently confirmed."
       }
     ]
+  },
+  {
+    "id": "linuxeros-zapopan",
+    "name": "Linuxeros Zapopan",
+    "kind": "community",
+    "description": "Linux and free-software user community serving metropolitan Guadalajara.",
+    "topics": [
+      "Linux",
+      "open source"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://linuxeroszapopan.org/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-linuxeros-zapopan",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Official site describes Linux interest and the Guadalajara metropolitan area; exact meeting venue unknown."
+      }
+    ]
+  },
+  {
+    "id": "hacker-garage",
+    "name": "HackerGarage",
+    "kind": "makerspace",
+    "description": "Collaborative space for technology creation and community meetings.",
+    "topics": [
+      "making",
+      "hardware",
+      "technology"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://hackergarage.mx/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-hacker-garage",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Official site identifies a hackerspace/makerspace in Guadalajara, Jalisco."
+      }
+    ]
+  },
+  {
+    "id": "gdg-guadalajara",
+    "name": "GDG Guadalajara",
+    "kind": "community",
+    "description": "Independent local developer group in the global GDG network, offering workshops and talks.",
+    "topics": [
+      "AI",
+      "cloud",
+      "mobile",
+      "web"
+    ],
+    "scope": "local",
+    "status": "active",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://gdg.community.dev/gdg-guadalajara/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-gdg-guadalajara",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website",
+          "status"
+        ],
+        "note": "Official chapter lists Workshop GCP on 2026-12-05 and DevFest on 2026-11-21; explicitly independent of Google corporation."
+      }
+    ]
+  },
+  {
+    "id": "fedora-mexico",
+    "name": "Fedora México",
+    "kind": "community",
+    "description": "Mexican Fedora user community for technical presentations and discussion.",
+    "topics": [
+      "Fedora",
+      "Linux",
+      "open source"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://www.meetup.com/es-es/fedora-mexico/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-fedora-mexico",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Group-managed Meetup describes national focus and links organizational channels; listed past events date to 2022, so current activity not established by this page."
+      }
+    ]
+  },
+  {
+    "id": "jug-gdl",
+    "name": "Guadalajara Java Users Group",
+    "kind": "community",
+    "description": "Local Java user group listed in the worldwide Java user group directory.",
+    "topics": [
+      "Java",
+      "JVM"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://www.meetup.com/gdljug/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-jug-gdl",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Worldwide directory identifies the group and links its Meetup; October 23 2026 event listing does not prove occurrence."
+      }
+    ]
+  },
+  {
+    "id": "kug-gdl",
+    "name": "Kotlin Guadalajara User Group",
+    "kind": "community",
+    "description": "Kotlin-focused developer group identified via Posadev and a Java group social repost.",
+    "topics": [
+      "Kotlin"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-kug-gdl",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations"
+        ],
+        "note": "Archived social repost identifies KUG_GDL; direct group channel not verified."
+      }
+    ]
+  },
+  {
+    "id": "kcd-mexico",
+    "name": "KCD México",
+    "kind": "other",
+    "description": "Community initiative associated with Kubernetes Community Days in Mexico, including the Guadalajara editions.",
+    "topics": [
+      "Kubernetes",
+      "cloud native"
+    ],
+    "scope": "unknown",
+    "status": "active",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://www.linkedin.com/showcase/kcd-m%C3%A9xico/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-kcd-mexico",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website",
+          "status"
+        ],
+        "note": "Organizer recap reports third Guadalajara edition in 2026; precise umbrella structure and geographic remit remain unknown."
+      }
+    ]
   }
 ]

@@ -47,5 +47,61 @@
     "kind": "directory",
     "accessed_on": "2026-12-11",
     "note": "Sinaloa ecosystem discovery; exclude personal profiles by default."
+  },
+  {
+    "id": "s-linuxeros-zapopan",
+    "url": "https://linuxeroszapopan.org/",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Official site describes Linux interest and the Guadalajara metropolitan area; exact meeting venue unknown."
+  },
+  {
+    "id": "s-hacker-garage",
+    "url": "https://hackergarage.mx/",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Official site identifies a hackerspace/makerspace in Guadalajara, Jalisco."
+  },
+  {
+    "id": "s-gdg-guadalajara",
+    "url": "https://gdg.community.dev/gdg-guadalajara/",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Official chapter lists Workshop GCP on 2026-12-05 and DevFest on 2026-11-21; explicitly independent of Google corporation."
+  },
+  {
+    "id": "s-fedora-mexico",
+    "url": "https://www.meetup.com/es-es/fedora-mexico/",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Group-managed Meetup describes national focus and links organizational channels; listed past events date to 2022, so current activity not established by this page."
+  },
+  {
+    "id": "s-jug-gdl",
+    "url": "https://world-wide-jugs.github.io/GlobalWWJugs/list.html",
+    "kind": "secondary_directory_or_archive",
+    "accessed_on": "2026-12-11",
+    "note": "Worldwide directory identifies the group and links its Meetup; October 23 2026 event listing does not prove occurrence."
+  },
+  {
+    "id": "s-kug-gdl",
+    "url": "https://www.teapawt.org/java_gdl",
+    "kind": "secondary_directory_or_archive",
+    "accessed_on": "2026-12-11",
+    "note": "Archived social repost identifies KUG_GDL; direct group channel not verified."
+  },
+  {
+    "id": "s-kcd-mexico",
+    "url": "https://es.linkedin.com/posts/kcd-m%C3%A9xico_kcd-kcdguadalajara2026-kcdgdl-activity-7458199687741820928-ktVl",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Organizer recap reports third Guadalajara edition in 2026; precise umbrella structure and geographic remit remain unknown."
+  },
+  {
+    "id": "s-posadev-2018",
+    "url": "https://tienda.sg.com.mx/buzz/posadev-2018",
+    "kind": "historical_event_listing",
+    "accessed_on": "2026-12-11",
+    "note": "Lists GDL DevComms and Guadalajara Java Users Group among participating communities."
   }
 ]
