@@ -1,0 +1,13 @@
+# C03 batch 03 — 2026-12-11
+
+- Asociación Mexicana de Ingenieros en Comunicaciones Eléctricas y Electrónica (AMICEE) — Professional association for electronics, communications and related engineering disciplines. [Source](https://www.amicee.org/).
+- Asociación Nacional de Facultades y Escuelas de Ingeniería (ANFEI) — Civil association connecting more than 200 engineering education institutions across Mexico. [Source](https://www.anfei.mx/anfei/quienes-somos/).
+- Federación de Colegios de Ingenieros Mecánicos, Electricistas y Electrónicos de México (FECIME) — Federation of professional engineering colleges offering professional guidance and coordination. [Source](https://fecime.mx/contacto/).
+- Asociación Latinoamericana de Profesionales en Seguridad Informática (ALAPSI) — Mexico-based professional association providing information security education, certifications and collaboration. [Source](https://alapsi.org/?page_id=1904).
+- Comité de Informática de la Administración Pública Estatal y Municipal (CIAPEM) — Association connecting state and municipal public-sector technology offices and promoting exchange of digital government practices. [Source](https://ciapem.org/afiliate/).
+- Centro México Digital (CMD) — Nonprofit initiative producing analysis and educational resources on digital development and technology policy. [Source](https://centromexico.digital/).
+- Consejo de Seguridad de la Información y Ciberseguridad A.C. (CONSEJOSI) — Association promoting cybersecurity knowledge, research, collaboration and professional events. [Source](https://consejosi.org/).
+- Federación Iberoamericana de Asociaciones de Derecho e Informática (FIADI) — International federation connecting national associations and regional chapters working on law and computing. [Source](https://www.fiadi.org/page/asociaciones).
+- FinTech México — Industry association representing financial technology businesses and promoting sector innovation. [Source](https://www.fintechmexico.org/nosotros).
+
+ANFEI member directory covers eight regions and over 200 institutions; defer exhaustive member discovery to C04/C06. UMAI directory confirmed AMICEE and FECIME; ANFEI own site reports participation but name not found in UMAI member page, so association only. AMCS ally directory confirms six newly registered organizations. No personal names or contacts retained. Follow-up candidates: AMC ID (AMCID, Mexican cybersecurity and digital rights association) via FIADI, BSides Querétaro via ALAPSI, IAAP Mexico via CIAPEM, Clúster TI Guanajuato, national index and remaining relevant UMAI associations. Current activity statuses deliberately unknown pending dated evidence review.

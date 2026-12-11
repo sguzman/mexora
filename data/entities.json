@@ -5815,5 +5815,337 @@
         "note": "Official national chamber directory names Oficina Tamaulipas; exact office address and current operations unverified."
       }
     ]
+  },
+  {
+    "id": "amicee",
+    "name": "Asociación Mexicana de Ingenieros en Comunicaciones Eléctricas y Electrónica (AMICEE)",
+    "kind": "professional_society",
+    "description": "Professional association for electronics, communications and related engineering disciplines.",
+    "topics": [
+      "electronics",
+      "telecommunications"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://www.amicee.org/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-amicee",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Professional association for electronics, communications and related engineering disciplines."
+      }
+    ]
+  },
+  {
+    "id": "anfei",
+    "name": "Asociación Nacional de Facultades y Escuelas de Ingeniería (ANFEI)",
+    "kind": "coalition",
+    "description": "Civil association connecting more than 200 engineering education institutions across Mexico.",
+    "topics": [
+      "engineering education",
+      "academic collaboration"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Ciudad de México",
+        "city": "Ciudad de México",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Official institutional office city"
+      }
+    ],
+    "website": "https://www.anfei.mx/anfei/quienes-somos/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-anfei",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website",
+          "locations"
+        ],
+        "note": "Civil association connecting more than 200 engineering education institutions across Mexico."
+      }
+    ]
+  },
+  {
+    "id": "fecime",
+    "name": "Federación de Colegios de Ingenieros Mecánicos, Electricistas y Electrónicos de México (FECIME)",
+    "kind": "coalition",
+    "description": "Federation of professional engineering colleges offering professional guidance and coordination.",
+    "topics": [
+      "mechanical engineering",
+      "electrical engineering",
+      "electronics"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://fecime.mx/contacto/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-fecime",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Federation of professional engineering colleges offering professional guidance and coordination."
+      }
+    ]
+  },
+  {
+    "id": "alapsi",
+    "name": "Asociación Latinoamericana de Profesionales en Seguridad Informática (ALAPSI)",
+    "kind": "professional_society",
+    "description": "Mexico-based professional association providing information security education, certifications and collaboration.",
+    "topics": [
+      "cybersecurity",
+      "professional training"
+    ],
+    "scope": "international",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Ciudad de México",
+        "city": "Ciudad de México",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported institutional office city"
+      }
+    ],
+    "website": "https://alapsi.org/?page_id=1904",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-alapsi",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Mexico-based professional association providing information security education, certifications and collaboration."
+      },
+      {
+        "source_id": "s-alapsi-office",
+        "fields": [
+          "locations"
+        ],
+        "note": "Official privacy notice establishes office city, no street address retained."
+      }
+    ]
+  },
+  {
+    "id": "ciapem",
+    "name": "Comité de Informática de la Administración Pública Estatal y Municipal (CIAPEM)",
+    "kind": "coalition",
+    "description": "Association connecting state and municipal public-sector technology offices and promoting exchange of digital government practices.",
+    "topics": [
+      "digital government",
+      "public sector IT"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Ciudad de México",
+        "city": "Ciudad de México",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Official institutional office city"
+      }
+    ],
+    "website": "https://ciapem.org/afiliate/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ciapem",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website",
+          "locations"
+        ],
+        "note": "Association connecting state and municipal public-sector technology offices and promoting exchange of digital government practices."
+      }
+    ]
+  },
+  {
+    "id": "centro-mexico-digital",
+    "name": "Centro México Digital (CMD)",
+    "kind": "research_institution",
+    "description": "Nonprofit initiative producing analysis and educational resources on digital development and technology policy.",
+    "topics": [
+      "digital policy",
+      "AI",
+      "digital development"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://centromexico.digital/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-centro-mexico-digital",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Nonprofit initiative producing analysis and educational resources on digital development and technology policy."
+      },
+      {
+        "source_id": "s-cmd-nonprofit",
+        "fields": [
+          "description"
+        ],
+        "note": "Organization identifies nonprofit status and collaboration with CIAPEM."
+      }
+    ]
+  },
+  {
+    "id": "consejosi",
+    "name": "Consejo de Seguridad de la Información y Ciberseguridad A.C. (CONSEJOSI)",
+    "kind": "professional_society",
+    "description": "Association promoting cybersecurity knowledge, research, collaboration and professional events.",
+    "topics": [
+      "cybersecurity",
+      "information security"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Nuevo León",
+        "city": "Monterrey",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported institutional office city"
+      }
+    ],
+    "website": "https://consejosi.org/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-consejosi",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Association promoting cybersecurity knowledge, research, collaboration and professional events."
+      },
+      {
+        "source_id": "s-consejosi-origin",
+        "fields": [
+          "locations"
+        ],
+        "note": "Civil society directory identifies Monterrey origin and office city."
+      }
+    ]
+  },
+  {
+    "id": "fiadi",
+    "name": "Federación Iberoamericana de Asociaciones de Derecho e Informática (FIADI)",
+    "kind": "coalition",
+    "description": "International federation connecting national associations and regional chapters working on law and computing.",
+    "topics": [
+      "law",
+      "computing",
+      "digital rights"
+    ],
+    "scope": "international",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://www.fiadi.org/page/asociaciones",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-fiadi",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "International federation connecting national associations and regional chapters working on law and computing."
+      }
+    ]
+  },
+  {
+    "id": "fintech-mexico",
+    "name": "FinTech México",
+    "kind": "trade_association",
+    "description": "Industry association representing financial technology businesses and promoting sector innovation.",
+    "topics": [
+      "financial technology",
+      "industry collaboration"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://www.fintechmexico.org/nosotros",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-fintech-mexico",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Industry association representing financial technology businesses and promoting sector innovation."
+      }
+    ]
   }
 ]

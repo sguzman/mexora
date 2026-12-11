@@ -1,5 +1,5 @@
 # Project state — 2026-12-11
 
-C00/C01/C02 complete; C03 active. Batch 02 added 21 entities, 10 sources and 14 relationships. Totals: 145 entities, 203 sources, 119 relationships. CANIETI six seats and nine offices represented (directory-level only). ANIA names disambiguated. No coordinates or personal profiles. Standalone Python validator unexecuted; earlier source audit pending C11.
+C00/C01/C02 complete; C03 active. Batch 03 added 9 entities, 19 sources and 11 relationships. Totals: 154 entities, 222 sources, 130 relationships. ANFEI participation in UMAI is not classified as formal membership. No coordinates or personal profiles. Standalone Python validator unexecuted; earlier source audit pending C11.
 
-Next: selected UMAI member associations and AMCS collective allies, as listed in research/c03-batch-02.md. Verify independent organizational sources. No frontend/deployment.
+Next: national index, Clúster TI Guanajuato, AMCID, IAAP Mexico, remaining relevant engineering associations and national technical coalitions. See research/c03-batch-03.md. No frontend/deployment.

@@ -1419,5 +1419,138 @@
     "kind": "primary_organization_site",
     "accessed_on": "2026-12-11",
     "note": "Alliance organizational directory includes ALAPSI, CIAPEM, Centro México Digital, CONSEJOSI, FIADI, FinTech México, national index and Clúster TI Guanajuato."
+  },
+  {
+    "id": "s-amicee",
+    "url": "https://www.amicee.org/",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Professional association for electronics, communications and related engineering disciplines."
+  },
+  {
+    "id": "s-anfei",
+    "url": "https://www.anfei.mx/anfei/quienes-somos/",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Civil association connecting more than 200 engineering education institutions across Mexico."
+  },
+  {
+    "id": "s-fecime",
+    "url": "https://fecime.mx/contacto/",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Federation of professional engineering colleges offering professional guidance and coordination."
+  },
+  {
+    "id": "s-alapsi",
+    "url": "https://alapsi.org/?page_id=1904",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Mexico-based professional association providing information security education, certifications and collaboration."
+  },
+  {
+    "id": "s-ciapem",
+    "url": "https://ciapem.org/afiliate/",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Association connecting state and municipal public-sector technology offices and promoting exchange of digital government practices."
+  },
+  {
+    "id": "s-centro-mexico-digital",
+    "url": "https://centromexico.digital/",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Nonprofit initiative producing analysis and educational resources on digital development and technology policy."
+  },
+  {
+    "id": "s-consejosi",
+    "url": "https://consejosi.org/",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Association promoting cybersecurity knowledge, research, collaboration and professional events."
+  },
+  {
+    "id": "s-fiadi",
+    "url": "https://www.fiadi.org/page/asociaciones",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "International federation connecting national associations and regional chapters working on law and computing."
+  },
+  {
+    "id": "s-fintech-mexico",
+    "url": "https://www.fintechmexico.org/nosotros",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Industry association representing financial technology businesses and promoting sector innovation."
+  },
+  {
+    "id": "s-anfei-members",
+    "url": "https://www.anfei.mx/miembros/",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Official geographic member directory defines eight regions."
+  },
+  {
+    "id": "s-anfei-umai",
+    "url": "https://www.anfei.mx/",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "ANFEI reports participation in UMAI; formal current roster membership not established by UMAI listing."
+  },
+  {
+    "id": "s-ciapem-regions",
+    "url": "https://ciapem.org/ciapem/coordinacion-regional/",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Regional coordination directory identifies public-sector offices; individual names excluded."
+  },
+  {
+    "id": "s-ciapem-events",
+    "url": "https://ciapem.org/eventos/",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Event calendar documents joint accessibility seminar with Centro México Digital and IAAP Mexico."
+  },
+  {
+    "id": "s-cmd-nonprofit",
+    "url": "https://mx.linkedin.com/company/centromexicodigital",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Organization identifies nonprofit status and collaboration with CIAPEM."
+  },
+  {
+    "id": "s-consejosi-amiti-agreement",
+    "url": "https://amiti.org.mx/1523/amiti-y-consejosi-firman-convenio-de-colaboracion/",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Historical collaboration agreement; present validity unknown."
+  },
+  {
+    "id": "s-alapsi-bsides",
+    "url": "https://alapsi.org/?p=2579",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Organization announces institutional alliance with BSides Querétaro."
+  },
+  {
+    "id": "s-alapsi-conocer",
+    "url": "https://conocer.gob.mx/blog/ciberseguridad-con-certificacion-oficial/",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Government announcement documents cybersecurity competency committee."
+  },
+  {
+    "id": "s-alapsi-office",
+    "url": "https://alapsi.org/?page_id=2407",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Official privacy notice establishes office city, no street address retained."
+  },
+  {
+    "id": "s-consejosi-origin",
+    "url": "https://rutasparafortalecer.org/osc/consejo-de-seguridad-de-la-informacion-y-ciberseguridad-a-c/",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Civil society directory identifies Monterrey origin and office city."
   }
 ]

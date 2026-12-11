@@ -2140,5 +2140,203 @@
         "note": "Official national chamber directory names Oficina Tamaulipas; exact office address and current operations unverified."
       }
     ]
+  },
+  {
+    "id": "amicee-member_of-umai",
+    "from_id": "amicee",
+    "to_id": "umai",
+    "kind": "member_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-umai-members",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed in official member directory."
+      }
+    ]
+  },
+  {
+    "id": "fecime-member_of-umai",
+    "from_id": "fecime",
+    "to_id": "umai",
+    "kind": "member_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-umai-members",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed in official member directory."
+      }
+    ]
+  },
+  {
+    "id": "anfei-associated_with-umai",
+    "from_id": "anfei",
+    "to_id": "umai",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-anfei-umai",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "ANFEI reports participation; formal membership not inferred."
+      }
+    ]
+  },
+  {
+    "id": "alapsi-partnered_with-alianza-mexico-ciberseguro",
+    "from_id": "alapsi",
+    "to_id": "alianza-mexico-ciberseguro",
+    "kind": "partnered_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-amcs-allies-recheck",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed organizational ally; no formal membership or permanence inferred."
+      }
+    ]
+  },
+  {
+    "id": "ciapem-partnered_with-alianza-mexico-ciberseguro",
+    "from_id": "ciapem",
+    "to_id": "alianza-mexico-ciberseguro",
+    "kind": "partnered_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-amcs-allies-recheck",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed organizational ally; no formal membership or permanence inferred."
+      }
+    ]
+  },
+  {
+    "id": "centro-mexico-digital-partnered_with-alianza-mexico-ciberseguro",
+    "from_id": "centro-mexico-digital",
+    "to_id": "alianza-mexico-ciberseguro",
+    "kind": "partnered_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-amcs-allies-recheck",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed organizational ally; no formal membership or permanence inferred."
+      }
+    ]
+  },
+  {
+    "id": "consejosi-partnered_with-alianza-mexico-ciberseguro",
+    "from_id": "consejosi",
+    "to_id": "alianza-mexico-ciberseguro",
+    "kind": "partnered_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-amcs-allies-recheck",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed organizational ally; no formal membership or permanence inferred."
+      }
+    ]
+  },
+  {
+    "id": "fiadi-partnered_with-alianza-mexico-ciberseguro",
+    "from_id": "fiadi",
+    "to_id": "alianza-mexico-ciberseguro",
+    "kind": "partnered_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-amcs-allies-recheck",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed organizational ally; no formal membership or permanence inferred."
+      }
+    ]
+  },
+  {
+    "id": "fintech-mexico-partnered_with-alianza-mexico-ciberseguro",
+    "from_id": "fintech-mexico",
+    "to_id": "alianza-mexico-ciberseguro",
+    "kind": "partnered_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-amcs-allies-recheck",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed organizational ally; no formal membership or permanence inferred."
+      }
+    ]
+  },
+  {
+    "id": "ciapem-partnered_with-centro-mexico-digital",
+    "from_id": "ciapem",
+    "to_id": "centro-mexico-digital",
+    "kind": "partnered_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ciapem-events",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Joint accessibility seminar, event-specific."
+      }
+    ]
+  },
+  {
+    "id": "consejosi-partnered_with-amiti",
+    "from_id": "consejosi",
+    "to_id": "amiti",
+    "kind": "partnered_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-consejosi-amiti-agreement",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Historical agreement, current validity unknown."
+      }
+    ]
   }
 ]
