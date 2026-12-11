@@ -1888,5 +1888,257 @@
         "note": "Listed ally."
       }
     ]
+  },
+  {
+    "id": "canieti-sede-centro-sur-part_of-canieti",
+    "from_id": "canieti-sede-centro-sur",
+    "to_id": "canieti",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-network-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official national chamber directory names Sede Centro Sur; exact office address and current operations unverified."
+      }
+    ]
+  },
+  {
+    "id": "canieti-sede-noreste-part_of-canieti",
+    "from_id": "canieti-sede-noreste",
+    "to_id": "canieti",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-network-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official national chamber directory names Sede Noreste; exact office address and current operations unverified."
+      }
+    ]
+  },
+  {
+    "id": "canieti-sede-noroeste-part_of-canieti",
+    "from_id": "canieti-sede-noroeste",
+    "to_id": "canieti",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-network-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official national chamber directory names Sede Noroeste; exact office address and current operations unverified."
+      }
+    ]
+  },
+  {
+    "id": "canieti-sede-norte-part_of-canieti",
+    "from_id": "canieti-sede-norte",
+    "to_id": "canieti",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-network-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official national chamber directory names Sede Norte; exact office address and current operations unverified."
+      }
+    ]
+  },
+  {
+    "id": "canieti-sede-sureste-part_of-canieti",
+    "from_id": "canieti-sede-sureste",
+    "to_id": "canieti",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-network-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official national chamber directory names Sede Sureste; exact office address and current operations unverified."
+      }
+    ]
+  },
+  {
+    "id": "canieti-oficina-campeche-part_of-canieti",
+    "from_id": "canieti-oficina-campeche",
+    "to_id": "canieti",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-network-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official national chamber directory names Oficina Campeche; exact office address and current operations unverified."
+      }
+    ]
+  },
+  {
+    "id": "canieti-oficina-coahuila-durango-part_of-canieti",
+    "from_id": "canieti-oficina-coahuila-durango",
+    "to_id": "canieti",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-network-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official national chamber directory names Oficina Coahuila - Durango; exact office address and current operations unverified."
+      }
+    ]
+  },
+  {
+    "id": "canieti-oficina-guanajuato-part_of-canieti",
+    "from_id": "canieti-oficina-guanajuato",
+    "to_id": "canieti",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-network-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official national chamber directory names Oficina Guanajuato; exact office address and current operations unverified."
+      }
+    ]
+  },
+  {
+    "id": "canieti-oficina-guerrero-part_of-canieti",
+    "from_id": "canieti-oficina-guerrero",
+    "to_id": "canieti",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-network-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official national chamber directory names Oficina Guerrero; exact office address and current operations unverified."
+      }
+    ]
+  },
+  {
+    "id": "canieti-oficina-quintana-roo-part_of-canieti",
+    "from_id": "canieti-oficina-quintana-roo",
+    "to_id": "canieti",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-network-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official national chamber directory names Oficina Quintana Roo; exact office address and current operations unverified."
+      }
+    ]
+  },
+  {
+    "id": "canieti-oficina-sinaloa-part_of-canieti",
+    "from_id": "canieti-oficina-sinaloa",
+    "to_id": "canieti",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-network-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official national chamber directory names Oficina Sinaloa; exact office address and current operations unverified."
+      }
+    ]
+  },
+  {
+    "id": "canieti-oficina-sonora-part_of-canieti",
+    "from_id": "canieti-oficina-sonora",
+    "to_id": "canieti",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-network-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official national chamber directory names Oficina Sonora; exact office address and current operations unverified."
+      }
+    ]
+  },
+  {
+    "id": "canieti-oficina-tabasco-part_of-canieti",
+    "from_id": "canieti-oficina-tabasco",
+    "to_id": "canieti",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-network-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official national chamber directory names Oficina Tabasco; exact office address and current operations unverified."
+      }
+    ]
+  },
+  {
+    "id": "canieti-oficina-tamaulipas-part_of-canieti",
+    "from_id": "canieti-oficina-tamaulipas",
+    "to_id": "canieti",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-network-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official national chamber directory names Oficina Tamaulipas; exact office address and current operations unverified."
+      }
+    ]
   }
 ]

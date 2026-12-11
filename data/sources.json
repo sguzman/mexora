@@ -1349,5 +1349,75 @@
     "kind": "primary_organization_site",
     "accessed_on": "2026-12-11",
     "note": "Official affiliate directory; ordinary businesses excluded by default."
+  },
+  {
+    "id": "s-ania-coalition",
+    "url": "https://www.ania.org.mx/sobre-ania",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Multisector initiative strengthening Mexico's AI ecosystem and inclusive adoption."
+  },
+  {
+    "id": "s-ania-legal",
+    "url": "https://www.aniamx.org/",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Organization focused on AI education, research and applications in Mexican law."
+  },
+  {
+    "id": "s-amias",
+    "url": "https://www.amias.mx/",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Cross-sector alliance promoting Mexican AI research, foundational models and training."
+  },
+  {
+    "id": "s-smia-ai",
+    "url": "https://smia.mx/inicio/",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Scientific society supporting AI research and dissemination, including the annual MICAI congress."
+  },
+  {
+    "id": "s-asomia",
+    "url": "https://asomia.org/",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Association promoting accessible AI through professional training and applications."
+  },
+  {
+    "id": "s-umai",
+    "url": "https://umaioficial.org/",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Nonprofit umbrella association coordinating engineering organizations and professional development."
+  },
+  {
+    "id": "s-aim",
+    "url": "https://www.ai.org.mx/web/la-academia",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Nonprofit academy promoting engineering research, education and practice."
+  },
+  {
+    "id": "s-canieti-network-2026",
+    "url": "https://canieti.org/",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Official homepage lists six regional seats and nine representation offices by name."
+  },
+  {
+    "id": "s-umai-members",
+    "url": "https://umai.org.mx/miembros-umai/",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Official member directory identifies collective engineering bodies; no individual details retained."
+  },
+  {
+    "id": "s-amcs-allies-recheck",
+    "url": "https://mexicociberseguro.org.mx/page/aliados",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Alliance organizational directory includes ALAPSI, CIAPEM, Centro México Digital, CONSEJOSI, FIADI, FinTech México, national index and Clúster TI Guanajuato."
   }
 ]

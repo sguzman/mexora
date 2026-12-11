@@ -5101,5 +5101,719 @@
         "note": "Multistakeholder initiative connecting public, private, academic and civil organizations around cybersecurity."
       }
     ]
+  },
+  {
+    "id": "ania-coalition",
+    "name": "Alianza Nacional de Inteligencia Artificial (ANIA)",
+    "kind": "coalition",
+    "description": "Multisector initiative strengthening Mexico's AI ecosystem and inclusive adoption.",
+    "topics": [
+      "AI",
+      "policy"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://www.ania.org.mx/sobre-ania",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ania-coalition",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Multisector initiative strengthening Mexico's AI ecosystem and inclusive adoption."
+      }
+    ]
+  },
+  {
+    "id": "ania-legal",
+    "name": "Asociación Nacional de Inteligencia Artificial (ANIA)",
+    "kind": "professional_society",
+    "description": "Organization focused on AI education, research and applications in Mexican law.",
+    "topics": [
+      "AI",
+      "law"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://www.aniamx.org/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ania-legal",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Organization focused on AI education, research and applications in Mexican law."
+      }
+    ]
+  },
+  {
+    "id": "amias",
+    "name": "Alianza Mexicana para la IA Soberana (AMIAS)",
+    "kind": "coalition",
+    "description": "Cross-sector alliance promoting Mexican AI research, foundational models and training.",
+    "topics": [
+      "AI",
+      "foundation models"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://www.amias.mx/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-amias",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Cross-sector alliance promoting Mexican AI research, foundational models and training."
+      }
+    ]
+  },
+  {
+    "id": "smia-ai",
+    "name": "Sociedad Mexicana de Inteligencia Artificial (SMIA)",
+    "kind": "professional_society",
+    "description": "Scientific society supporting AI research and dissemination, including the annual MICAI congress.",
+    "topics": [
+      "AI",
+      "research"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://smia.mx/inicio/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-smia-ai",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Scientific society supporting AI research and dissemination, including the annual MICAI congress."
+      }
+    ]
+  },
+  {
+    "id": "asomia",
+    "name": "Asociación Mexicana de Inteligencia Artificial (ASOMIA)",
+    "kind": "professional_society",
+    "description": "Association promoting accessible AI through professional training and applications.",
+    "topics": [
+      "AI",
+      "education"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://asomia.org/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-asomia",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Association promoting accessible AI through professional training and applications."
+      }
+    ]
+  },
+  {
+    "id": "umai",
+    "name": "Unión Mexicana de Asociaciones de Ingenieros (UMAI)",
+    "kind": "coalition",
+    "description": "Nonprofit umbrella association coordinating engineering organizations and professional development.",
+    "topics": [
+      "engineering",
+      "professional networks"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://umaioficial.org/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-umai",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Nonprofit umbrella association coordinating engineering organizations and professional development."
+      }
+    ]
+  },
+  {
+    "id": "aim",
+    "name": "Academia de Ingeniería México",
+    "kind": "professional_society",
+    "description": "Nonprofit academy promoting engineering research, education and practice.",
+    "topics": [
+      "engineering",
+      "research"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://www.ai.org.mx/web/la-academia",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-aim",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Nonprofit academy promoting engineering research, education and practice."
+      }
+    ]
+  },
+  {
+    "id": "canieti-sede-centro-sur",
+    "name": "CANIETI Sede Centro Sur",
+    "kind": "trade_association",
+    "description": "Regional representation unit of CANIETI (sede).",
+    "topics": [
+      "electronics",
+      "telecommunications",
+      "IT"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-network-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope"
+        ],
+        "note": "Official national chamber directory names Sede Centro Sur; exact office address and current operations unverified."
+      }
+    ]
+  },
+  {
+    "id": "canieti-sede-noreste",
+    "name": "CANIETI Sede Noreste",
+    "kind": "trade_association",
+    "description": "Regional representation unit of CANIETI (sede).",
+    "topics": [
+      "electronics",
+      "telecommunications",
+      "IT"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-network-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope"
+        ],
+        "note": "Official national chamber directory names Sede Noreste; exact office address and current operations unverified."
+      }
+    ]
+  },
+  {
+    "id": "canieti-sede-noroeste",
+    "name": "CANIETI Sede Noroeste",
+    "kind": "trade_association",
+    "description": "Regional representation unit of CANIETI (sede).",
+    "topics": [
+      "electronics",
+      "telecommunications",
+      "IT"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-network-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope"
+        ],
+        "note": "Official national chamber directory names Sede Noroeste; exact office address and current operations unverified."
+      }
+    ]
+  },
+  {
+    "id": "canieti-sede-norte",
+    "name": "CANIETI Sede Norte",
+    "kind": "trade_association",
+    "description": "Regional representation unit of CANIETI (sede).",
+    "topics": [
+      "electronics",
+      "telecommunications",
+      "IT"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-network-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope"
+        ],
+        "note": "Official national chamber directory names Sede Norte; exact office address and current operations unverified."
+      }
+    ]
+  },
+  {
+    "id": "canieti-sede-sureste",
+    "name": "CANIETI Sede Sureste",
+    "kind": "trade_association",
+    "description": "Regional representation unit of CANIETI (sede).",
+    "topics": [
+      "electronics",
+      "telecommunications",
+      "IT"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-network-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope"
+        ],
+        "note": "Official national chamber directory names Sede Sureste; exact office address and current operations unverified."
+      }
+    ]
+  },
+  {
+    "id": "canieti-oficina-campeche",
+    "name": "CANIETI Oficina Campeche",
+    "kind": "trade_association",
+    "description": "Regional representation unit of CANIETI (oficina).",
+    "topics": [
+      "electronics",
+      "telecommunications",
+      "IT"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Campeche",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Named representation territory, not verified office location"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-network-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope",
+          "locations"
+        ],
+        "note": "Official national chamber directory names Oficina Campeche; exact office address and current operations unverified."
+      }
+    ]
+  },
+  {
+    "id": "canieti-oficina-coahuila-durango",
+    "name": "CANIETI Oficina Coahuila - Durango",
+    "kind": "trade_association",
+    "description": "Regional representation unit of CANIETI (oficina).",
+    "topics": [
+      "electronics",
+      "telecommunications",
+      "IT"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Coahuila",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Named representation territory, not verified office location"
+      },
+      {
+        "state": "Durango",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Named representation territory, not verified office location"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-network-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope",
+          "locations"
+        ],
+        "note": "Official national chamber directory names Oficina Coahuila - Durango; exact office address and current operations unverified."
+      }
+    ]
+  },
+  {
+    "id": "canieti-oficina-guanajuato",
+    "name": "CANIETI Oficina Guanajuato",
+    "kind": "trade_association",
+    "description": "Regional representation unit of CANIETI (oficina).",
+    "topics": [
+      "electronics",
+      "telecommunications",
+      "IT"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Guanajuato",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Named representation territory, not verified office location"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-network-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope",
+          "locations"
+        ],
+        "note": "Official national chamber directory names Oficina Guanajuato; exact office address and current operations unverified."
+      }
+    ]
+  },
+  {
+    "id": "canieti-oficina-guerrero",
+    "name": "CANIETI Oficina Guerrero",
+    "kind": "trade_association",
+    "description": "Regional representation unit of CANIETI (oficina).",
+    "topics": [
+      "electronics",
+      "telecommunications",
+      "IT"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Guerrero",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Named representation territory, not verified office location"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-network-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope",
+          "locations"
+        ],
+        "note": "Official national chamber directory names Oficina Guerrero; exact office address and current operations unverified."
+      }
+    ]
+  },
+  {
+    "id": "canieti-oficina-quintana-roo",
+    "name": "CANIETI Oficina Quintana Roo",
+    "kind": "trade_association",
+    "description": "Regional representation unit of CANIETI (oficina).",
+    "topics": [
+      "electronics",
+      "telecommunications",
+      "IT"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Quintana Roo",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Named representation territory, not verified office location"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-network-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope",
+          "locations"
+        ],
+        "note": "Official national chamber directory names Oficina Quintana Roo; exact office address and current operations unverified."
+      }
+    ]
+  },
+  {
+    "id": "canieti-oficina-sinaloa",
+    "name": "CANIETI Oficina Sinaloa",
+    "kind": "trade_association",
+    "description": "Regional representation unit of CANIETI (oficina).",
+    "topics": [
+      "electronics",
+      "telecommunications",
+      "IT"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Sinaloa",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Named representation territory, not verified office location"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-network-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope",
+          "locations"
+        ],
+        "note": "Official national chamber directory names Oficina Sinaloa; exact office address and current operations unverified."
+      }
+    ]
+  },
+  {
+    "id": "canieti-oficina-sonora",
+    "name": "CANIETI Oficina Sonora",
+    "kind": "trade_association",
+    "description": "Regional representation unit of CANIETI (oficina).",
+    "topics": [
+      "electronics",
+      "telecommunications",
+      "IT"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Sonora",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Named representation territory, not verified office location"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-network-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope",
+          "locations"
+        ],
+        "note": "Official national chamber directory names Oficina Sonora; exact office address and current operations unverified."
+      }
+    ]
+  },
+  {
+    "id": "canieti-oficina-tabasco",
+    "name": "CANIETI Oficina Tabasco",
+    "kind": "trade_association",
+    "description": "Regional representation unit of CANIETI (oficina).",
+    "topics": [
+      "electronics",
+      "telecommunications",
+      "IT"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Tabasco",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Named representation territory, not verified office location"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-network-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope",
+          "locations"
+        ],
+        "note": "Official national chamber directory names Oficina Tabasco; exact office address and current operations unverified."
+      }
+    ]
+  },
+  {
+    "id": "canieti-oficina-tamaulipas",
+    "name": "CANIETI Oficina Tamaulipas",
+    "kind": "trade_association",
+    "description": "Regional representation unit of CANIETI (oficina).",
+    "topics": [
+      "electronics",
+      "telecommunications",
+      "IT"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Tamaulipas",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Named representation territory, not verified office location"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-network-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope",
+          "locations"
+        ],
+        "note": "Official national chamber directory names Oficina Tamaulipas; exact office address and current operations unverified."
+      }
+    ]
   }
 ]
