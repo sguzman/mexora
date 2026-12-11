@@ -474,5 +474,82 @@
     "kind": "organization_channel",
     "accessed_on": "2026-12-11",
     "note": "Group-controlled link directory lists workshops and September 2026 events; UNAM affiliation separately corroborated."
+  },
+  {
+    "id": "s-tech-quiero",
+    "url": "https://techquiero.com/pages/about",
+    "kind": "organization_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Official about page establishes mission, Guadalajara origin and Canadian base."
+  },
+  {
+    "id": "s-technolatinas",
+    "url": "https://technolatinas.org/",
+    "kind": "organization_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Official site describes regional mission; organizer mirror uses TechnoLatinas spelling."
+  },
+  {
+    "id": "s-tocino-code",
+    "url": "https://es.linkedin.com/posts/posadev_posadev2026-tocinocode-techcommunity-activity-7525165573698129921-AgVu",
+    "kind": "supporting_source",
+    "accessed_on": "2026-12-11",
+    "note": "Organizer names Tocino Code; match to TocinoTech roster label is provisional, independent channel unknown."
+  },
+  {
+    "id": "s-web-dev-talks",
+    "url": "https://mx.linkedin.com/company/web-dev-talks",
+    "kind": "organization_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Group profile identifies Colima; city and chapter boundaries not established."
+  },
+  {
+    "id": "s-wosec-mexico",
+    "url": "https://www.wosecmexico.org/",
+    "kind": "organization_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Official website identifies national chapter and public organizational channels."
+  },
+  {
+    "id": "s-ixda-guadalajara",
+    "url": "https://conectar.plai.mx/evento-detalle/PosaDev%202022",
+    "kind": "supporting_source",
+    "accessed_on": "2026-12-11",
+    "note": "Government platform names IxDA Guadalajara; current chapter-controlled page not verified. Distinct from IxDF."
+  },
+  {
+    "id": "s-j4guanatos",
+    "url": "https://www.meetup.com/j4guanatos/",
+    "kind": "organization_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Official meetup describes group and joint JUG event in July 2025."
+  },
+  {
+    "id": "s-gdl-devcomms",
+    "url": "https://udgtv.com/noticias/construir-conocimiento-en-colectivo-a-traves-de-internet-eso-es-gdl-dev-comms/138431",
+    "kind": "supporting_source",
+    "accessed_on": "2026-12-11",
+    "note": "2018 UDGTV report documents coalition remit and event organization; current governance unknown."
+  },
+  {
+    "id": "s-posadev-sessionize",
+    "url": "https://sessionize.com/posadev-2026",
+    "kind": "primary_event_site",
+    "accessed_on": "2026-12-11",
+    "note": "Organizer describes annual community event founded in 2017."
+  },
+  {
+    "id": "s-wosec-communities",
+    "url": "https://www.wosecmexico.org/comunidades-m%C3%A9xico",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Organizational community discovery directory."
+  },
+  {
+    "id": "s-java-day-2023",
+    "url": "https://conectar.plai.mx/evento-detalle/Java%20Day%202023",
+    "kind": "event_listing",
+    "accessed_on": "2026-12-11",
+    "note": "References JConf Mexico, GDLJUG and j4Guanatos."
   }
 ]

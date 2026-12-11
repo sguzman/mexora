@@ -9,13 +9,13 @@
     "id": "C01",
     "name": "Posadev network",
     "acceptance": "Resolve all 47 source leads; distinguish events, organizations, sponsors and affiliations; record unresolved cases",
-    "status": "active"
+    "status": "complete"
   },
   {
     "id": "C02",
     "name": "Jalisco ecosystem",
     "acceptance": "Research regional coalitions, chambers, associations, communities, conferences and workshops across municipalities",
-    "status": "queued"
+    "status": "active"
   },
   {
     "id": "C03",

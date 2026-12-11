@@ -1620,5 +1620,333 @@
         "note": "Official alliance directory identifies 12 community partners, including PyTalavera, Sudo FCiencias and Fedora México."
       }
     ]
+  },
+  {
+    "id": "tech-quiero",
+    "name": "TechQuiero",
+    "kind": "community",
+    "description": "Nonprofit initiative promoting inclusion in technology, STEM and entrepreneurship, founded in Guadalajara and now based in Montréal.",
+    "topics": [
+      "STEM",
+      "entrepreneurship",
+      "inclusion"
+    ],
+    "scope": "international",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Founding location, not current headquarters"
+      }
+    ],
+    "website": "https://techquiero.com/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-tech-quiero",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Official about page establishes mission, Guadalajara origin and Canadian base."
+      }
+    ]
+  },
+  {
+    "id": "technolatinas",
+    "name": "TechnoLatinas",
+    "kind": "network",
+    "description": "Network supporting Latin American women in technology through learning and community events.",
+    "topics": [
+      "technology education",
+      "networking"
+    ],
+    "scope": "international",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://technolatinas.org/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-technolatinas",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Official site describes regional mission; organizer mirror uses TechnoLatinas spelling."
+      }
+    ]
+  },
+  {
+    "id": "tocino-code",
+    "name": "Tocino Code",
+    "kind": "community",
+    "description": "Technology community identified under the Tocino Code name by Posadev.",
+    "topics": [],
+    "scope": "unknown",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-tocino-code",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope"
+        ],
+        "note": "Organizer names Tocino Code; match to TocinoTech roster label is provisional, independent channel unknown."
+      }
+    ]
+  },
+  {
+    "id": "web-dev-talks",
+    "name": "Web Dev Talks",
+    "kind": "community",
+    "description": "Developer community originating in Colima focused on web programming and technology.",
+    "topics": [
+      "web development"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Colima",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported community location"
+      }
+    ],
+    "website": "https://mx.linkedin.com/company/web-dev-talks",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-web-dev-talks",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Group profile identifies Colima; city and chapter boundaries not established."
+      }
+    ]
+  },
+  {
+    "id": "wosec-mexico",
+    "name": "WoSEC México",
+    "kind": "community",
+    "description": "Mexican chapter of Women of Security, offering cybersecurity community participation and collaboration.",
+    "topics": [
+      "cybersecurity"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://www.wosecmexico.org/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-wosec-mexico",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Official website identifies national chapter and public organizational channels."
+      }
+    ]
+  },
+  {
+    "id": "ixda-guadalajara",
+    "name": "IxDA Guadalajara",
+    "kind": "community",
+    "description": "Local interaction design community affiliated with the Interaction Design Association, documented in historical Posadev listings.",
+    "topics": [
+      "interaction design"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported community location"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ixda-guadalajara",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations"
+        ],
+        "note": "Government platform names IxDA Guadalajara; current chapter-controlled page not verified. Distinct from IxDF."
+      }
+    ]
+  },
+  {
+    "id": "j4guanatos",
+    "name": "j4Guanatos",
+    "kind": "community",
+    "description": "Guadalajara developer meetup covering Java, software engineering and related topics.",
+    "topics": [
+      "Java",
+      "software engineering"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported community location"
+      }
+    ],
+    "website": "https://www.meetup.com/j4guanatos/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-j4guanatos",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Official meetup describes group and joint JUG event in July 2025."
+      }
+    ]
+  },
+  {
+    "id": "gdl-devcomms",
+    "name": "GDL DevComms",
+    "kind": "coalition",
+    "description": "Historically documented Guadalajara coalition of technology communities and organizer of Posadev.",
+    "topics": [
+      "software",
+      "technology infrastructure"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Historical service area"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-gdl-devcomms",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations"
+        ],
+        "note": "2018 UDGTV report documents coalition remit and event organization; current governance unknown."
+      }
+    ]
+  },
+  {
+    "id": "posadev",
+    "name": "Posadev",
+    "kind": "conference_series",
+    "description": "Annual technology community conference originating in Guadalajara in 2017.",
+    "topics": [
+      "software",
+      "technology communities"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Metropolitan event area"
+      }
+    ],
+    "website": "https://posadev.org/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-sessionize",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations"
+        ],
+        "note": "Organizer describes annual event founded in 2017."
+      },
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "website"
+        ],
+        "note": "Official event website."
+      }
+    ]
   }
 ]

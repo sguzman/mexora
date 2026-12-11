@@ -377,8 +377,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "tech-quiero"
   },
   {
     "id": "posadev-tecnolatinas",
@@ -387,8 +387,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "technolatinas"
   },
   {
     "id": "posadev-tocinotech",
@@ -397,8 +397,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "tocino-code"
   },
   {
     "id": "posadev-webdevtalks",
@@ -407,8 +407,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "web-dev-talks"
   },
   {
     "id": "posadev-wosec-mexico",
@@ -417,8 +417,8 @@
     "listed_roles": [
       "allied_community"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "wosec-mexico"
   },
   {
     "id": "posadev-fedora-mexico",
@@ -437,8 +437,8 @@
     "listed_roles": [
       "organizer_affiliation"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "ixda-guadalajara"
   },
   {
     "id": "posadev-jug-gdl",
@@ -457,8 +457,8 @@
     "listed_roles": [
       "organizer_affiliation"
     ],
-    "status": "pending",
-    "resolved_entity_id": null
+    "status": "resolved",
+    "resolved_entity_id": "j4guanatos"
   },
   {
     "id": "posadev-gdldevcoms",
@@ -467,9 +467,8 @@
     "listed_roles": [
       "organizer_affiliation"
     ],
-    "status": "unresolved",
-    "resolved_entity_id": null,
-    "rationale": "2018 Posadev roster and 2026 organizer affiliation support identity label, but no independent current organizational mission or official channel was verified. Revisit during regional discovery.",
+    "status": "resolved",
+    "resolved_entity_id": "gdl-devcomms",
     "review_evidence": [
       {
         "source_id": "s-posadev-2018",

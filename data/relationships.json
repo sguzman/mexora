@@ -808,5 +808,149 @@
         "note": "Seventh anniversary event alliance only."
       }
     ]
+  },
+  {
+    "id": "tech-quiero-promotes-posadev-2026",
+    "from_id": "tech-quiero",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Allied roster; not evidence of sponsorship."
+      }
+    ]
+  },
+  {
+    "id": "technolatinas-promotes-posadev-2026",
+    "from_id": "technolatinas",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Allied roster; not evidence of sponsorship."
+      }
+    ]
+  },
+  {
+    "id": "tocino-code-promotes-posadev-2026",
+    "from_id": "tocino-code",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Allied roster; not evidence of sponsorship."
+      }
+    ]
+  },
+  {
+    "id": "web-dev-talks-promotes-posadev-2026",
+    "from_id": "web-dev-talks",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Allied roster; not evidence of sponsorship."
+      }
+    ]
+  },
+  {
+    "id": "wosec-mexico-promotes-posadev-2026",
+    "from_id": "wosec-mexico",
+    "to_id": "event-posadev-2026",
+    "kind": "supported_promotion_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Allied roster; not evidence of sponsorship."
+      }
+    ]
+  },
+  {
+    "id": "posadev-2026-edition-of",
+    "from_id": "event-posadev-2026",
+    "to_id": "posadev",
+    "kind": "edition_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "2026 edition of annual series."
+      }
+    ]
+  },
+  {
+    "id": "posadev-historical-organizer",
+    "from_id": "posadev",
+    "to_id": "gdl-devcomms",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-gdl-devcomms",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Documented in 2018 only; not proof of current governance."
+      }
+    ]
+  },
+  {
+    "id": "j4g-jug-joint-meetup",
+    "from_id": "j4guanatos",
+    "to_id": "jug-gdl",
+    "kind": "partnered_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-j4guanatos",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Joint meetup July 2025; event-specific."
+      }
+    ]
   }
 ]
