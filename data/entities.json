@@ -2611,7 +2611,7 @@
         "note": "Municipality-level location only"
       }
     ],
-    "website": null,
+    "website": "https://rediamg.jalisco.gob.mx/",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -2624,6 +2624,13 @@
           "locations"
         ],
         "note": "Official network directory lists this center municipality. Exact street address and current local schedule not verified."
+      },
+      {
+        "source_id": "s-redi-amg",
+        "fields": [
+          "website"
+        ],
+        "note": "Official metropolitan center site describes technology entrepreneurship and talent development."
       }
     ]
   },
@@ -3743,5 +3750,322 @@
         "note": "Official JALTEC page describes award and selection criteria."
       }
     ]
+  },
+  {
+    "id": "ciudad-creativa-digital",
+    "name": "Ciudad Creativa Digital",
+    "kind": "technology_park",
+    "description": "Creative district connecting digital production, technology and innovation organizations.",
+    "topics": [
+      "video games",
+      "animation",
+      "digital media"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional city"
+      }
+    ],
+    "website": "https://ciudadcreativadigital.mx/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ciudad-creativa-digital",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Official district site describes mission and institutional tenants."
+      }
+    ]
+  },
+  {
+    "id": "agencia-industrias-creativas",
+    "name": "Agencia para el Desarrollo de Industrias Creativas y Digitales del Estado de Jalisco",
+    "kind": "other",
+    "description": "State agency supporting development of digital and creative industries.",
+    "topics": [
+      "creative industries",
+      "digital economy"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional city"
+      }
+    ],
+    "website": "https://misprogramas.jalisco.gob.mx/programas/apoyo/Fondo-para-proyectos-de-alto-impacto-a-la-industria-creativa-digital/979/2025",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-agencia-industrias-creativas",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "State program directory identifies agency and its economic development mandate."
+      }
+    ]
+  },
+  {
+    "id": "creativa-gdl",
+    "name": "Creativa GDL",
+    "kind": "incubator",
+    "description": "Incubation program focused on creative and digital ventures.",
+    "topics": [
+      "creative industries",
+      "entrepreneurship"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional city"
+      }
+    ],
+    "website": "https://www.creativagdl.com/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-creativa-gdl",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Official program site describes incubation focus; application availability not established."
+      }
+    ]
+  },
+  {
+    "id": "innovation-fest-jalisco",
+    "name": "Innovation Fest Jalisco",
+    "kind": "other",
+    "description": "International event focused on science, technology, entrepreneurship and innovation.",
+    "topics": [
+      "innovation",
+      "science",
+      "entrepreneurship"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Event location, not headquarters"
+      }
+    ],
+    "website": "https://innovationfest.jalisco.gob.mx/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-innovation-fest-jalisco",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Official event site describes focus and Expo Guadalajara venue; recurrence and edition date not checked."
+      }
+    ]
+  },
+  {
+    "id": "hacking-hub",
+    "name": "Hacking Hub",
+    "kind": "hackathon",
+    "description": "Virtual collaborative innovation event featuring challenges including a municipal waste-management challenge from Ocotlán.",
+    "topics": [
+      "innovation",
+      "collaborative engineering"
+    ],
+    "scope": "online",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://hackinghub.mx/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-hacking-hub",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Organizer website describes virtual format and Ocotlán municipal challenge; current edition availability unknown."
+      }
+    ]
+  },
+  {
+    "id": "hackatecnm-ciudad-guzman",
+    "name": "HackaTecNM Ciudad Guzmán",
+    "kind": "hackathon",
+    "description": "Local stage of TecNM technical competition connecting student teams with regional industry challenges.",
+    "topics": [
+      "engineering",
+      "technical competitions"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Zapotlán el Grande",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Event location, not headquarters"
+      }
+    ],
+    "website": "https://www.cdguzman.tecnm.mx/arranco-oficialmente-la-etapa-local-del-hackatecnm2026-en-el-tecnm-ciudad-guzman/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-hackatecnm-ciudad-guzman",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Campus report documents 2026 local-stage launch; 2025 report corroborates recurrence."
+      },
+      {
+        "source_id": "s-hackatecnm-2025",
+        "fields": [
+          "description"
+        ],
+        "note": "Campus report confirms 2025 local edition."
+      }
+    ]
+  },
+  {
+    "id": "tecnm-ciudad-guzman",
+    "name": "TecNM Campus Ciudad Guzmán",
+    "kind": "academic_unit",
+    "description": "Regional technical higher education campus participating in industrial problem-solving competitions and regional innovation strategy.",
+    "topics": [
+      "engineering",
+      "regional innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Zapotlán el Grande",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional city"
+      }
+    ],
+    "website": "https://www.cdguzman.tecnm.mx/tecnm-ciudad-guzman-participa-en-el-diseno-de-la-ruta-estrategica-de-innovacion-en-el-sur-de-jalisco/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-tecnm-ciudad-guzman",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Campus report documents participation in southern Jalisco innovation strategy group at CUSur."
+      }
+    ]
+  },
+  {
+    "id": "deskathon-2026",
+    "name": "Deskathon 2026",
+    "kind": "event_edition",
+    "description": "AI hackathon advertised for December 10–12, 2026, hosted at UNIAT in Zapopan with hybrid participation.",
+    "topics": [
+      "AI",
+      "software",
+      "cybersecurity"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Zapopan",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Event location, not headquarters"
+      }
+    ],
+    "website": "https://uniat.edu.mx/deskathon-2026-hackathon-inteligencia-artificial/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-deskathon-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Host announcement establishes planned dates and organizer Deska; actual occurrence not confirmed."
+      }
+    ],
+    "start_date": "2026-12-10",
+    "end_date": "2026-12-12"
   }
 ]

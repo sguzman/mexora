@@ -1618,5 +1618,59 @@
         "note": "Identified in published agroindustrial innovation model; no formal membership inferred."
       }
     ]
+  },
+  {
+    "id": "agencia-industrias-creativas-hosted_at-ciudad-creativa-digital",
+    "from_id": "agencia-industrias-creativas",
+    "to_id": "ciudad-creativa-digital",
+    "kind": "hosted_at",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ciudad-creativa-digital",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "District website lists agency as tenant; no ownership inference."
+      }
+    ]
+  },
+  {
+    "id": "hackatecnm-ciudad-guzman-organized_by-tecnm-ciudad-guzman",
+    "from_id": "hackatecnm-ciudad-guzman",
+    "to_id": "tecnm-ciudad-guzman",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-hackatecnm-ciudad-guzman",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Campus documents local competition."
+      }
+    ]
+  },
+  {
+    "id": "hacking-hub-partnered_with-sicyt-jalisco",
+    "from_id": "hacking-hub",
+    "to_id": "sicyt-jalisco",
+    "kind": "partnered_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-hacking-hub",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer describes state ministry alliance; historical timing not verified."
+      }
+    ]
   }
 ]

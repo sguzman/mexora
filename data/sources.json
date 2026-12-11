@@ -964,5 +964,89 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-11",
     "note": "Municipal planning institute describes digital data and monitoring platforms."
+  },
+  {
+    "id": "s-ciudad-creativa-digital",
+    "url": "https://ciudadcreativadigital.mx/",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Official district site describes mission and institutional tenants."
+  },
+  {
+    "id": "s-agencia-industrias-creativas",
+    "url": "https://misprogramas.jalisco.gob.mx/programas/apoyo/Fondo-para-proyectos-de-alto-impacto-a-la-industria-creativa-digital/979/2025",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "State program directory identifies agency and its economic development mandate."
+  },
+  {
+    "id": "s-creativa-gdl",
+    "url": "https://www.creativagdl.com/",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Official program site describes incubation focus; application availability not established."
+  },
+  {
+    "id": "s-innovation-fest-jalisco",
+    "url": "https://innovationfest.jalisco.gob.mx/",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Official event site describes focus and Expo Guadalajara venue; recurrence and edition date not checked."
+  },
+  {
+    "id": "s-hacking-hub",
+    "url": "https://hackinghub.mx/",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Organizer website describes virtual format and Ocotlán municipal challenge; current edition availability unknown."
+  },
+  {
+    "id": "s-hackatecnm-ciudad-guzman",
+    "url": "https://www.cdguzman.tecnm.mx/arranco-oficialmente-la-etapa-local-del-hackatecnm2026-en-el-tecnm-ciudad-guzman/",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Campus report documents 2026 local-stage launch; 2025 report corroborates recurrence."
+  },
+  {
+    "id": "s-tecnm-ciudad-guzman",
+    "url": "https://www.cdguzman.tecnm.mx/tecnm-ciudad-guzman-participa-en-el-diseno-de-la-ruta-estrategica-de-innovacion-en-el-sur-de-jalisco/",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Campus report documents participation in southern Jalisco innovation strategy group at CUSur."
+  },
+  {
+    "id": "s-deskathon-2026",
+    "url": "https://uniat.edu.mx/deskathon-2026-hackathon-inteligencia-artificial/",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Host announcement establishes planned dates and organizer Deska; actual occurrence not confirmed."
+  },
+  {
+    "id": "s-ccd-transparency",
+    "url": "https://transparencia.info.jalisco.gob.mx/transparencia/informacion-fundamental/20688",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "State transparency page distinguishes agency and master trust."
+  },
+  {
+    "id": "s-ccd-culture",
+    "url": "https://sic.cultura.gob.mx/ficha.php?table=otra_declaratoria&table_id=162",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Federal cultural directory identifies creative district sectors and location."
+  },
+  {
+    "id": "s-hackatecnm-2025",
+    "url": "https://www.cdguzman.tecnm.mx/continua-el-hackatecnm-en-el-tecnm-ciudad-guzman/",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Campus report confirms 2025 local edition."
+  },
+  {
+    "id": "s-redi-amg",
+    "url": "https://rediamg.jalisco.gob.mx/",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Official metropolitan center site describes technology entrepreneurship and talent development."
   }
 ]
