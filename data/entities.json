@@ -2635,7 +2635,9 @@
     "topics": [
       "innovation",
       "entrepreneurship",
-      "training"
+      "training",
+      "agroindustry",
+      "agricultural technology"
     ],
     "scope": "local",
     "status": "unknown",
@@ -2650,7 +2652,7 @@
         "note": "Municipality-level location only"
       }
     ],
-    "website": null,
+    "website": "https://redizapotlanelgrande.jalisco.gob.mx/",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -2663,6 +2665,14 @@
           "locations"
         ],
         "note": "Official network directory lists this center municipality. Exact street address and current local schedule not verified."
+      },
+      {
+        "source_id": "s-redi-zapotlan-el-grande-official",
+        "fields": [
+          "website",
+          "topics"
+        ],
+        "note": "Official center site describes agrofood and livestock innovation."
       }
     ]
   },
@@ -2674,7 +2684,9 @@
     "topics": [
       "innovation",
       "entrepreneurship",
-      "training"
+      "training",
+      "research",
+      "technology transfer"
     ],
     "scope": "local",
     "status": "unknown",
@@ -2689,7 +2701,7 @@
         "note": "Municipality-level location only"
       }
     ],
-    "website": null,
+    "website": "https://rediocotlan.jalisco.gob.mx/",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -2702,6 +2714,14 @@
           "locations"
         ],
         "note": "Official network directory lists this center municipality. Exact street address and current local schedule not verified."
+      },
+      {
+        "source_id": "s-redi-ocotlan-official",
+        "fields": [
+          "website",
+          "topics"
+        ],
+        "note": "Official center site describes research, technology development and collaboration."
       }
     ]
   },
@@ -3392,6 +3412,335 @@
           "website"
         ],
         "note": "Official site describes collaborative agroindustrial innovation model; governance and current activity not established."
+      }
+    ]
+  },
+  {
+    "id": "ccias",
+    "name": "Consejo Coordinador Industrial Altos Sur A.C.",
+    "kind": "coalition",
+    "description": "Coordinates industrial and business agendas across the 13 municipalities of Altos Sur.",
+    "topics": [
+      "industrial collaboration",
+      "regional development"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Atotonilco el Alto",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported office or regional remit"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ccias",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope"
+        ],
+        "note": "Council profile establishes regional mission."
+      },
+      {
+        "source_id": "s-ccij-directory-2026",
+        "fields": [
+          "locations"
+        ],
+        "note": "Institutional office city listed."
+      }
+    ]
+  },
+  {
+    "id": "index-occidente",
+    "name": "index Occidente",
+    "kind": "trade_association",
+    "description": "Represents export manufacturing and IMMEX businesses, providing training and operational support.",
+    "topics": [
+      "advanced manufacturing",
+      "export industry",
+      "training"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported office or regional remit"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-index-occidente",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope"
+        ],
+        "note": "Council profile describes export manufacturing representation and services."
+      },
+      {
+        "source_id": "s-ccij-directory-2026",
+        "fields": [
+          "locations"
+        ],
+        "note": "Institutional office city listed."
+      }
+    ]
+  },
+  {
+    "id": "apiej",
+    "name": "Asociación de Parques Industriales del Estado de Jalisco (APIEJ)",
+    "kind": "trade_association",
+    "description": "Nonprofit association representing industrial parks and related infrastructure providers.",
+    "topics": [
+      "industrial infrastructure",
+      "supply chains"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported office or regional remit"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-apiej",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations"
+        ],
+        "note": "Council profile describes association founded in 2000."
+      }
+    ]
+  },
+  {
+    "id": "aisac",
+    "name": "Asociación de Industriales de El Salto A.C. (AISAC)",
+    "kind": "trade_association",
+    "description": "Represents industrial businesses in El Salto corridor including electronics, automotive and metalworking.",
+    "topics": [
+      "electronics",
+      "manufacturing",
+      "industrial cooperation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "El Salto",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Industrial service area, not office"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-aisac",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations"
+        ],
+        "note": "Council profile describes 1982 founding and El Salto service area."
+      }
+    ]
+  },
+  {
+    "id": "redi-impulsa",
+    "name": "REDimpulsa",
+    "kind": "public_program",
+    "description": "Government-funded incubation and pre-acceleration initiative for entrepreneurs and smaller businesses.",
+    "topics": [
+      "entrepreneurship",
+      "incubation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported office or regional remit"
+      }
+    ],
+    "website": "https://esmex.org/redimpulsa-2026",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redi-impulsa-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Implementer page documents 2026 program and regional schedules; current application availability unknown."
+      }
+    ]
+  },
+  {
+    "id": "industrial-cluster-40",
+    "name": "4.0 Industrial Cluster",
+    "kind": "industry_cluster",
+    "description": "Industrial collaboration initiative documented in the Jalisco Digital Hub agroindustrial innovation model.",
+    "topics": [
+      "industry 4.0",
+      "agroindustry",
+      "IoT"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported office or regional remit"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-industrial-cluster-40",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations"
+        ],
+        "note": "Joint project page identifies cluster and academic collaborators; independent governance unverified."
+      }
+    ]
+  },
+  {
+    "id": "ciiot-jalisco",
+    "name": "CIIoT-Jalisco",
+    "kind": "other",
+    "description": "Collaborative technology initiative identified as a vehicle for agroindustrial innovation in the Jalisco Digital Hub project.",
+    "topics": [
+      "IoT",
+      "agroindustrial innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported office or regional remit"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ciiot-jalisco",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations"
+        ],
+        "note": "Project page identifies initiative; expanded name and governance not verified."
+      }
+    ]
+  },
+  {
+    "id": "jaltec-galardon",
+    "name": "Galardón Manuel López Cotilla",
+    "kind": "other",
+    "description": "Recognition initiative for cross-sector projects linking academia, industry, government and civil society.",
+    "topics": [
+      "technology transfer",
+      "institutional collaboration"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported office or regional remit"
+      }
+    ],
+    "website": "https://jaltec.mx/oferta-academica/galardon-manuel-lopez-cotilla",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-jaltec-galardon",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Official JALTEC page describes award and selection criteria."
       }
     ]
   }

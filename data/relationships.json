@@ -1474,5 +1474,149 @@
         "note": "Organizer credits support from council."
       }
     ]
+  },
+  {
+    "id": "ccias-member_of-ccij",
+    "from_id": "ccias",
+    "to_id": "ccij",
+    "kind": "member_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ccij-directory-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed on council's institutional directory."
+      }
+    ]
+  },
+  {
+    "id": "index-occidente-member_of-ccij",
+    "from_id": "index-occidente",
+    "to_id": "ccij",
+    "kind": "member_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ccij-directory-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed on council's institutional directory."
+      }
+    ]
+  },
+  {
+    "id": "apiej-member_of-ccij",
+    "from_id": "apiej",
+    "to_id": "ccij",
+    "kind": "member_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ccij-directory-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed on council's institutional directory."
+      }
+    ]
+  },
+  {
+    "id": "aisac-member_of-ccij",
+    "from_id": "aisac",
+    "to_id": "ccij",
+    "kind": "member_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ccij-directory-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed on council's institutional directory."
+      }
+    ]
+  },
+  {
+    "id": "jaltec-galardon-organized_by-jaltec",
+    "from_id": "jaltec-galardon",
+    "to_id": "jaltec",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-jaltec-galardon",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Award administered through JALTEC."
+      }
+    ]
+  },
+  {
+    "id": "redi-impulsa-associated_with-sicyt-jalisco",
+    "from_id": "redi-impulsa",
+    "to_id": "sicyt-jalisco",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redi-impulsa-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Program funded by state ministry, according to implementer."
+      }
+    ]
+  },
+  {
+    "id": "industrial-cluster-40-associated_with-jalisco-digital-hub",
+    "from_id": "industrial-cluster-40",
+    "to_id": "jalisco-digital-hub",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-jalisco-digital-hub",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Identified in published agroindustrial innovation model; no formal membership inferred."
+      }
+    ]
+  },
+  {
+    "id": "ciiot-jalisco-associated_with-jalisco-digital-hub",
+    "from_id": "ciiot-jalisco",
+    "to_id": "jalisco-digital-hub",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-jalisco-digital-hub",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Identified in published agroindustrial innovation model; no formal membership inferred."
+      }
+    ]
   }
 ]

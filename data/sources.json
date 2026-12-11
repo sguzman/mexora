@@ -873,5 +873,96 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-11",
     "note": "Institutional hackathon discovery source; participant personal details excluded."
+  },
+  {
+    "id": "s-ccij-directory-2026",
+    "url": "https://www.ccij.org.mx/mesadirectiva/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Council directory lists member associations and institutional offices; no personal information extracted."
+  },
+  {
+    "id": "s-ccias",
+    "url": "https://www.ccij.org.mx/ccias/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Council profile establishes regional mission."
+  },
+  {
+    "id": "s-index-occidente",
+    "url": "https://www.ccij.org.mx/index/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Council profile describes export manufacturing representation and services."
+  },
+  {
+    "id": "s-apiej",
+    "url": "https://www.ccij.org.mx/apiej/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Council profile describes association founded in 2000."
+  },
+  {
+    "id": "s-aisac",
+    "url": "https://www.ccij.org.mx/aisac/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Council profile describes 1982 founding and El Salto service area."
+  },
+  {
+    "id": "s-redi-impulsa-2026",
+    "url": "https://esmex.org/redimpulsa-2026",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Implementer page documents 2026 program and regional schedules; current application availability unknown."
+  },
+  {
+    "id": "s-industrial-cluster-40",
+    "url": "https://www.jaliscodigitalhub.com/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Joint project page identifies cluster and academic collaborators; independent governance unverified."
+  },
+  {
+    "id": "s-ciiot-jalisco",
+    "url": "https://www.jaliscodigitalhub.com/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Project page identifies initiative; expanded name and governance not verified."
+  },
+  {
+    "id": "s-jaltec-galardon",
+    "url": "https://jaltec.mx/oferta-academica/galardon-manuel-lopez-cotilla",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Official JALTEC page describes award and selection criteria."
+  },
+  {
+    "id": "s-redi-ocotlan-official",
+    "url": "https://rediocotlan.jalisco.gob.mx/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Official center site describes research, technology development and collaboration."
+  },
+  {
+    "id": "s-redi-zapotlan-el-grande-official",
+    "url": "https://redizapotlanelgrande.jalisco.gob.mx/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Official center site describes agrofood and livestock innovation."
+  },
+  {
+    "id": "s-jaltec-expo-virtual",
+    "url": "https://jaltec.mx/oferta-academica/expo-mi-futuro-profesional-virtual",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "2024 exhibition identifies educational participants, not necessarily members."
+  },
+  {
+    "id": "s-tepa-implan",
+    "url": "https://ns1.tepatitlan.gob.mx/IMPLAN/IMPLAN/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Municipal planning institute describes digital data and monitoring platforms."
   }
 ]
