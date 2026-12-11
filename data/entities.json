@@ -4827,5 +4827,279 @@
         "note": "Technical challenge event connecting students and recent graduates with industrial and social problems; participant roster includes a school in Zacoalco de Torres."
       }
     ]
+  },
+  {
+    "id": "canieti",
+    "name": "Cámara Nacional de la Industria Electrónica, de Telecomunicaciones y Tecnologías de la Información (CANIETI)",
+    "kind": "trade_association",
+    "description": "National chamber representing electronics, telecommunications and information technology industries.",
+    "topics": [
+      "electronics",
+      "telecommunications",
+      "IT"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://canieti.org/nosotros",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "National chamber representing electronics, telecommunications and information technology industries."
+      }
+    ]
+  },
+  {
+    "id": "amiti",
+    "name": "Asociación Mexicana de la Industria de Tecnologías de Información (AMITI)",
+    "kind": "trade_association",
+    "description": "Business association representing IT firms and promoting digital transformation; established in its present form in 1997.",
+    "topics": [
+      "IT",
+      "digital transformation"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://amiti.org.mx/quienes-somos/asociacion/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-amiti",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Business association representing IT firms and promoting digital transformation; established in its present form in 1997."
+      }
+    ]
+  },
+  {
+    "id": "aniei",
+    "name": "Asociación Nacional de Instituciones de Educación en Informática (ANIEI)",
+    "kind": "coalition",
+    "description": "Association of educational institutions offering computing and informatics programs.",
+    "topics": [
+      "computing education",
+      "academic collaboration"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://www.aniei.org.mx/asociacion/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-aniei",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Association of educational institutions offering computing and informatics programs."
+      }
+    ]
+  },
+  {
+    "id": "amexcomp",
+    "name": "Academia Mexicana de Computación (AMEXCOMP)",
+    "kind": "professional_society",
+    "description": "Academic computing organization with specialized sections including software engineering and education.",
+    "topics": [
+      "computer science",
+      "software engineering",
+      "research"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://www.amexcomp.mx/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-amexcomp",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Academic computing organization with specialized sections including software engineering and education."
+      }
+    ]
+  },
+  {
+    "id": "smcca",
+    "name": "Sociedad Mexicana de Computación Científica y sus Aplicaciones (SMCCA)",
+    "kind": "professional_society",
+    "description": "Civil association established in 2013 to advance scientific and technological research in scientific computing.",
+    "topics": [
+      "scientific computing",
+      "numerical methods"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://www.smcca.org.mx/AcercaDe",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-smcca",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Civil association established in 2013 to advance scientific and technological research in scientific computing."
+      }
+    ]
+  },
+  {
+    "id": "ieee-mexico-council",
+    "name": "IEEE Mexico Council",
+    "kind": "network",
+    "description": "Coordinates IEEE sections in Mexico and supports membership development.",
+    "topics": [
+      "electrical engineering",
+      "computing",
+      "professional networking"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://r9.ieee.org/mxc/nosotros/historia/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ieee-mexico-council",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Coordinates IEEE sections in Mexico and supports membership development."
+      }
+    ]
+  },
+  {
+    "id": "ieee-mexico-section",
+    "name": "IEEE Sección México",
+    "kind": "professional_society",
+    "description": "IEEE geographic section providing technical and educational activities and student branch participation.",
+    "topics": [
+      "electronics",
+      "robotics",
+      "telecommunications"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://r9.ieee.org/mxc/nosotros/historia/seccion-mexico/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ieee-mexico-section",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "IEEE geographic section providing technical and educational activities and student branch participation."
+      }
+    ]
+  },
+  {
+    "id": "ieee-guadalajara-section",
+    "name": "IEEE Sección Guadalajara",
+    "kind": "professional_society",
+    "description": "IEEE geographic section authorized in 1990; civil association created in 1992.",
+    "topics": [
+      "engineering",
+      "professional networking"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://r9.ieee.org/mxc/nosotros/historia/seccion-guadalajara/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ieee-guadalajara-section",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "IEEE geographic section authorized in 1990; civil association created in 1992."
+      }
+    ]
+  },
+  {
+    "id": "alianza-mexico-ciberseguro",
+    "name": "Alianza México Ciberseguro (AMCS)",
+    "kind": "coalition",
+    "description": "Multistakeholder initiative connecting public, private, academic and civil organizations around cybersecurity.",
+    "topics": [
+      "cybersecurity",
+      "digital resilience"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://mexicociberseguro.org.mx/page/quienes-somos",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-alianza-mexico-ciberseguro",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Multistakeholder initiative connecting public, private, academic and civil organizations around cybersecurity."
+      }
+    ]
   }
 ]

@@ -1798,5 +1798,95 @@
         "note": "Committee directory lists institution; no legal membership inference."
       }
     ]
+  },
+  {
+    "id": "canieti-occidente-part_of-canieti",
+    "from_id": "canieti-occidente",
+    "to_id": "canieti",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-sedes",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official regional directory."
+      }
+    ]
+  },
+  {
+    "id": "ieee-mexico-section-associated_with-ieee-mexico-council",
+    "from_id": "ieee-mexico-section",
+    "to_id": "ieee-mexico-council",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ieee-council-sections",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Council lists section; not a claim of legal ownership."
+      }
+    ]
+  },
+  {
+    "id": "ieee-guadalajara-section-associated_with-ieee-mexico-council",
+    "from_id": "ieee-guadalajara-section",
+    "to_id": "ieee-mexico-council",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ieee-council-sections",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Council lists section; not a claim of legal ownership."
+      }
+    ]
+  },
+  {
+    "id": "amiti-partnered_with-alianza-mexico-ciberseguro",
+    "from_id": "amiti",
+    "to_id": "alianza-mexico-ciberseguro",
+    "kind": "partnered_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-amcs-allies",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed ally."
+      }
+    ]
+  },
+  {
+    "id": "canieti-partnered_with-alianza-mexico-ciberseguro",
+    "from_id": "canieti",
+    "to_id": "alianza-mexico-ciberseguro",
+    "kind": "partnered_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-amcs-allies",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed ally."
+      }
+    ]
   }
 ]
