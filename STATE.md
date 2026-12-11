@@ -1,5 +1,5 @@
 # Project state — 2026-12-11
 
-C00/C01 complete; C02 active. Initial Jalisco batch added 8 entities, 15 sources and 5 project-specific relationships. Totals: 56 entities, 94 sources, 58 relationships. Original Posadev lead dispositions unchanged (46 resolved, 1 unresolved). Jalisco coverage in progress. No coordinates or personal profiles. Python validator not yet executed; full prior source audit pending C11.
+C00/C01 complete; C02 active. Batch 02 added 17 entities (11 REDi centers, 6 other institutional/program records). Totals: 73 entities, 109 sources, 75 relationships. Jalisco in progress. Five center-specific pages or event archives retrieved; remaining six directory-supported only. No coordinates or personal profiles. Standalone Python validator unexecuted; source audit pending C11.
 
-Next: verify REDi individual centers and institutional directory leads in research/c02-batch-01.md; prioritize regional centers, government bodies, industry coalitions and conferences. No frontend/deployment.
+Next: JALTEC identity, MIND, IIEG/I-cluster, CCIJ member associations and regional municipal discovery. See research/c02-batch-02.md. No frontend/deployment.

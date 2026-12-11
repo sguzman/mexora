@@ -656,5 +656,110 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-11",
     "note": "Industrial council profile supports CADELEC institutional role."
+  },
+  {
+    "id": "s-sicyt-jalisco",
+    "url": "https://sicyt.jalisco.gob.mx/",
+    "kind": "primary_organization_or_program_site",
+    "accessed_on": "2026-12-11",
+    "note": "Official ministry website states regional science, innovation and education mission."
+  },
+  {
+    "id": "s-sedeco-jalisco",
+    "url": "https://sedeco.jalisco.gob.mx/",
+    "kind": "primary_organization_or_program_site",
+    "accessed_on": "2026-12-11",
+    "note": "State ministry hosts semiconductor and supplier development program announcements."
+  },
+  {
+    "id": "s-ccij",
+    "url": "https://www.ccij.org.mx/",
+    "kind": "primary_organization_or_program_site",
+    "accessed_on": "2026-12-11",
+    "note": "Council website and member profiles identify umbrella role and office in Guadalajara."
+  },
+  {
+    "id": "s-claut-jalisco",
+    "url": "https://clautjalisco.org.mx/nosotros/",
+    "kind": "primary_organization_or_program_site",
+    "accessed_on": "2026-12-11",
+    "note": "Official about page states triple-helix collaboration model."
+  },
+  {
+    "id": "s-circuito-14",
+    "url": "https://sedeco.jalisco.gob.mx/prensa/noticias/arranca-circuito-14-para-desarrollar-proveedores--3860",
+    "kind": "primary_organization_or_program_site",
+    "accessed_on": "2026-12-11",
+    "note": "State announcement describes up to 70 hours of industry-informed training; launch documented in 2026, application availability unknown."
+  },
+  {
+    "id": "s-ciat-official",
+    "url": "https://www.canietisedeoccidente.org/ciat",
+    "kind": "primary_organization_or_program_site",
+    "accessed_on": "2026-12-11",
+    "note": "Official organizer describes conference and Puerto Vallarta location; not proof of next edition."
+  },
+  {
+    "id": "s-redi-agenda",
+    "url": "https://redi.jalisco.gob.mx/blog/agenda/",
+    "kind": "primary_organization_site",
+    "accessed_on": "2026-12-11",
+    "note": "Shared center activity agenda; does not establish future availability."
+  },
+  {
+    "id": "s-redi-tepatitlan",
+    "url": "https://redi.jalisco.gob.mx/reditepatitlan/",
+    "kind": "primary_center_site",
+    "accessed_on": "2026-12-11",
+    "note": "Individual center page or local event archive."
+  },
+  {
+    "id": "s-redi-puerto-vallarta",
+    "url": "https://redi.jalisco.gob.mx/redipuertovallarta/",
+    "kind": "primary_center_site",
+    "accessed_on": "2026-12-11",
+    "note": "Individual center page or local event archive."
+  },
+  {
+    "id": "s-redi-cocula",
+    "url": "https://redi.jalisco.gob.mx/blog/eventos-redi-cocula/",
+    "kind": "primary_center_site",
+    "accessed_on": "2026-12-11",
+    "note": "Individual center page or local event archive."
+  },
+  {
+    "id": "s-redi-tamazula",
+    "url": "https://redi.jalisco.gob.mx/reditamazula/",
+    "kind": "primary_center_site",
+    "accessed_on": "2026-12-11",
+    "note": "Individual center page or local event archive."
+  },
+  {
+    "id": "s-redi-zapopan",
+    "url": "https://redi.jalisco.gob.mx/redizapopan/",
+    "kind": "primary_center_site",
+    "accessed_on": "2026-12-11",
+    "note": "Individual center page or local event archive."
+  },
+  {
+    "id": "s-ccij-canieti",
+    "url": "https://www.ccij.org.mx/canieti/",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Council lists CANIETI Occidente."
+  },
+  {
+    "id": "s-redi-impulsa",
+    "url": "https://redi.jalisco.gob.mx/blog/arranca-el-programa-redi-impulsa-para-acelerar-mipymes-e-incubar-emprendimientos/",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Historical 2022 collaboration between SICyT and Tec de Monterrey entrepreneurship institute."
+  },
+  {
+    "id": "s-ciat-organizer",
+    "url": "https://www.canietisedeoccidente.org/ciat",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Official conference page identifies CANIETI Occidente as organizer."
   }
 ]

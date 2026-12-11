@@ -2343,5 +2343,713 @@
         "note": "Organization profile identifies collaborative manufacturing mission."
       }
     ]
+  },
+  {
+    "id": "sicyt-jalisco",
+    "name": "Secretaría de Innovación, Ciencia y Tecnología (SICyT)",
+    "kind": "other",
+    "description": "State ministry coordinating scientific research, technological innovation and education.",
+    "topics": [
+      "science",
+      "technology policy",
+      "education"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Regional remit or office city"
+      }
+    ],
+    "website": "https://sicyt.jalisco.gob.mx/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-sicyt-jalisco",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Official ministry website states regional science, innovation and education mission."
+      }
+    ]
+  },
+  {
+    "id": "sedeco-jalisco",
+    "name": "Secretaría de Desarrollo Económico (SEDECO)",
+    "kind": "other",
+    "description": "State ministry responsible for economic development initiatives, including industrial supplier development.",
+    "topics": [
+      "industry",
+      "economic development"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Regional remit or office city"
+      }
+    ],
+    "website": "https://sedeco.jalisco.gob.mx/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-sedeco-jalisco",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "State ministry hosts semiconductor and supplier development program announcements."
+      }
+    ]
+  },
+  {
+    "id": "ccij",
+    "name": "Consejo de Cámaras Industriales de Jalisco (Industriales Jalisco)",
+    "kind": "coalition",
+    "description": "Umbrella body for Jalisco industrial chambers and associations.",
+    "topics": [
+      "industry",
+      "trade associations"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Regional remit or office city"
+      }
+    ],
+    "website": "https://www.ccij.org.mx/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ccij",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Council website and member profiles identify umbrella role and office in Guadalajara."
+      }
+    ]
+  },
+  {
+    "id": "claut-jalisco",
+    "name": "Clúster Automotriz de Jalisco A.C.",
+    "kind": "industry_cluster",
+    "description": "Automotive sector association connecting industry, government and academia.",
+    "topics": [
+      "automotive",
+      "manufacturing",
+      "supply chains"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Regional remit or office city"
+      }
+    ],
+    "website": "https://clautjalisco.org.mx/nosotros/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-claut-jalisco",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Official about page states triple-helix collaboration model."
+      }
+    ]
+  },
+  {
+    "id": "circuito-14",
+    "name": "Circuito 14",
+    "kind": "public_program",
+    "description": "Semiconductor supplier development training initiative for hardware and software ventures.",
+    "topics": [
+      "semiconductors",
+      "integrated circuits",
+      "EDA",
+      "AI"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Regional remit or office city"
+      }
+    ],
+    "website": "https://sedeco.jalisco.gob.mx/prensa/noticias/arranca-circuito-14-para-desarrollar-proveedores--3860",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-circuito-14",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "State announcement describes up to 70 hours of industry-informed training; launch documented in 2026, application availability unknown."
+      }
+    ]
+  },
+  {
+    "id": "ciat",
+    "name": "Congreso de la Industria de Alta Tecnología (CIAT)",
+    "kind": "conference_series",
+    "description": "Industry networking and technology conference organized by CANIETI Occidente.",
+    "topics": [
+      "technology industry",
+      "professional networking"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Puerto Vallarta",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Documented event city, not headquarters"
+      }
+    ],
+    "website": "https://www.canietisedeoccidente.org/ciat",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ciat-official",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Official organizer describes conference and Puerto Vallarta location; not proof of next edition."
+      }
+    ]
+  },
+  {
+    "id": "redi-guadalajara",
+    "name": "REDi Guadalajara",
+    "kind": "other",
+    "description": "Regional innovation and entrepreneurship center listed in Jalisco's REDi network.",
+    "topics": [
+      "innovation",
+      "entrepreneurship",
+      "training"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Municipality-level location only"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redi-jalisco",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope",
+          "locations"
+        ],
+        "note": "Official network directory lists this center municipality. Exact street address and current local schedule not verified."
+      }
+    ]
+  },
+  {
+    "id": "redi-zapotlan-el-grande",
+    "name": "REDi Zapotlán el Grande",
+    "kind": "other",
+    "description": "Regional innovation and entrepreneurship center listed in Jalisco's REDi network.",
+    "topics": [
+      "innovation",
+      "entrepreneurship",
+      "training"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Zapotlán el Grande",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Municipality-level location only"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redi-jalisco",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope",
+          "locations"
+        ],
+        "note": "Official network directory lists this center municipality. Exact street address and current local schedule not verified."
+      }
+    ]
+  },
+  {
+    "id": "redi-ocotlan",
+    "name": "REDi Ocotlán",
+    "kind": "other",
+    "description": "Regional innovation and entrepreneurship center listed in Jalisco's REDi network.",
+    "topics": [
+      "innovation",
+      "entrepreneurship",
+      "training"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Ocotlán",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Municipality-level location only"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redi-jalisco",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope",
+          "locations"
+        ],
+        "note": "Official network directory lists this center municipality. Exact street address and current local schedule not verified."
+      }
+    ]
+  },
+  {
+    "id": "redi-tepatitlan",
+    "name": "REDi Tepatitlán",
+    "kind": "other",
+    "description": "Regional innovation and entrepreneurship center listed in Jalisco's REDi network.",
+    "topics": [
+      "innovation",
+      "entrepreneurship",
+      "training"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Tepatitlán",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Municipality-level location only"
+      }
+    ],
+    "website": "https://redi.jalisco.gob.mx/reditepatitlan/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redi-jalisco",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope",
+          "locations"
+        ],
+        "note": "Official network directory lists this center municipality. Exact street address and current local schedule not verified."
+      },
+      {
+        "source_id": "s-redi-tepatitlan",
+        "fields": [
+          "website"
+        ],
+        "note": "Official center-specific page or event archive."
+      }
+    ]
+  },
+  {
+    "id": "redi-puerto-vallarta",
+    "name": "REDi Puerto Vallarta",
+    "kind": "other",
+    "description": "Regional innovation and entrepreneurship center listed in Jalisco's REDi network.",
+    "topics": [
+      "innovation",
+      "entrepreneurship",
+      "training"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Puerto Vallarta",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Municipality-level location only"
+      }
+    ],
+    "website": "https://redi.jalisco.gob.mx/redipuertovallarta/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redi-jalisco",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope",
+          "locations"
+        ],
+        "note": "Official network directory lists this center municipality. Exact street address and current local schedule not verified."
+      },
+      {
+        "source_id": "s-redi-puerto-vallarta",
+        "fields": [
+          "website"
+        ],
+        "note": "Official center-specific page or event archive."
+      }
+    ]
+  },
+  {
+    "id": "redi-cocula",
+    "name": "REDi Cocula",
+    "kind": "other",
+    "description": "Regional innovation and entrepreneurship center listed in Jalisco's REDi network.",
+    "topics": [
+      "innovation",
+      "entrepreneurship",
+      "training"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Cocula",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Municipality-level location only"
+      }
+    ],
+    "website": "https://redi.jalisco.gob.mx/blog/eventos-redi-cocula/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redi-jalisco",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope",
+          "locations"
+        ],
+        "note": "Official network directory lists this center municipality. Exact street address and current local schedule not verified."
+      },
+      {
+        "source_id": "s-redi-cocula",
+        "fields": [
+          "website"
+        ],
+        "note": "Official center-specific page or event archive."
+      }
+    ]
+  },
+  {
+    "id": "redi-mascota",
+    "name": "REDi Mascota",
+    "kind": "other",
+    "description": "Regional innovation and entrepreneurship center listed in Jalisco's REDi network.",
+    "topics": [
+      "innovation",
+      "entrepreneurship",
+      "training"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Mascota",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Municipality-level location only"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redi-jalisco",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope",
+          "locations"
+        ],
+        "note": "Official network directory lists this center municipality. Exact street address and current local schedule not verified."
+      }
+    ]
+  },
+  {
+    "id": "redi-arandas",
+    "name": "REDi Arandas",
+    "kind": "other",
+    "description": "Regional innovation and entrepreneurship center listed in Jalisco's REDi network.",
+    "topics": [
+      "innovation",
+      "entrepreneurship",
+      "training"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Arandas",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Municipality-level location only"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redi-jalisco",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope",
+          "locations"
+        ],
+        "note": "Official network directory lists this center municipality. Exact street address and current local schedule not verified."
+      }
+    ]
+  },
+  {
+    "id": "redi-tamazula",
+    "name": "REDi Tamazula",
+    "kind": "other",
+    "description": "Regional innovation and entrepreneurship center listed in Jalisco's REDi network.",
+    "topics": [
+      "innovation",
+      "entrepreneurship",
+      "training"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Tamazula",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Municipality-level location only"
+      }
+    ],
+    "website": "https://redi.jalisco.gob.mx/reditamazula/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redi-jalisco",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope",
+          "locations"
+        ],
+        "note": "Official network directory lists this center municipality. Exact street address and current local schedule not verified."
+      },
+      {
+        "source_id": "s-redi-tamazula",
+        "fields": [
+          "website"
+        ],
+        "note": "Official center-specific page or event archive."
+      }
+    ]
+  },
+  {
+    "id": "redi-zapotlanejo",
+    "name": "REDi Zapotlanejo",
+    "kind": "other",
+    "description": "Regional innovation and entrepreneurship center listed in Jalisco's REDi network.",
+    "topics": [
+      "innovation",
+      "entrepreneurship",
+      "training"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Zapotlanejo",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Municipality-level location only"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redi-jalisco",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope",
+          "locations"
+        ],
+        "note": "Official network directory lists this center municipality. Exact street address and current local schedule not verified."
+      }
+    ]
+  },
+  {
+    "id": "redi-zapopan",
+    "name": "REDi Zapopan",
+    "kind": "other",
+    "description": "Regional innovation and entrepreneurship center listed in Jalisco's REDi network.",
+    "topics": [
+      "innovation",
+      "entrepreneurship",
+      "training"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Zapopan",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Municipality-level location only"
+      }
+    ],
+    "website": "https://redi.jalisco.gob.mx/redizapopan/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redi-jalisco",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope",
+          "locations"
+        ],
+        "note": "Official network directory lists this center municipality. Exact street address and current local schedule not verified."
+      },
+      {
+        "source_id": "s-redi-zapopan",
+        "fields": [
+          "website"
+        ],
+        "note": "Official center-specific page or event archive."
+      }
+    ]
   }
 ]

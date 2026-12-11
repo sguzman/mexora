@@ -1042,5 +1042,311 @@
         "note": "PLAi listed among REDi offerings; no governance inference."
       }
     ]
+  },
+  {
+    "id": "redi-guadalajara-part-of-redi",
+    "from_id": "redi-guadalajara",
+    "to_id": "redi-jalisco",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redi-jalisco",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official center directory lists this branch."
+      }
+    ]
+  },
+  {
+    "id": "redi-zapotlan-el-grande-part-of-redi",
+    "from_id": "redi-zapotlan-el-grande",
+    "to_id": "redi-jalisco",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redi-jalisco",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official center directory lists this branch."
+      }
+    ]
+  },
+  {
+    "id": "redi-ocotlan-part-of-redi",
+    "from_id": "redi-ocotlan",
+    "to_id": "redi-jalisco",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redi-jalisco",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official center directory lists this branch."
+      }
+    ]
+  },
+  {
+    "id": "redi-tepatitlan-part-of-redi",
+    "from_id": "redi-tepatitlan",
+    "to_id": "redi-jalisco",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redi-jalisco",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official center directory lists this branch."
+      }
+    ]
+  },
+  {
+    "id": "redi-puerto-vallarta-part-of-redi",
+    "from_id": "redi-puerto-vallarta",
+    "to_id": "redi-jalisco",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redi-jalisco",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official center directory lists this branch."
+      }
+    ]
+  },
+  {
+    "id": "redi-cocula-part-of-redi",
+    "from_id": "redi-cocula",
+    "to_id": "redi-jalisco",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redi-jalisco",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official center directory lists this branch."
+      }
+    ]
+  },
+  {
+    "id": "redi-mascota-part-of-redi",
+    "from_id": "redi-mascota",
+    "to_id": "redi-jalisco",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redi-jalisco",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official center directory lists this branch."
+      }
+    ]
+  },
+  {
+    "id": "redi-arandas-part-of-redi",
+    "from_id": "redi-arandas",
+    "to_id": "redi-jalisco",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redi-jalisco",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official center directory lists this branch."
+      }
+    ]
+  },
+  {
+    "id": "redi-tamazula-part-of-redi",
+    "from_id": "redi-tamazula",
+    "to_id": "redi-jalisco",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redi-jalisco",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official center directory lists this branch."
+      }
+    ]
+  },
+  {
+    "id": "redi-zapotlanejo-part-of-redi",
+    "from_id": "redi-zapotlanejo",
+    "to_id": "redi-jalisco",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redi-jalisco",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official center directory lists this branch."
+      }
+    ]
+  },
+  {
+    "id": "redi-zapopan-part-of-redi",
+    "from_id": "redi-zapopan",
+    "to_id": "redi-jalisco",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redi-jalisco",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official center directory lists this branch."
+      }
+    ]
+  },
+  {
+    "id": "canieti-occidente-member_of-ccij",
+    "from_id": "canieti-occidente",
+    "to_id": "ccij",
+    "kind": "member_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ccij-canieti",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Council member profile."
+      }
+    ]
+  },
+  {
+    "id": "cadelec-member_of-ccij",
+    "from_id": "cadelec",
+    "to_id": "ccij",
+    "kind": "member_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-industriales-cadelec",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Council association profile."
+      }
+    ]
+  },
+  {
+    "id": "ciat-organized_by-canieti-occidente",
+    "from_id": "ciat",
+    "to_id": "canieti-occidente",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ciat-organizer",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official conference organizer."
+      }
+    ]
+  },
+  {
+    "id": "sedeco-jalisco-partnered_with-claut-jalisco",
+    "from_id": "sedeco-jalisco",
+    "to_id": "claut-jalisco",
+    "kind": "partnered_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-jalisco-supplier-crusade",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Supplier development initiative collaboration."
+      }
+    ]
+  },
+  {
+    "id": "claut-jalisco-partnered_with-canieti-occidente",
+    "from_id": "claut-jalisco",
+    "to_id": "canieti-occidente",
+    "kind": "partnered_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-jalisco-supplier-crusade",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Supplier development initiative collaboration."
+      }
+    ]
+  },
+  {
+    "id": "redi-jalisco-associated_with-sicyt-jalisco",
+    "from_id": "redi-jalisco",
+    "to_id": "sicyt-jalisco",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redi-jalisco",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official site identifies SICyT as network contact; legal governance not inferred."
+      }
+    ]
   }
 ]
