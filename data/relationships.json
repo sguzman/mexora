@@ -2464,5 +2464,167 @@
         "note": "CANIETI listed among joint organizers of Arizona forum; not exclusive organizer of every edition."
       }
     ]
+  },
+  {
+    "id": "claut-jalisco-member_of-redcam",
+    "from_id": "claut-jalisco",
+    "to_id": "redcam",
+    "kind": "member_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redcam-member-announcement",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Network announcement lists Jalisco cluster; current roster should be refreshed during C04."
+      }
+    ]
+  },
+  {
+    "id": "ieee-aguascalientes-section-associated_with-ieee-mexico-council",
+    "from_id": "ieee-aguascalientes-section",
+    "to_id": "ieee-mexico-council",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ieee-r9-councils-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed in Region 9 directory; sections retain organizational autonomy."
+      }
+    ]
+  },
+  {
+    "id": "ieee-centro-occidente-section-associated_with-ieee-mexico-council",
+    "from_id": "ieee-centro-occidente-section",
+    "to_id": "ieee-mexico-council",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ieee-r9-councils-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed in Region 9 directory; sections retain organizational autonomy."
+      }
+    ]
+  },
+  {
+    "id": "ieee-guanajuato-section-associated_with-ieee-mexico-council",
+    "from_id": "ieee-guanajuato-section",
+    "to_id": "ieee-mexico-council",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ieee-r9-councils-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed in Region 9 directory; sections retain organizational autonomy."
+      }
+    ]
+  },
+  {
+    "id": "ieee-monterrey-section-associated_with-ieee-mexico-council",
+    "from_id": "ieee-monterrey-section",
+    "to_id": "ieee-mexico-council",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ieee-r9-councils-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed in Region 9 directory; sections retain organizational autonomy."
+      }
+    ]
+  },
+  {
+    "id": "ieee-morelos-section-associated_with-ieee-mexico-council",
+    "from_id": "ieee-morelos-section",
+    "to_id": "ieee-mexico-council",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ieee-r9-councils-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed in Region 9 directory; sections retain organizational autonomy."
+      }
+    ]
+  },
+  {
+    "id": "ieee-puebla-section-associated_with-ieee-mexico-council",
+    "from_id": "ieee-puebla-section",
+    "to_id": "ieee-mexico-council",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ieee-r9-councils-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed in Region 9 directory; sections retain organizational autonomy."
+      }
+    ]
+  },
+  {
+    "id": "ieee-queretaro-section-associated_with-ieee-mexico-council",
+    "from_id": "ieee-queretaro-section",
+    "to_id": "ieee-mexico-council",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ieee-r9-councils-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed in Region 9 directory; sections retain organizational autonomy."
+      }
+    ]
+  },
+  {
+    "id": "ieee-veracruz-section-associated_with-ieee-mexico-council",
+    "from_id": "ieee-veracruz-section",
+    "to_id": "ieee-mexico-council",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ieee-r9-councils-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed in Region 9 directory; sections retain organizational autonomy."
+      }
+    ]
   }
 ]

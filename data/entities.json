@@ -6466,5 +6466,329 @@
         "note": "Bilateral semiconductor collaboration forum series connecting government, industry and academic actors."
       }
     ]
+  },
+  {
+    "id": "mxti",
+    "name": "Consejo Nacional de Clústeres de Software y TI (MxTI)",
+    "kind": "coalition",
+    "description": "National council linking regional software and IT clusters, government, industry, academia and research centers.",
+    "topics": [
+      "software",
+      "IT",
+      "industry collaboration"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://mxti.mx/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-mxti",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "National council linking regional software and IT clusters, government, industry, academia and research centers."
+      }
+    ]
+  },
+  {
+    "id": "redcam",
+    "name": "Red Nacional de Clusters de la Industria Automotriz A.C. (REDCAM)",
+    "kind": "coalition",
+    "description": "National nonprofit automotive cluster network established in 2019; official site displays 12 member clusters.",
+    "topics": [
+      "automotive",
+      "advanced manufacturing",
+      "industrial cooperation"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://www.redcam.org.mx/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redcam",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "National nonprofit automotive cluster network established in 2019; official site displays 12 member clusters."
+      }
+    ]
+  },
+  {
+    "id": "cluster-nacional-hpc-ia",
+    "name": "Clúster Nacional de Cómputo de Alto Rendimiento e Inteligencia Artificial",
+    "kind": "coalition",
+    "description": "National collaboration announced through a letter of intent to coordinate high-performance computing infrastructure, talent and research; operational maturity not established.",
+    "topics": [
+      "HPC",
+      "AI",
+      "research infrastructure"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-national-hpc-ai",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope"
+        ],
+        "note": "National collaboration announced through a letter of intent to coordinate high-performance computing infrastructure, talent and research; operational maturity not established."
+      }
+    ]
+  },
+  {
+    "id": "ieee-aguascalientes-section",
+    "name": "IEEE Sección Aguascalientes",
+    "kind": "professional_society",
+    "description": "IEEE geographic section listed in the official Mexico Council roster; local activities and service boundaries not independently verified.",
+    "topics": [
+      "engineering",
+      "professional networking"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ieee-r9-councils-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope"
+        ],
+        "note": "IEEE geographic section listed in the official Mexico Council roster; local activities and service boundaries not independently verified."
+      }
+    ]
+  },
+  {
+    "id": "ieee-centro-occidente-section",
+    "name": "IEEE Sección Centro Occidente",
+    "kind": "professional_society",
+    "description": "IEEE geographic section listed in the official Mexico Council roster; local activities and service boundaries not independently verified.",
+    "topics": [
+      "engineering",
+      "professional networking"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ieee-r9-councils-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope"
+        ],
+        "note": "IEEE geographic section listed in the official Mexico Council roster; local activities and service boundaries not independently verified."
+      }
+    ]
+  },
+  {
+    "id": "ieee-guanajuato-section",
+    "name": "IEEE Sección Guanajuato",
+    "kind": "professional_society",
+    "description": "IEEE geographic section listed in the official Mexico Council roster; local activities and service boundaries not independently verified.",
+    "topics": [
+      "engineering",
+      "professional networking"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ieee-r9-councils-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope"
+        ],
+        "note": "IEEE geographic section listed in the official Mexico Council roster; local activities and service boundaries not independently verified."
+      }
+    ]
+  },
+  {
+    "id": "ieee-monterrey-section",
+    "name": "IEEE Sección Monterrey",
+    "kind": "professional_society",
+    "description": "IEEE geographic section listed in the official Mexico Council roster; local activities and service boundaries not independently verified.",
+    "topics": [
+      "engineering",
+      "professional networking"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ieee-r9-councils-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope"
+        ],
+        "note": "IEEE geographic section listed in the official Mexico Council roster; local activities and service boundaries not independently verified."
+      }
+    ]
+  },
+  {
+    "id": "ieee-morelos-section",
+    "name": "IEEE Sección Morelos",
+    "kind": "professional_society",
+    "description": "IEEE geographic section listed in the official Mexico Council roster; local activities and service boundaries not independently verified.",
+    "topics": [
+      "engineering",
+      "professional networking"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ieee-r9-councils-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope"
+        ],
+        "note": "IEEE geographic section listed in the official Mexico Council roster; local activities and service boundaries not independently verified."
+      }
+    ]
+  },
+  {
+    "id": "ieee-puebla-section",
+    "name": "IEEE Sección Puebla",
+    "kind": "professional_society",
+    "description": "IEEE geographic section listed in the official Mexico Council roster; local activities and service boundaries not independently verified.",
+    "topics": [
+      "engineering",
+      "professional networking"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ieee-r9-councils-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope"
+        ],
+        "note": "IEEE geographic section listed in the official Mexico Council roster; local activities and service boundaries not independently verified."
+      }
+    ]
+  },
+  {
+    "id": "ieee-queretaro-section",
+    "name": "IEEE Sección Querétaro",
+    "kind": "professional_society",
+    "description": "IEEE geographic section listed in the official Mexico Council roster; local activities and service boundaries not independently verified.",
+    "topics": [
+      "engineering",
+      "professional networking"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ieee-r9-councils-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope"
+        ],
+        "note": "IEEE geographic section listed in the official Mexico Council roster; local activities and service boundaries not independently verified."
+      }
+    ]
+  },
+  {
+    "id": "ieee-veracruz-section",
+    "name": "IEEE Sección Veracruz",
+    "kind": "professional_society",
+    "description": "IEEE geographic section listed in the official Mexico Council roster; local activities and service boundaries not independently verified.",
+    "topics": [
+      "engineering",
+      "professional networking"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ieee-r9-councils-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope"
+        ],
+        "note": "IEEE geographic section listed in the official Mexico Council roster; local activities and service boundaries not independently verified."
+      }
+    ]
   }
 ]

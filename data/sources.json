@@ -1741,5 +1741,61 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-11",
     "note": "Official space program names regional aerospace clusters as discovery leads; verify organization identities before promotion."
+  },
+  {
+    "id": "s-mxti",
+    "url": "https://mxti.mx/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Official national council website identifies cross-sector software and IT cluster network."
+  },
+  {
+    "id": "s-redcam",
+    "url": "https://www.redcam.org.mx/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Official network identifies nonprofit association formed June 27 2019 and displays 12 member clusters."
+  },
+  {
+    "id": "s-redcam-member-announcement",
+    "url": "https://es.linkedin.com/posts/rednacionalclustersindustriaautomotriz_redcamunidoscrecemos-redcam-liderazgoautomotriz-activity-7332927010995875840-VdlG",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Organization announcement explicitly names Clúster Automotriz de Jalisco among its network."
+  },
+  {
+    "id": "s-redcam-cepal",
+    "url": "https://www.cepal.org/es/notas/clusters-automotrices-mexico-se-asocian-trabajar-red",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Historical CEPAL report describes 11 members; do not substitute this for current official website count."
+  },
+  {
+    "id": "s-national-hpc-ai",
+    "url": "https://www.gob.mx/atdt/comunicacion/secihti-y-atdt-integran-cluster-nacional-de-computo-e-inteligencia-artificial-con-instituciones-de-educacion-superior",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Government announcement describes letter of intent signed with universities and public research centers."
+  },
+  {
+    "id": "s-ieee-r9-councils-2026",
+    "url": "https://r9.ieee.org/communities/councils/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Indexed official Region 9 directory explicitly lists ten Mexican geographic sections."
+  },
+  {
+    "id": "s-ieee-technav-council",
+    "url": "https://technav.ieee.org/topic/mexico-council/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "IEEE Technology Navigator lists the ten sections and describes their autonomy."
+  },
+  {
+    "id": "s-ieee-crem-2025",
+    "url": "https://r9.ieee.org/crem-2025/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Historical student branch summit provides regional chapter discovery leads."
   }
 ]
