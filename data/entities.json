@@ -7947,5 +7947,512 @@
         "note": "Cross-state automotive cluster originating in Torreón, supporting collaboration across the Coahuila–Durango Laguna region."
       }
     ]
+  },
+  {
+    "id": "cecytcol",
+    "name": "Consejo Estatal de Ciencia y Tecnología del Estado de Colima (CECYTCOL)",
+    "kind": "other",
+    "description": "State council supporting technology transfer, scientific culture and regional innovation.",
+    "topics": [
+      "science policy",
+      "technology transfer"
+    ],
+    "scope": "regional",
+    "status": "active",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Colima",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Service territory, not facility coordinates"
+      }
+    ],
+    "website": "https://www.col.gob.mx/cecytcol/quienes/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cecytcol",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "State council supporting technology transfer, scientific culture and regional innovation."
+      },
+      {
+        "source_id": "s-cecytcol-2026",
+        "fields": [
+          "status"
+        ],
+        "note": "State report covers activities through November 2026 and September interinstitutional research congress."
+      }
+    ]
+  },
+  {
+    "id": "tecnoparque-clq",
+    "name": "Tecnoparque CLQ",
+    "kind": "technology_park",
+    "description": "State industrial infrastructure initiative providing space for technology businesses and research institutions.",
+    "topics": [
+      "technology infrastructure",
+      "industry"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Colima",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Service territory, not facility coordinates"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-tecnoparque-clq",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations"
+        ],
+        "note": "State industrial infrastructure initiative providing space for technology businesses and research institutions."
+      },
+      {
+        "source_id": "s-tecnoparque-clq-2026",
+        "fields": [
+          "description"
+        ],
+        "note": "Recent government report describes park incorporation into development poles."
+      }
+    ]
+  },
+  {
+    "id": "cocyted",
+    "name": "Consejo de Ciencia y Tecnología del Estado de Durango (COCYTED)",
+    "kind": "other",
+    "description": "State council promoting research and interdisciplinary networks connecting public, academic and productive sectors.",
+    "topics": [
+      "science policy",
+      "research networks"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Durango",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Service territory, not facility coordinates"
+      }
+    ],
+    "website": "https://www.cocyted.gob.mx/INTERNO/Conocenos.php",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cocyted",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "State council promoting research and interdisciplinary networks connecting public, academic and productive sectors."
+      }
+    ]
+  },
+  {
+    "id": "xixim",
+    "name": "XIXIM Clúster de Innovación y Tecnología",
+    "kind": "industry_cluster",
+    "description": "Civil association connecting businesses, educational institutions and government to develop regional technology capabilities.",
+    "topics": [
+      "IT",
+      "innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Durango",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Service territory, not facility coordinates"
+      }
+    ],
+    "website": "https://xixim.org/conocenos",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-xixim",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Civil association connecting businesses, educational institutions and government to develop regional technology capabilities."
+      }
+    ]
+  },
+  {
+    "id": "cimad",
+    "name": "CIMAD",
+    "kind": "industry_cluster",
+    "description": "Furniture and accessories sector cluster focused on design, sustainability and industrial innovation.",
+    "topics": [
+      "industrial design",
+      "manufacturing"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Durango",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Service territory, not facility coordinates"
+      }
+    ],
+    "website": "https://cimad.mx/nosotros/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cimad",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Furniture and accessories sector cluster focused on design, sustainability and industrial innovation."
+      }
+    ]
+  },
+  {
+    "id": "comecyt",
+    "name": "Consejo Mexiquense de Ciencia y Tecnología (COMECYT)",
+    "kind": "other",
+    "description": "State council administering science and technology initiatives and support programs.",
+    "topics": [
+      "science policy",
+      "research"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Estado de México",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Service territory, not facility coordinates"
+      }
+    ],
+    "website": "https://comecyt.edomex.gob.mx/node/202",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-comecyt",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "State council administering science and technology initiatives and support programs."
+      }
+    ]
+  },
+  {
+    "id": "redes-edomex",
+    "name": "Redes EDOMÉX",
+    "kind": "network",
+    "description": "Documented state collaboration strategy for scientific and technological research across strategic sectors; current operation not established.",
+    "topics": [
+      "technology transfer",
+      "industrial research"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Estado de México",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Service territory, not facility coordinates"
+      }
+    ],
+    "website": "https://comecyt.edomex.gob.mx/redes-edomex",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redes-edomex",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Documented state collaboration strategy for scientific and technological research across strategic sectors; current operation not established."
+      }
+    ]
+  },
+  {
+    "id": "claut-metropolitano",
+    "name": "Clúster Automotriz Metropolitano",
+    "kind": "industry_cluster",
+    "description": "Automotive and mobility cluster formerly known as ClautEdoMex, with a three-state strategic remit.",
+    "topics": [
+      "automotive",
+      "mobility"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Estado de México",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Service territory, not facility coordinates"
+      },
+      {
+        "state": "Ciudad de México",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Service territory, not facility coordinates"
+      },
+      {
+        "state": "Hidalgo",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Service territory, not facility coordinates"
+      }
+    ],
+    "website": "https://clautmetropolitano.mx/about-us/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-claut-metropolitano",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website",
+          "aliases"
+        ],
+        "note": "Automotive and mobility cluster formerly known as ClautEdoMex, with a three-state strategic remit."
+      }
+    ],
+    "aliases": [
+      "ClautEdoMex"
+    ]
+  },
+  {
+    "id": "idea-gto",
+    "name": "Instituto de Innovación, Ciencia y Emprendimiento para la Competitividad del Estado (IDEA GTO)",
+    "kind": "other",
+    "description": "State innovation and entrepreneurship institute named in the state transparency program directory; current organizational structure not independently confirmed.",
+    "topics": [
+      "innovation",
+      "entrepreneurship"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Guanajuato",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Service territory, not facility coordinates"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-idea-gto",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations"
+        ],
+        "note": "State innovation and entrepreneurship institute named in the state transparency program directory; current organizational structure not independently confirmed."
+      }
+    ]
+  },
+  {
+    "id": "valle-mentefactura",
+    "name": "Valle de la Mentefactura",
+    "kind": "public_program",
+    "description": "State innovation and entrepreneurship ecosystem policy documented in 2021; current program availability not established.",
+    "topics": [
+      "innovation",
+      "entrepreneurship"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Guanajuato",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Service territory, not facility coordinates"
+      }
+    ],
+    "website": "https://boletines.guanajuato.gob.mx/2021/12/08/presenta-el-gobernador-la-plataforma-valle-de-la-mentefactura-com/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-valle-mentefactura",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "State innovation and entrepreneurship ecosystem policy documented in 2021; current program availability not established."
+      }
+    ]
+  },
+  {
+    "id": "claugto",
+    "name": "Clúster Automotriz de Guanajuato (CLAUGTO)",
+    "kind": "industry_cluster",
+    "description": "Nonprofit automotive industry association supporting supplier collaboration and competitiveness.",
+    "topics": [
+      "automotive",
+      "manufacturing"
+    ],
+    "scope": "regional",
+    "status": "active",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Guanajuato",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Service territory, not facility coordinates"
+      }
+    ],
+    "website": "https://claugto.org/nosotros/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-claugto",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Nonprofit automotive industry association supporting supplier collaboration and competitiveness."
+      },
+      {
+        "source_id": "s-claugto-2026",
+        "fields": [
+          "status"
+        ],
+        "note": "State report documents August 2026 renewed collaboration agreement."
+      }
+    ]
+  },
+  {
+    "id": "foro-proveeduria-automotriz",
+    "name": "Foro de Proveeduría Automotriz",
+    "kind": "conference_series",
+    "description": "Recurring automotive supplier forum; organizer documents ninth edition in 2022. No next date inferred.",
+    "topics": [
+      "automotive",
+      "supply chains"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Guanajuato",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Service territory, not facility coordinates"
+      }
+    ],
+    "website": "https://claugto.org/concluye-foro-de-proveeduria-automotriz-2022/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-foro-proveeduria-automotriz",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Recurring automotive supplier forum; organizer documents ninth edition in 2022. No next date inferred."
+      }
+    ]
   }
 ]

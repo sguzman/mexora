@@ -2734,5 +2734,77 @@
         "note": "Listed in current national network directory."
       }
     ]
+  },
+  {
+    "id": "redes-edomex-associated_with-comecyt",
+    "from_id": "redes-edomex",
+    "to_id": "comecyt",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redes-edomex",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Council publishes collaboration strategy."
+      }
+    ]
+  },
+  {
+    "id": "claut-metropolitano-member_of-redcam",
+    "from_id": "claut-metropolitano",
+    "to_id": "redcam",
+    "kind": "member_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redcam-edomex-roster",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Directory uses former name, reconciled through cluster's own about page."
+      }
+    ]
+  },
+  {
+    "id": "valle-mentefactura-associated_with-idea-gto",
+    "from_id": "valle-mentefactura",
+    "to_id": "idea-gto",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-valle-mentefactura",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Historical program implementation attributed to IDEA GTO."
+      }
+    ]
+  },
+  {
+    "id": "foro-proveeduria-automotriz-organized_by-claugto",
+    "from_id": "foro-proveeduria-automotriz",
+    "to_id": "claugto",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-foro-proveeduria-automotriz",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer report of ninth edition."
+      }
+    ]
   }
 ]

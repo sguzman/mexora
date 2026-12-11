@@ -2126,5 +2126,138 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-11",
     "note": "Official national network lists CIAC Coahuila."
+  },
+  {
+    "id": "s-cecytcol",
+    "url": "https://www.col.gob.mx/cecytcol/quienes/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State council supporting technology transfer, scientific culture and regional innovation."
+  },
+  {
+    "id": "s-tecnoparque-clq",
+    "url": "https://www.col.gob.mx/economico/contenido/MzI1MTI%3D",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State industrial infrastructure initiative providing space for technology businesses and research institutions."
+  },
+  {
+    "id": "s-cocyted",
+    "url": "https://www.cocyted.gob.mx/INTERNO/Conocenos.php",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State council promoting research and interdisciplinary networks connecting public, academic and productive sectors."
+  },
+  {
+    "id": "s-xixim",
+    "url": "https://xixim.org/conocenos",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Civil association connecting businesses, educational institutions and government to develop regional technology capabilities."
+  },
+  {
+    "id": "s-cimad",
+    "url": "https://cimad.mx/nosotros/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Furniture and accessories sector cluster focused on design, sustainability and industrial innovation."
+  },
+  {
+    "id": "s-comecyt",
+    "url": "https://comecyt.edomex.gob.mx/node/202",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State council administering science and technology initiatives and support programs."
+  },
+  {
+    "id": "s-redes-edomex",
+    "url": "https://comecyt.edomex.gob.mx/redes-edomex",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Documented state collaboration strategy for scientific and technological research across strategic sectors; current operation not established."
+  },
+  {
+    "id": "s-claut-metropolitano",
+    "url": "https://clautmetropolitano.mx/about-us/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Automotive and mobility cluster formerly known as ClautEdoMex, with a three-state strategic remit."
+  },
+  {
+    "id": "s-idea-gto",
+    "url": "https://transparencia.guanajuato.gob.mx/programas.php",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State innovation and entrepreneurship institute named in the state transparency program directory; current organizational structure not independently confirmed."
+  },
+  {
+    "id": "s-valle-mentefactura",
+    "url": "https://boletines.guanajuato.gob.mx/2021/12/08/presenta-el-gobernador-la-plataforma-valle-de-la-mentefactura-com/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State innovation and entrepreneurship ecosystem policy documented in 2021; current program availability not established."
+  },
+  {
+    "id": "s-claugto",
+    "url": "https://claugto.org/nosotros/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Nonprofit automotive industry association supporting supplier collaboration and competitiveness."
+  },
+  {
+    "id": "s-foro-proveeduria-automotriz",
+    "url": "https://claugto.org/concluye-foro-de-proveeduria-automotriz-2022/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Recurring automotive supplier forum; organizer documents ninth edition in 2022. No next date inferred."
+  },
+  {
+    "id": "s-cecytcol-2026",
+    "url": "https://www.col.gob.mx/Portal/detalle_noticia/Njc0OTA%3D",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State report covers activities through November 2026 and September interinstitutional research congress."
+  },
+  {
+    "id": "s-tecnoparque-clq-2026",
+    "url": "https://www.col.gob.mx/Portal/detalle_noticia/Njc2NDA%3D",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Recent government report describes park incorporation into development poles."
+  },
+  {
+    "id": "s-xixim-legacy",
+    "url": "https://xixim.org.mx/nosotros/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Same cluster name and mission on alternate site; no duplicate entity."
+  },
+  {
+    "id": "s-cocyted-networks",
+    "url": "https://www.cocyted.gob.mx/REDES/ejeXI/XI.1.php",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Thematic network directory names institutions including XIXIM; personal entries not collected."
+  },
+  {
+    "id": "s-claugto-2026",
+    "url": "https://boletines.guanajuato.gob.mx/2026/08/14/cofoce-y-claugto-fortalecen-alianza-para-impulsar-la-internacionalizacion-de-la-industria-automotriz-de-guanajuato/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State report documents August 2026 renewed collaboration agreement."
+  },
+  {
+    "id": "s-redcam-edomex-roster",
+    "url": "https://www.redcam.org.mx/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "National network displays former Estado de México cluster name."
+  },
+  {
+    "id": "s-mentefactura-gie",
+    "url": "https://boletines.guanajuato.gob.mx/category/idea-gto/page/3/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Historical reports identify innovation gyms and CREATVIKA node; individual nodes require separate verification."
   }
 ]

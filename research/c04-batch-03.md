@@ -1,0 +1,16 @@
+# C04 batch 03 — 2026-12-11
+
+- Consejo Estatal de Ciencia y Tecnología del Estado de Colima (CECYTCOL) — State council supporting technology transfer, scientific culture and regional innovation. [Source](https://www.col.gob.mx/cecytcol/quienes/).
+- Tecnoparque CLQ — State industrial infrastructure initiative providing space for technology businesses and research institutions. [Source](https://www.col.gob.mx/economico/contenido/MzI1MTI%3D).
+- Consejo de Ciencia y Tecnología del Estado de Durango (COCYTED) — State council promoting research and interdisciplinary networks connecting public, academic and productive sectors. [Source](https://www.cocyted.gob.mx/INTERNO/Conocenos.php).
+- XIXIM Clúster de Innovación y Tecnología — Civil association connecting businesses, educational institutions and government to develop regional technology capabilities. [Source](https://xixim.org/conocenos).
+- CIMAD — Furniture and accessories sector cluster focused on design, sustainability and industrial innovation. [Source](https://cimad.mx/nosotros/).
+- Consejo Mexiquense de Ciencia y Tecnología (COMECYT) — State council administering science and technology initiatives and support programs. [Source](https://comecyt.edomex.gob.mx/node/202).
+- Redes EDOMÉX — Documented state collaboration strategy for scientific and technological research across strategic sectors; current operation not established. [Source](https://comecyt.edomex.gob.mx/redes-edomex).
+- Clúster Automotriz Metropolitano — Automotive and mobility cluster formerly known as ClautEdoMex, with a three-state strategic remit. [Source](https://clautmetropolitano.mx/about-us/).
+- Instituto de Innovación, Ciencia y Emprendimiento para la Competitividad del Estado (IDEA GTO) — State innovation and entrepreneurship institute named in the state transparency program directory; current organizational structure not independently confirmed. [Source](https://transparencia.guanajuato.gob.mx/programas.php).
+- Valle de la Mentefactura — State innovation and entrepreneurship ecosystem policy documented in 2021; current program availability not established. [Source](https://boletines.guanajuato.gob.mx/2021/12/08/presenta-el-gobernador-la-plataforma-valle-de-la-mentefactura-com/).
+- Clúster Automotriz de Guanajuato (CLAUGTO) — Nonprofit automotive industry association supporting supplier collaboration and competitiveness. [Source](https://claugto.org/nosotros/).
+- Foro de Proveeduría Automotriz — Recurring automotive supplier forum; organizer documents ninth edition in 2022. No next date inferred. [Source](https://claugto.org/concluye-foro-de-proveeduria-automotriz-2022/).
+
+ClautEdoMex renamed Clúster Automotriz Metropolitano; three-state remit recorded without inferring office locations. XIXIM alternate site is same named cluster. Colima congress CIREDII, Guanajuato innovation gyms/CREATVIKA and COMECYT sectoral networks are follow-up leads. Searches bounded; capital and secondary-city communities remain incomplete. No personal records or coordinates. Next: Guerrero, Hidalgo, Michoacán, Morelos.

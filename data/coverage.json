@@ -57,23 +57,31 @@
   },
   {
     "state": "Colima",
-    "status": "not_started",
-    "notes": []
+    "status": "reviewed",
+    "notes": [
+      "2026-12-11: bounded initial institutional search. CECYTCOL and Tecnoparque CLQ; existing Manzanillo and AWS communities retained. CIREDII congress candidate; secondary municipal gaps."
+    ]
   },
   {
     "state": "Durango",
-    "status": "not_started",
-    "notes": []
+    "status": "reviewed",
+    "notes": [
+      "2026-12-11: bounded initial institutional search. COCYTED, XIXIM and CIMAD; existing Laguna cluster spans Durango. Secondary city and event coverage incomplete."
+    ]
   },
   {
     "state": "Estado de México",
-    "status": "not_started",
-    "notes": []
+    "status": "reviewed",
+    "notes": [
+      "2026-12-11: bounded initial institutional search. COMECYT, Redes EDOMÉX and metropolitan automotive cluster; Toluca and secondary-city developer communities remain gaps."
+    ]
   },
   {
     "state": "Guanajuato",
-    "status": "not_started",
-    "notes": []
+    "status": "reviewed",
+    "notes": [
+      "2026-12-11: bounded initial institutional search. IDEA GTO, Valle de la Mentefactura, CLAUGTO and supplier forum; existing CLUTIG and Calzada Code retained. Innovation gym roster and secondary cities remain gaps."
+    ]
   },
   {
     "state": "Guerrero",
