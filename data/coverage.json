@@ -1,23 +1,31 @@
 [
   {
     "state": "Aguascalientes",
-    "status": "not_started",
-    "notes": []
+    "status": "reviewed",
+    "notes": [
+      "2026-12-11: bounded searches for state science/innovation bodies, industry and research networks, developer communities and events. INCyTEA, GIRAA, CITTAA; secondary-city/community gaps remain."
+    ]
   },
   {
     "state": "Baja California",
-    "status": "not_started",
-    "notes": []
+    "status": "reviewed",
+    "notes": [
+      "2026-12-11: bounded searches for state science/innovation bodies, industry and research networks, developer communities and events. RED CI Baja, aerospace organizations, Tijuana CIIA; previously registered GDG Tijuana; cluster alias/identity reconciliation pending."
+    ]
   },
   {
     "state": "Baja California Sur",
-    "status": "not_started",
-    "notes": []
+    "status": "reviewed",
+    "notes": [
+      "2026-12-11: bounded searches for state science/innovation bodies, industry and research networks, developer communities and events. COSHCYTI renamed from COSCYT; CIBNOR/BioHelis in La Paz. Ambiguous GDG La Paz results point to Bolivia, not promoted; Los Cabos/other communities remain gaps."
+    ]
   },
   {
     "state": "Campeche",
-    "status": "not_started",
-    "notes": []
+    "status": "reviewed",
+    "notes": [
+      "2026-12-11: bounded searches for state science/innovation bodies, industry and research networks, developer communities and events. COESICYDET, CITTECAM, GDG and Ciudad del Carmen university events; detailed advisory council and secondary municipalities deferred."
+    ]
   },
   {
     "state": "Chiapas",

@@ -1797,5 +1797,159 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-11",
     "note": "Historical student branch summit provides regional chapter discovery leads."
+  },
+  {
+    "id": "s-incytea",
+    "url": "https://www.aguascalientes.gob.mx/INCYTEA/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State science and technology institute with science outreach facilities and programs."
+  },
+  {
+    "id": "s-giraa",
+    "url": "https://giraa.org/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Industrial association promoting collaboration across automotive and related manufacturing sectors."
+  },
+  {
+    "id": "s-cittaa",
+    "url": "https://dti.cio.mx/laboratorios/cittaa/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Technology transfer and innovation center for automotive industry documented by CIO."
+  },
+  {
+    "id": "s-red-ci-baja",
+    "url": "https://www.bajacalifornia.gob.mx/redcibaja/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State innovation network linking research and higher education facilities to industry."
+  },
+  {
+    "id": "s-baja-aerospace",
+    "url": "https://www.bajaaerospace.org/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Aerospace industry organization supporting regional suppliers and technological capabilities."
+  },
+  {
+    "id": "s-ceabc",
+    "url": "https://www.ceabc.org/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Aerospace collaboration organization with its own published institutional identity; possible relationship to Baja Aerospace requires clarification."
+  },
+  {
+    "id": "s-ciia-baja",
+    "url": "https://www.ciiabc.mx/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Triple-helix innovation center at Instituto Tecnológico de Tijuana offering aerospace training and product development."
+  },
+  {
+    "id": "s-coshcyti",
+    "url": "https://www.bcs.gob.mx/cambia-consejo-sudcaliforniano-de-ciencia-y-tecnologia-su-denominacion-a-coshcyti/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State science council renamed under Decree 3229; coordinates science, technology and innovation policy."
+  },
+  {
+    "id": "s-cibnor",
+    "url": "https://www.cibnor.gob.mx/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Research institution supporting regional biological research and technology transfer."
+  },
+  {
+    "id": "s-biohelis",
+    "url": "https://www.cibnor.gob.mx/vinculacion-y-servicios/vinculacion-innovacion-y-transferencia-de-conocimiento/subcoordinacion-de-las-areas-de-validacion-y-escalamiento-tecnologico/antecedentes-parque",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Technology park developed by CIBNOR with public-sector partners for sustainable resource innovation."
+  },
+  {
+    "id": "s-coesicydet",
+    "url": "https://educacioncampeche.gob.mx/coesicydet/pagina/562/conocenos",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State public body established by decree in 2006 to support research and technological innovation."
+  },
+  {
+    "id": "s-cittecam",
+    "url": "https://www.cittecam.org.mx/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Technology transfer center providing industrial innovation collaboration with international specialist centers."
+  },
+  {
+    "id": "s-gdg-campeche",
+    "url": "https://gdg.community.dev/gdg-san-francisco-de-campeche/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Developer community supporting learning and collaboration in Campeche and surrounding areas."
+  },
+  {
+    "id": "s-xmedia-fest-2026",
+    "url": "https://2026.xmediafest.com/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "University technology and art event advertised for December 1–4, 2026, with public workshops, talks and contests; occurrence not independently established."
+  },
+  {
+    "id": "s-hack-for-humanity-carmen",
+    "url": "https://unacar.mx/comunicacion_social_unacar/unacar/noticia_unacar.php?not=aDlTdDJYRTR4ZHM9",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "University report documents October 15 AI hackathon with eleven teams working on local social challenges; year not asserted in registry."
+  },
+  {
+    "id": "s-coscyt-legacy",
+    "url": "https://www.coscyt.mx/coscyt/conocenos",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Former council name and mission; superseded name documented by state decree announcement."
+  },
+  {
+    "id": "s-red-ci-baja-directory",
+    "url": "https://www.bajacalifornia.gob.mx/redcibaja/Home/Ecosistema",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State center directory for later detailed research."
+  },
+  {
+    "id": "s-baja-aerospace-unam",
+    "url": "https://astronomia.unam.mx/noticias/convenio-cluster-aeroespacial-baja-california/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "UNAM reports collaboration agreement with Baja California aerospace cluster; match to Baja Aerospace supported by its certification announcement but individual institutional record deferred."
+  },
+  {
+    "id": "s-cibnor-history",
+    "url": "https://www.cibnor.gob.mx/acercadelcibnor/historia",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "CIBNOR history describes BioHelis establishment in 2009."
+  },
+  {
+    "id": "s-coesicydet-advisory",
+    "url": "https://educacioncampeche.gob.mx/noticia/3217/respaldan-desde-el-sector-educativo-fortalecimiento-de-la-ciencia-y-la-tecnologia-en-campeche",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "2024–2026 advisory council includes institutional research organizations."
+  },
+  {
+    "id": "s-devfest-campeche-2026",
+    "url": "https://www.devfestcampeche.com/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Organizer website documents annual event archive and 2026 edition."
+  },
+  {
+    "id": "s-ags-invest-rdi",
+    "url": "https://invest.aguascalientes.gob.mx/es/rdi/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State investment portal identifies research infrastructure and strategic industries."
   }
 ]

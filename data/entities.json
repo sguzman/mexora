@@ -6790,5 +6790,605 @@
         "note": "IEEE geographic section listed in the official Mexico Council roster; local activities and service boundaries not independently verified."
       }
     ]
+  },
+  {
+    "id": "incytea",
+    "name": "Instituto de Ciencia y Tecnología del Estado de Aguascalientes (INCyTEA)",
+    "kind": "other",
+    "description": "State science and technology institute with science outreach facilities and programs.",
+    "topics": [
+      "science",
+      "technology education"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Aguascalientes",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or event city, not exact facility"
+      }
+    ],
+    "website": "https://www.aguascalientes.gob.mx/INCYTEA/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-incytea",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "State science and technology institute with science outreach facilities and programs."
+      }
+    ]
+  },
+  {
+    "id": "giraa",
+    "name": "Clúster Automotriz GIRAA A.C.",
+    "kind": "industry_cluster",
+    "description": "Industrial association promoting collaboration across automotive and related manufacturing sectors.",
+    "topics": [
+      "automotive",
+      "manufacturing"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Aguascalientes",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or event city, not exact facility"
+      }
+    ],
+    "website": "https://giraa.org/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-giraa",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Industrial association promoting collaboration across automotive and related manufacturing sectors."
+      }
+    ]
+  },
+  {
+    "id": "cittaa",
+    "name": "Centro de Innovación y Transferencia Tecnológica de Aguascalientes para el Sector Automotriz (CITTAA)",
+    "kind": "research_institution",
+    "description": "Technology transfer and innovation center for automotive industry documented by CIO.",
+    "topics": [
+      "automotive",
+      "technology transfer"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Aguascalientes",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or event city, not exact facility"
+      }
+    ],
+    "website": "https://dti.cio.mx/laboratorios/cittaa/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cittaa",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Technology transfer and innovation center for automotive industry documented by CIO."
+      }
+    ]
+  },
+  {
+    "id": "red-ci-baja",
+    "name": "Red de Centros de Innovación de Baja California (RED CI Baja)",
+    "kind": "network",
+    "description": "State innovation network linking research and higher education facilities to industry.",
+    "topics": [
+      "technology transfer",
+      "industrial innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Baja California",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or event city, not exact facility"
+      }
+    ],
+    "website": "https://www.bajacalifornia.gob.mx/redcibaja/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-red-ci-baja",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "State innovation network linking research and higher education facilities to industry."
+      }
+    ]
+  },
+  {
+    "id": "baja-aerospace",
+    "name": "Clúster Aeroespacial de Baja California",
+    "kind": "industry_cluster",
+    "description": "Aerospace industry organization supporting regional suppliers and technological capabilities.",
+    "topics": [
+      "aerospace",
+      "manufacturing"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Baja California",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or event city, not exact facility"
+      }
+    ],
+    "website": "https://www.bajaaerospace.org/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-baja-aerospace",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Aerospace industry organization supporting regional suppliers and technological capabilities."
+      }
+    ]
+  },
+  {
+    "id": "ceabc",
+    "name": "Clúster Espacial y Aeronáutico de Baja California A.C. (CEA-BC)",
+    "kind": "industry_cluster",
+    "description": "Aerospace collaboration organization with its own published institutional identity; possible relationship to Baja Aerospace requires clarification.",
+    "topics": [
+      "aerospace",
+      "industry collaboration"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Baja California",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or event city, not exact facility"
+      }
+    ],
+    "website": "https://www.ceabc.org/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ceabc",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Aerospace collaboration organization with its own published institutional identity; possible relationship to Baja Aerospace requires clarification."
+      }
+    ]
+  },
+  {
+    "id": "ciia-baja",
+    "name": "Centro de Innovación Industrial para el Sector Aeroespacial de Baja California (CIIA)",
+    "kind": "research_institution",
+    "description": "Triple-helix innovation center at Instituto Tecnológico de Tijuana offering aerospace training and product development.",
+    "topics": [
+      "aerospace",
+      "training",
+      "product development"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Baja California",
+        "city": "Tijuana",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or event city, not exact facility"
+      }
+    ],
+    "website": "https://www.ciiabc.mx/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ciia-baja",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Triple-helix innovation center at Instituto Tecnológico de Tijuana offering aerospace training and product development."
+      }
+    ]
+  },
+  {
+    "id": "coshcyti",
+    "name": "Consejo Sudcaliforniano de Humanidades, Ciencias, Tecnologías e Innovación (COSHCYTI)",
+    "kind": "other",
+    "description": "State science council renamed under Decree 3229; coordinates science, technology and innovation policy.",
+    "topics": [
+      "science policy",
+      "innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Baja California Sur",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or event city, not exact facility"
+      }
+    ],
+    "website": "https://www.bcs.gob.mx/cambia-consejo-sudcaliforniano-de-ciencia-y-tecnologia-su-denominacion-a-coshcyti/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-coshcyti",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "State science council renamed under Decree 3229; coordinates science, technology and innovation policy."
+      },
+      {
+        "source_id": "s-coscyt-legacy",
+        "fields": [
+          "aliases"
+        ],
+        "note": "Former council name and mission; superseded name documented by state decree announcement."
+      }
+    ],
+    "aliases": [
+      "Consejo Sudcaliforniano de Ciencia y Tecnología (COSCYT)"
+    ]
+  },
+  {
+    "id": "cibnor",
+    "name": "Centro de Investigaciones Biológicas del Noroeste (CIBNOR)",
+    "kind": "research_institution",
+    "description": "Research institution supporting regional biological research and technology transfer.",
+    "topics": [
+      "biotechnology",
+      "natural resources"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Baja California Sur",
+        "city": "La Paz",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or event city, not exact facility"
+      }
+    ],
+    "website": "https://www.cibnor.gob.mx/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cibnor",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Research institution supporting regional biological research and technology transfer."
+      }
+    ]
+  },
+  {
+    "id": "biohelis",
+    "name": "Parque de Innovación Tecnológica BioHelis",
+    "kind": "technology_park",
+    "description": "Technology park developed by CIBNOR with public-sector partners for sustainable resource innovation.",
+    "topics": [
+      "biotechnology",
+      "technology commercialization"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Baja California Sur",
+        "city": "La Paz",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or event city, not exact facility"
+      }
+    ],
+    "website": "https://www.cibnor.gob.mx/vinculacion-y-servicios/vinculacion-innovacion-y-transferencia-de-conocimiento/subcoordinacion-de-las-areas-de-validacion-y-escalamiento-tecnologico/antecedentes-parque",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-biohelis",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Technology park developed by CIBNOR with public-sector partners for sustainable resource innovation."
+      }
+    ]
+  },
+  {
+    "id": "coesicydet",
+    "name": "Consejo Estatal de Investigación Científica y Desarrollo Tecnológico de Campeche (COESICYDET)",
+    "kind": "other",
+    "description": "State public body established by decree in 2006 to support research and technological innovation.",
+    "topics": [
+      "science policy",
+      "innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Campeche",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or event city, not exact facility"
+      }
+    ],
+    "website": "https://educacioncampeche.gob.mx/coesicydet/pagina/562/conocenos",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-coesicydet",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "State public body established by decree in 2006 to support research and technological innovation."
+      }
+    ]
+  },
+  {
+    "id": "cittecam",
+    "name": "Centro de Innovación y Transferencia Tecnológica de Campeche (CITTECAM)",
+    "kind": "research_institution",
+    "description": "Technology transfer center providing industrial innovation collaboration with international specialist centers.",
+    "topics": [
+      "technology transfer",
+      "industrial innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Campeche",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or event city, not exact facility"
+      }
+    ],
+    "website": "https://www.cittecam.org.mx/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cittecam",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Technology transfer center providing industrial innovation collaboration with international specialist centers."
+      }
+    ]
+  },
+  {
+    "id": "gdg-campeche",
+    "name": "GDG San Francisco de Campeche",
+    "kind": "community",
+    "description": "Developer community supporting learning and collaboration in Campeche and surrounding areas.",
+    "topics": [
+      "software development",
+      "training"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Campeche",
+        "city": "San Francisco de Campeche",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or event city, not exact facility"
+      }
+    ],
+    "website": "https://gdg.community.dev/gdg-san-francisco-de-campeche/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-gdg-campeche",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Developer community supporting learning and collaboration in Campeche and surrounding areas."
+      }
+    ]
+  },
+  {
+    "id": "xmedia-fest-2026",
+    "name": "xMedia Fest 2026",
+    "kind": "event_edition",
+    "description": "University technology and art event advertised for December 1–4, 2026, with public workshops, talks and contests; occurrence not independently established.",
+    "topics": [
+      "digital media",
+      "technology workshops"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Campeche",
+        "city": "Ciudad del Carmen",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or event city, not exact facility"
+      }
+    ],
+    "website": "https://2026.xmediafest.com/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-xmedia-fest-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website",
+          "start_date",
+          "end_date"
+        ],
+        "note": "University technology and art event advertised for December 1–4, 2026, with public workshops, talks and contests; occurrence not independently established."
+      }
+    ],
+    "start_date": "2026-12-01",
+    "end_date": "2026-12-04"
+  },
+  {
+    "id": "hack-for-humanity-carmen",
+    "name": "Hack for Humanity: Carmen-Campeche",
+    "kind": "hackathon",
+    "description": "University report documents October 15 AI hackathon with eleven teams working on local social challenges; year not asserted in registry.",
+    "topics": [
+      "AI",
+      "social innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Campeche",
+        "city": "Ciudad del Carmen",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or event city, not exact facility"
+      }
+    ],
+    "website": "https://unacar.mx/comunicacion_social_unacar/unacar/noticia_unacar.php?not=aDlTdDJYRTR4ZHM9",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-hack-for-humanity-carmen",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "University report documents October 15 AI hackathon with eleven teams working on local social challenges; year not asserted in registry."
+      }
+    ]
   }
 ]

@@ -2626,5 +2626,23 @@
         "note": "Listed in Region 9 directory; sections retain organizational autonomy."
       }
     ]
+  },
+  {
+    "id": "biohelis-part-of-cibnor",
+    "from_id": "biohelis",
+    "to_id": "cibnor",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-biohelis",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "CIBNOR official history identifies park as its strategic project located on its grounds."
+      }
+    ]
   }
 ]
