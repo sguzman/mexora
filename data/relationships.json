@@ -952,5 +952,95 @@
         "note": "Joint meetup July 2025; event-specific."
       }
     ]
+  },
+  {
+    "id": "canieti-occidente-collab-ijalti",
+    "from_id": "canieti-occidente",
+    "to_id": "ijalti",
+    "kind": "partnered_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-it-talent-2024",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Joint 2024 study."
+      }
+    ]
+  },
+  {
+    "id": "canieti-occidente-collab-coecytjal",
+    "from_id": "canieti-occidente",
+    "to_id": "coecytjal",
+    "kind": "partnered_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-it-talent-2024",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Study supported through state council."
+      }
+    ]
+  },
+  {
+    "id": "canieti-occidente-collab-cadelec",
+    "from_id": "canieti-occidente",
+    "to_id": "cadelec",
+    "kind": "partnered_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-jalisco-supplier-crusade",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Named collaborators on supplier development initiative."
+      }
+    ]
+  },
+  {
+    "id": "cadelec-collab-tooling-cluster-jalisco",
+    "from_id": "cadelec",
+    "to_id": "tooling-cluster-jalisco",
+    "kind": "partnered_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-jalisco-supplier-crusade",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Named collaborators on supplier development initiative."
+      }
+    ]
+  },
+  {
+    "id": "redi-jalisco-collab-plai",
+    "from_id": "redi-jalisco",
+    "to_id": "plai",
+    "kind": "partnered_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redi-jalisco",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "PLAi listed among REDi offerings; no governance inference."
+      }
+    ]
   }
 ]

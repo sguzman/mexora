@@ -551,5 +551,110 @@
     "kind": "event_listing",
     "accessed_on": "2026-12-11",
     "note": "References JConf Mexico, GDLJUG and j4Guanatos."
+  },
+  {
+    "id": "s-canieti-occidente",
+    "url": "https://www.canietisedeoccidente.org/nosotros",
+    "kind": "organization_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Official chamber page identifies regional remit, 1992 founding and Guadalajara office."
+  },
+  {
+    "id": "s-ijalti",
+    "url": "https://mx.linkedin.com/company/ijalti",
+    "kind": "organization_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Organization profile describes nonprofit mission; legal structure and office not independently checked."
+  },
+  {
+    "id": "s-plai",
+    "url": "https://transparencia.info.jalisco.gob.mx/transparencia/dependencia/400",
+    "kind": "organization_channel",
+    "accessed_on": "2026-12-11",
+    "note": "State transparency portal identifies legal creation in December 2019."
+  },
+  {
+    "id": "s-coecytjal",
+    "url": "https://l.coecytjal.org.mx/",
+    "kind": "organization_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Official council site describes mission and establishment in 2000."
+  },
+  {
+    "id": "s-jalisco-tech-hub-act",
+    "url": "https://www.cepal.org/es/publicaciones/90501-politicas-publicas-fortalecer-la-cadena-valor-semiconductores-jalisco-mexico",
+    "kind": "institutional_research",
+    "accessed_on": "2026-12-11",
+    "note": "CEPAL study identifies policy launched in 2022; secondary institutional source."
+  },
+  {
+    "id": "s-redi-jalisco",
+    "url": "https://redi.jalisco.gob.mx/",
+    "kind": "organization_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Official network page lists 11 municipalities and services."
+  },
+  {
+    "id": "s-cadelec",
+    "url": "https://cadelec.com.mx/nosotros/",
+    "kind": "organization_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Official about page identifies mission and Guadalajara office."
+  },
+  {
+    "id": "s-tooling-cluster-jalisco",
+    "url": "https://mx.linkedin.com/company/tooling-cl%C3%B9ster-jalisco",
+    "kind": "organization_channel",
+    "accessed_on": "2026-12-11",
+    "note": "Organization profile identifies collaborative manufacturing mission."
+  },
+  {
+    "id": "s-jalisco-ecosystem-map",
+    "url": "https://www.ecosistemajalisco.com.mx/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Industry ecosystem study led by CANIETI Occidente with state support."
+  },
+  {
+    "id": "s-it-talent-2024",
+    "url": "https://www.canietisedeoccidente.org/it-talent-2024",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "CANIETI and IJALTI coordinated study supported by SICyT through COECyTJAL."
+  },
+  {
+    "id": "s-jalisco-supplier-crusade",
+    "url": "https://sedeco.jalisco.gob.mx/prensa/noticias/presentan-cruzada-por-el-desarrollo-de-proveedore-2899",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State announcement identifies CANIETI, CADELEC, Tooling Cluster and automotive cluster collaboration."
+  },
+  {
+    "id": "s-plai-conectar",
+    "url": "https://conectar.plai.mx/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Public directory of ecosystem calls, events and programs."
+  },
+  {
+    "id": "s-circuito14",
+    "url": "https://sedeco.jalisco.gob.mx/prensa/noticias/arranca-circuito-14-para-desarrollar-proveedores--3860",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Semiconductor supplier training initiative; participants from five municipalities."
+  },
+  {
+    "id": "s-ciat",
+    "url": "https://www.canietisedeoccidente.org/noticias/canieti-occidente-presenta-la-xxvi",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Historical chamber conference in Puerto Vallarta."
+  },
+  {
+    "id": "s-industriales-cadelec",
+    "url": "https://www.ccij.org.mx/cadelec-2/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Industrial council profile supports CADELEC institutional role."
   }
 ]

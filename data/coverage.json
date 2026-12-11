@@ -71,8 +71,10 @@
   },
   {
     "state": "Jalisco",
-    "status": "not_started",
-    "notes": []
+    "status": "in_progress",
+    "notes": [
+      "2026-12-11: initial statewide chamber/public innovation survey; REDi lists 11 municipalities. Individual municipal surveys still pending."
+    ]
   },
   {
     "state": "Michoacán",

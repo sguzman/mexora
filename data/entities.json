@@ -1948,5 +1948,400 @@
         "note": "Official event website."
       }
     ]
+  },
+  {
+    "id": "canieti-occidente",
+    "name": "CANIETI Occidente",
+    "kind": "trade_association",
+    "description": "Regional chamber representing electronics, telecommunications and IT businesses.",
+    "topics": [
+      "electronics",
+      "telecommunications",
+      "IT"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://www.canietisedeoccidente.org/nosotros",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-canieti-occidente",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Official chamber page identifies regional remit, 1992 founding and Guadalajara office."
+      }
+    ]
+  },
+  {
+    "id": "ijalti",
+    "name": "Instituto Jalisciense de Tecnologías de la Información (IJALTI)",
+    "kind": "other",
+    "description": "Nonprofit organization promoting ICT adoption and sector development.",
+    "topics": [
+      "ICT",
+      "industry development"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://mx.linkedin.com/company/ijalti",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ijalti",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Organization profile describes nonprofit mission; legal structure and office not independently checked."
+      }
+    ]
+  },
+  {
+    "id": "plai",
+    "name": "Plataforma Abierta de Innovación y Desarrollo de Jalisco (PLAi)",
+    "kind": "other",
+    "description": "Decentralized state public body supporting innovation and digital skills.",
+    "topics": [
+      "innovation",
+      "digital skills"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://transparencia.info.jalisco.gob.mx/transparencia/dependencia/400",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-plai",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "State transparency portal identifies legal creation in December 2019."
+      }
+    ]
+  },
+  {
+    "id": "coecytjal",
+    "name": "Consejo Estatal de Ciencia y Tecnología de Jalisco (COECyTJAL)",
+    "kind": "other",
+    "description": "State science and technology council supporting research, funding and strategic coordination.",
+    "topics": [
+      "research",
+      "innovation",
+      "funding"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://l.coecytjal.org.mx/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-coecytjal",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Official council site describes mission and establishment in 2000."
+      }
+    ]
+  },
+  {
+    "id": "jalisco-tech-hub-act",
+    "name": "Jalisco Tech Hub Act",
+    "kind": "public_program",
+    "description": "State industrial and technology development policy supporting the technology ecosystem.",
+    "topics": [
+      "semiconductors",
+      "technology policy"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-jalisco-tech-hub-act",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations"
+        ],
+        "note": "CEPAL study identifies policy launched in 2022; secondary institutional source."
+      }
+    ]
+  },
+  {
+    "id": "redi-jalisco",
+    "name": "Red de Centros de Innovación y Emprendimiento (REDi)",
+    "kind": "network",
+    "description": "Statewide physical and virtual innovation center network supporting entrepreneurship and digital transformation.",
+    "topics": [
+      "entrepreneurship",
+      "training",
+      "coworking"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Zapotlán el Grande",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Officially listed center municipality; exact venue unverified"
+      },
+      {
+        "state": "Jalisco",
+        "city": "Ocotlán",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Officially listed center municipality; exact venue unverified"
+      },
+      {
+        "state": "Jalisco",
+        "city": "Tepatitlán",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Officially listed center municipality; exact venue unverified"
+      },
+      {
+        "state": "Jalisco",
+        "city": "Puerto Vallarta",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Officially listed center municipality; exact venue unverified"
+      },
+      {
+        "state": "Jalisco",
+        "city": "Cocula",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Officially listed center municipality; exact venue unverified"
+      },
+      {
+        "state": "Jalisco",
+        "city": "Mascota",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Officially listed center municipality; exact venue unverified"
+      },
+      {
+        "state": "Jalisco",
+        "city": "Arandas",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Officially listed center municipality; exact venue unverified"
+      },
+      {
+        "state": "Jalisco",
+        "city": "Tamazula",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Officially listed center municipality; exact venue unverified"
+      },
+      {
+        "state": "Jalisco",
+        "city": "Zapotlanejo",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Officially listed center municipality; exact venue unverified"
+      },
+      {
+        "state": "Jalisco",
+        "city": "Zapopan",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Officially listed center municipality; exact venue unverified"
+      },
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Officially listed center municipality; exact venue unverified"
+      }
+    ],
+    "website": "https://redi.jalisco.gob.mx/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redi-jalisco",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Official network page lists 11 municipalities and services."
+      }
+    ]
+  },
+  {
+    "id": "cadelec",
+    "name": "Cadena Productiva de la Electrónica (CADELEC)",
+    "kind": "trade_association",
+    "description": "Organization connecting electronics industry suppliers and strengthening regional supply chains.",
+    "topics": [
+      "electronics",
+      "supply chains"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://cadelec.com.mx/nosotros/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cadelec",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Official about page identifies mission and Guadalajara office."
+      }
+    ]
+  },
+  {
+    "id": "tooling-cluster-jalisco",
+    "name": "Tooling Clúster Jalisco",
+    "kind": "industry_cluster",
+    "description": "Manufacturing association supporting collaboration among tooling sector businesses.",
+    "topics": [
+      "manufacturing",
+      "tooling"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://mx.linkedin.com/company/tooling-cl%C3%B9ster-jalisco",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-tooling-cluster-jalisco",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Organization profile identifies collaborative manufacturing mission."
+      }
+    ]
   }
 ]

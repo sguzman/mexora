@@ -1,5 +1,5 @@
 # Project state — 2026-12-11
 
-C00 and C01 complete by disposition criterion; C02 active. 46 resolved, 1 unresolved, 0 pending of 47 original leads. 48 entities, 79 sources, 53 relationships. Cyberkittys remains unresolved. GDL DevComms resolved from 2018 historical reporting. Tocino roster alias provisional. No coordinates or personal profiles. Standalone Python validator not executed; structural checks performed. Earlier source URLs not comprehensively rechecked; source audit remains C11 work.
+C00/C01 complete; C02 active. Initial Jalisco batch added 8 entities, 15 sources and 5 project-specific relationships. Totals: 56 entities, 94 sources, 58 relationships. Original Posadev lead dispositions unchanged (46 resolved, 1 unresolved). Jalisco coverage in progress. No coordinates or personal profiles. Python validator not yet executed; full prior source audit pending C11.
 
-Next C02: Jalisco institutional discovery, prioritizing trade chambers, coalitions, clusters and public innovation bodies before informal meetups. Research CANIETI regional presence, IJALTI, PLAi, Jalisco Tech Hub Act and related official institutional directories. Document municipal coverage and retain unknowns. See research/c01-closeout.md. No frontend/deployment.
+Next: verify REDi individual centers and institutional directory leads in research/c02-batch-01.md; prioritize regional centers, government bodies, industry coalitions and conferences. No frontend/deployment.
