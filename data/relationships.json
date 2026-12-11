@@ -1348,5 +1348,131 @@
         "note": "Official site identifies SICyT as network contact; legal governance not inferred."
       }
     ]
+  },
+  {
+    "id": "jaltec-hosted_at-mind-mexico",
+    "from_id": "jaltec",
+    "to_id": "mind-mexico",
+    "kind": "hosted_at",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-jaltec-contact",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Office listed in MIND building; relationship describes location, not ownership."
+      }
+    ]
+  },
+  {
+    "id": "ceditej-hosted_at-mind-mexico",
+    "from_id": "ceditej",
+    "to_id": "mind-mexico",
+    "kind": "hosted_at",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ceditej",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "CEDITEJ lists office in MIND building."
+      }
+    ]
+  },
+  {
+    "id": "mind-mexico-associated_with-ccij",
+    "from_id": "mind-mexico",
+    "to_id": "ccij",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-mind-ccij",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Council provides institutional profile; formal membership not inferred."
+      }
+    ]
+  },
+  {
+    "id": "i-cluster-jalisco-part_of-iieg-jalisco",
+    "from_id": "i-cluster-jalisco",
+    "to_id": "iieg-jalisco",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-i-cluster-jalisco",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Platform published by IIEG."
+      }
+    ]
+  },
+  {
+    "id": "innovatio-jalisco-organized_by-jaltec",
+    "from_id": "innovatio-jalisco",
+    "to_id": "jaltec",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-innovatio-ciatej",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Historical 2018 meeting organized by JALTEC."
+      }
+    ]
+  },
+  {
+    "id": "innovatio-jalisco-associated_with-sicyt-jalisco",
+    "from_id": "innovatio-jalisco",
+    "to_id": "sicyt-jalisco",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-innovatio-jalisco",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer credits SICyT with creation of the business meeting."
+      }
+    ]
+  },
+  {
+    "id": "innovatio-jalisco-associated_with-coecytjal",
+    "from_id": "innovatio-jalisco",
+    "to_id": "coecytjal",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-innovatio-jalisco",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer credits support from council."
+      }
+    ]
   }
 ]

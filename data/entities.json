@@ -3051,5 +3051,348 @@
         "note": "Official center-specific page or event archive."
       }
     ]
+  },
+  {
+    "id": "jaltec",
+    "name": "Sistema Tecnológico de Jalisco A.C. (JALTEC)",
+    "kind": "coalition",
+    "description": "Nonprofit association founded in 2013 linking education and research institutions with business and government to facilitate technology transfer.",
+    "topics": [
+      "technology transfer",
+      "education",
+      "industry collaboration"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Regional remit or institutional city"
+      }
+    ],
+    "website": "https://jaltec.mx/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-jaltec",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Official site establishes founding, nonprofit status and cross-sector mission."
+      },
+      {
+        "source_id": "s-jaltec-contact",
+        "fields": [
+          "locations"
+        ],
+        "note": "Official JALTEC contact page places office at MIND building in Guadalajara."
+      }
+    ]
+  },
+  {
+    "id": "mind-mexico",
+    "name": "MIND México Innovación y Diseño A.C.",
+    "kind": "other",
+    "description": "Industrial innovation center facilitating collaborative research, technological development and knowledge transfer.",
+    "topics": [
+      "industrial innovation",
+      "technology transfer",
+      "design"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Regional remit or institutional city"
+      }
+    ],
+    "website": "https://www.mindmexico.com/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-mind-mexico",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Official center website describes its cross-sector collaboration mission."
+      },
+      {
+        "source_id": "s-ccij-board",
+        "fields": [
+          "locations"
+        ],
+        "note": "Council page identifies institutional participants and MIND location; includes personal names not collected."
+      }
+    ]
+  },
+  {
+    "id": "ceditej",
+    "name": "Centro de Innovación, Ciencia y Tecnología Jalisco A.C. (CEDITEJ)",
+    "kind": "other",
+    "description": "Innovation consultancy supporting industrial competitiveness and formation of business clusters.",
+    "topics": [
+      "innovation",
+      "industrial clusters"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Regional remit or institutional city"
+      }
+    ],
+    "website": "https://www.ceditej.com/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ceditej",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Official website identifies association, cluster advisory services and location at Edificio MIND."
+      }
+    ]
+  },
+  {
+    "id": "iieg-jalisco",
+    "name": "Instituto de Información Estadística y Geográfica de Jalisco (IIEG)",
+    "kind": "other",
+    "description": "State statistical and geographic information institute providing economic and spatial data for regional analysis.",
+    "topics": [
+      "statistics",
+      "geography",
+      "economic analysis"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Regional remit or institutional city"
+      }
+    ],
+    "website": "https://iieg.gob.mx/ns/?page_id=42592",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-iieg-jalisco",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Official institute page provides cluster supply-chain analysis using INEGI information."
+      }
+    ]
+  },
+  {
+    "id": "i-cluster-jalisco",
+    "name": "Plataforma I-Clúster",
+    "kind": "public_program",
+    "description": "Spatial and economic information platform integrating datasets for industrial supply-chain and competitiveness analysis.",
+    "topics": [
+      "geographic information",
+      "industrial clusters",
+      "economic data"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Regional remit or institutional city"
+      }
+    ],
+    "website": "https://iieg.gob.mx/ns/?page_id=21991",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-i-cluster-jalisco",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Official IIEG platform page describes integrated spatial and sector analysis."
+      }
+    ]
+  },
+  {
+    "id": "reto-zapopan",
+    "name": "Reto Zapopan",
+    "kind": "accelerator",
+    "description": "Municipal initiative supporting scalable technology startups and entrepreneurship.",
+    "topics": [
+      "entrepreneurship",
+      "technology startups"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Zapopan",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Regional remit or institutional city"
+      }
+    ],
+    "website": "https://www.retozapopan.com.mx/incubarte?v=1",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-reto-zapopan",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Official program page identifies municipal initiative and technology acceleration mission; application availability not verified."
+      }
+    ]
+  },
+  {
+    "id": "innovatio-jalisco",
+    "name": "Innovatio / Encuentro de Negocios de Base Científica y Tecnológica",
+    "kind": "other",
+    "description": "Science and technology business meeting connecting technology providers with industrial demand; recurring status not established.",
+    "topics": [
+      "technology transfer",
+      "research collaboration"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Historical event city"
+      }
+    ],
+    "website": "https://jaltec.mx/oferta-academica/encuentro-de-negocios-de-base-cientifica-y-tecnologica-en-jalisco-by-innovatio",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-innovatio-jalisco",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "website"
+        ],
+        "note": "Organizer page describes collaboration between SICyT, COECyTJAL and JALTEC."
+      },
+      {
+        "source_id": "s-innovatio-ciatej",
+        "fields": [
+          "locations"
+        ],
+        "note": "CIATEJ historical report documents March 20–21 2018 Innovatio meeting organized by JALTEC at MIND in Guadalajara."
+      }
+    ]
+  },
+  {
+    "id": "jalisco-digital-hub",
+    "name": "Jalisco Digital Hub",
+    "kind": "network",
+    "description": "Industry-linked initiative documenting application of science and technology to agroindustrial innovation.",
+    "topics": [
+      "industrial digitalization",
+      "agroindustry",
+      "IoT"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Regional remit or institutional city"
+      }
+    ],
+    "website": "https://www.jaliscodigitalhub.com/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-jalisco-digital-hub",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Official site describes collaborative agroindustrial innovation model; governance and current activity not established."
+      }
+    ]
   }
 ]

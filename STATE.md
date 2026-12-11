@@ -1,5 +1,5 @@
 # Project state — 2026-12-11
 
-C00/C01 complete; C02 active. Batch 02 added 17 entities (11 REDi centers, 6 other institutional/program records). Totals: 73 entities, 109 sources, 75 relationships. Jalisco in progress. Five center-specific pages or event archives retrieved; remaining six directory-supported only. No coordinates or personal profiles. Standalone Python validator unexecuted; source audit pending C11.
+C00/C01 complete; C02 active. Batch 03 added 8 entities, 16 sources and 7 relationships. Totals: 81 entities, 125 sources, 82 relationships. JALTEC resolved as coalition. Jalisco coverage in progress. Innovatio recurrence unverified; municipal application availability unknown. No coordinates or personal profiles. Standalone Python validator unexecuted; earlier source audit pending C11.
 
-Next: JALTEC identity, MIND, IIEG/I-cluster, CCIJ member associations and regional municipal discovery. See research/c02-batch-02.md. No frontend/deployment.
+Next: investigate JALTEC institutional membership and regional CCIJ bodies, Jalisco Digital Hub collaborators, and municipal innovation programs outside metro Guadalajara (Puerto Vallarta, Ciudad Guzmán, Tepatitlán, Ocotlán). See research/c02-batch-03.md. No frontend/deployment.

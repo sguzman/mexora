@@ -761,5 +761,117 @@
     "kind": "primary_institutional_site",
     "accessed_on": "2026-12-11",
     "note": "Official conference page identifies CANIETI Occidente as organizer."
+  },
+  {
+    "id": "s-jaltec",
+    "url": "https://jaltec.mx/",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Official site establishes founding, nonprofit status and cross-sector mission."
+  },
+  {
+    "id": "s-mind-mexico",
+    "url": "https://www.mindmexico.com/",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Official center website describes its cross-sector collaboration mission."
+  },
+  {
+    "id": "s-ceditej",
+    "url": "https://www.ceditej.com/",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Official website identifies association, cluster advisory services and location at Edificio MIND."
+  },
+  {
+    "id": "s-iieg-jalisco",
+    "url": "https://iieg.gob.mx/ns/?page_id=42592",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Official institute page provides cluster supply-chain analysis using INEGI information."
+  },
+  {
+    "id": "s-i-cluster-jalisco",
+    "url": "https://iieg.gob.mx/ns/?page_id=21991",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Official IIEG platform page describes integrated spatial and sector analysis."
+  },
+  {
+    "id": "s-reto-zapopan",
+    "url": "https://www.retozapopan.com.mx/incubarte?v=1",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Official program page identifies municipal initiative and technology acceleration mission; application availability not verified."
+  },
+  {
+    "id": "s-innovatio-jalisco",
+    "url": "https://jaltec.mx/oferta-academica/encuentro-de-negocios-de-base-cientifica-y-tecnologica-en-jalisco-by-innovatio",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Organizer page describes collaboration between SICyT, COECyTJAL and JALTEC."
+  },
+  {
+    "id": "s-jalisco-digital-hub",
+    "url": "https://www.jaliscodigitalhub.com/",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-11",
+    "note": "Official site describes collaborative agroindustrial innovation model; governance and current activity not established."
+  },
+  {
+    "id": "s-jaltec-contact",
+    "url": "https://innovaciones.jaltec.mx/contact-us/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Official JALTEC contact page places office at MIND building in Guadalajara."
+  },
+  {
+    "id": "s-mind-ccij",
+    "url": "https://www.ccij.org.mx/mind/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Industrial council profile describes MIND's institutional function."
+  },
+  {
+    "id": "s-ccij-board",
+    "url": "https://www.ccij.org.mx/mesadirectiva/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Council page identifies institutional participants and MIND location; includes personal names not collected."
+  },
+  {
+    "id": "s-innovatio-ciatej",
+    "url": "https://ciatej.mx/el-ciatej/comunicacion/Noticias/CIATEJ-en-INNOVATIO/57",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "CIATEJ historical report documents March 20–21 2018 Innovatio meeting organized by JALTEC at MIND in Guadalajara."
+  },
+  {
+    "id": "s-jaltec-innovation-portal",
+    "url": "https://innovaciones.jaltec.mx/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Technology transfer portal includes patents and research centers; individual researcher profiles excluded from Mexora."
+  },
+  {
+    "id": "s-ijalti-jaltec-assembly",
+    "url": "https://mx.linkedin.com/company/ijalti",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "IJALTI organization profile reports participation in JALTEC annual assembly; formal membership not established."
+  },
+  {
+    "id": "s-jaltec-award-2025",
+    "url": "https://acpromexico.org/2025/06/16/pro-mexico-participa-en-el-galardon-manuel-lopez-cotilla-2025-fortaleciendo-la-vinculacion-desde-la-sociedad-civil/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "2025 participant report documents JALTEC's institutional collaboration award."
+  },
+  {
+    "id": "s-solacyt-hackathon",
+    "url": "https://solacyt.org/plataforma/index.php/hackathon",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Institutional hackathon discovery source; participant personal details excluded."
   }
 ]
