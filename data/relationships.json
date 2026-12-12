@@ -5020,5 +5020,329 @@
         "note": "Council published event listing; sponsorship not inferred."
       }
     ]
+  },
+  {
+    "id": "comrob-2026-part-of-comrob",
+    "from_id": "comrob-2026",
+    "to_id": "comrob",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-comrob-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer identifies edition in series."
+      }
+    ]
+  },
+  {
+    "id": "comrob-2026-organized-by-amrob",
+    "from_id": "comrob-2026",
+    "to_id": "amrob",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-comrob-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed organizer."
+      }
+    ]
+  },
+  {
+    "id": "comrob-2026-organized-by-ibero-cdmx",
+    "from_id": "comrob-2026",
+    "to_id": "ibero-cdmx",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-comrob-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed organizer."
+      }
+    ]
+  },
+  {
+    "id": "comrob-organized-by-amrob",
+    "from_id": "comrob",
+    "to_id": "amrob",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-comrob-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Annual congress of AMRob."
+      }
+    ]
+  },
+  {
+    "id": "tmr-organized-by-fmr",
+    "from_id": "tmr",
+    "to_id": "fmr",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-tmr-2027",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Federation identifies itself as annual organizer."
+      }
+    ]
+  },
+  {
+    "id": "tmr-2026-part-of-tmr",
+    "from_id": "tmr-2026",
+    "to_id": "tmr",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-tmr-2026-history",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer identifies edition in series."
+      }
+    ]
+  },
+  {
+    "id": "tmr-2026-organized-by-fmr",
+    "from_id": "tmr-2026",
+    "to_id": "fmr",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-tmr-2026-history",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer and collaborating institution named."
+      }
+    ]
+  },
+  {
+    "id": "tmr-2026-organized-by-utbis-puebla",
+    "from_id": "tmr-2026",
+    "to_id": "utbis-puebla",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-tmr-2026-history",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer and collaborating institution named."
+      }
+    ]
+  },
+  {
+    "id": "tmr-2027-part-of-tmr",
+    "from_id": "tmr-2027",
+    "to_id": "tmr",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-tmr-2027",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer identifies edition in series."
+      }
+    ]
+  },
+  {
+    "id": "mexcir-2025-part-of-mexcir",
+    "from_id": "mexcir-2025",
+    "to_id": "mexcir",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-fmr-event-history",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer identifies edition in series."
+      }
+    ]
+  },
+  {
+    "id": "mexcir-2026-part-of-mexcir",
+    "from_id": "mexcir-2026",
+    "to_id": "mexcir",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-mexcir-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer identifies edition in series."
+      }
+    ]
+  },
+  {
+    "id": "mexcir-2026-organized-by-fmr",
+    "from_id": "mexcir-2026",
+    "to_id": "fmr",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-mexcir-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer explicitly names both institutions."
+      }
+    ]
+  },
+  {
+    "id": "mexcir-2026-organized-by-cozcyt",
+    "from_id": "mexcir-2026",
+    "to_id": "cozcyt",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-mexcir-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer explicitly names both institutions."
+      }
+    ]
+  },
+  {
+    "id": "fmr-winter-school-organized-by-fmr",
+    "from_id": "fmr-winter-school",
+    "to_id": "fmr",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-mexcir-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Federation identifies school among its initiatives."
+      }
+    ]
+  },
+  {
+    "id": "ropec-2026-part-of-ropec",
+    "from_id": "ropec-2026",
+    "to_id": "ropec",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-ropec-2026-ieee",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer identifies edition in series."
+      }
+    ]
+  },
+  {
+    "id": "ropec-2026-organized-by-umsnh",
+    "from_id": "ropec-2026",
+    "to_id": "umsnh",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-ropec-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Conference site names institution as organizer."
+      }
+    ]
+  },
+  {
+    "id": "ropec-2026-organized-by-tecnm-morelia",
+    "from_id": "ropec-2026",
+    "to_id": "tecnm-morelia",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-ropec-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Conference site names institution as organizer."
+      }
+    ]
+  },
+  {
+    "id": "ropec-2026-organized-by-ieee-centro-occidente-section",
+    "from_id": "ropec-2026",
+    "to_id": "ieee-centro-occidente-section",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-ropec-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Conference site names section as organizer."
+      }
+    ]
   }
 ]
