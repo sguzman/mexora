@@ -13403,5 +13403,517 @@
         "note": "Local program identifies participating institution or community."
       }
     ]
+  },
+  {
+    "id": "flisol-tizayuca-2026",
+    "name": "FLISoL Tizayuca 2026",
+    "kind": "event_edition",
+    "description": "Program includes computer vision, IoT and open-source tools. Heading ends April 28 but prose ends April 27; end date withheld. Occurrence unconfirmed.",
+    "topics": [
+      "free software",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Hidalgo",
+        "city": "Tizayuca",
+        "venue": "Escuela Superior de Tizayuca",
+        "precision": "venue",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico/Hidalgo/Tizayuca",
+    "last_reviewed": "2026-12-12",
+    "event_status": "announced",
+    "start_date": "2026-04-21",
+    "evidence": [
+      {
+        "source_id": "s-flisol-tizayuca-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status",
+          "start_date"
+        ],
+        "note": "Program includes computer vision, IoT and open-source tools. Heading ends April 28 but prose ends April 27; end date withheld. Occurrence unconfirmed."
+      }
+    ]
+  },
+  {
+    "id": "uaeh-esti",
+    "name": "Escuela Superior de Tizayuca, UAEH",
+    "kind": "academic_unit",
+    "description": "Academic unit identified in the local festival program.",
+    "topics": [
+      "free software",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Hidalgo",
+        "city": "Tizayuca",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico/Hidalgo/Tizayuca",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-tizayuca-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Academic unit identified in the local festival program."
+      }
+    ]
+  },
+  {
+    "id": "flisol-patzcuaro-2026",
+    "name": "FLISoL Pátzcuaro 2026",
+    "kind": "event_edition",
+    "description": "Institutional invitation lists Linux web servers, Godot, virtualization and programming workshops. Occurrence unconfirmed.",
+    "topics": [
+      "free software",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Michoacán",
+        "city": "Pátzcuaro",
+        "venue": "Instituto Tecnológico Superior de Pátzcuaro",
+        "precision": "venue",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico/Michoacan/Patzcuaro/ITSPA",
+    "last_reviewed": "2026-12-12",
+    "event_status": "announced",
+    "start_date": "2026-04-30",
+    "end_date": "2026-04-30",
+    "evidence": [
+      {
+        "source_id": "s-flisol-patzcuaro-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Institutional invitation lists Linux web servers, Godot, virtualization and programming workshops. Occurrence unconfirmed."
+      }
+    ]
+  },
+  {
+    "id": "itspa",
+    "name": "Instituto Tecnológico Superior de Pátzcuaro",
+    "kind": "academic_unit",
+    "description": "Academic unit identified in the local festival program.",
+    "topics": [
+      "free software",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Michoacán",
+        "city": "Pátzcuaro",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico/Michoacan/Patzcuaro/ITSPA",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-patzcuaro-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Academic unit identified in the local festival program."
+      }
+    ]
+  },
+  {
+    "id": "flisol-san-andres-tuxtla-2026",
+    "name": "FLISoL San Andrés Tuxtla 2026",
+    "kind": "event_edition",
+    "description": "Program lists its LabSol coordinator and informatics faculty, with security, Godot and LaTeX workshops. Occurrence unconfirmed.",
+    "topics": [
+      "free software",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Veracruz",
+        "city": "San Andrés Tuxtla",
+        "venue": "Instituto Tecnológico de San Andrés Tuxtla",
+        "precision": "venue",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico/Veracruz/San%20Andr%C3%A9s%20Tuxtla",
+    "last_reviewed": "2026-12-12",
+    "event_status": "announced",
+    "start_date": "2026-04-24",
+    "end_date": "2026-04-24",
+    "evidence": [
+      {
+        "source_id": "s-flisol-san-andres-tuxtla-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Program lists its LabSol coordinator and informatics faculty, with security, Godot and LaTeX workshops. Occurrence unconfirmed."
+      }
+    ]
+  },
+  {
+    "id": "itssat",
+    "name": "Instituto Tecnológico Superior de San Andrés Tuxtla",
+    "kind": "academic_unit",
+    "description": "Academic unit identified in the local festival program.",
+    "topics": [
+      "free software",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Veracruz",
+        "city": "San Andrés Tuxtla",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico/Veracruz/San%20Andr%C3%A9s%20Tuxtla",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-san-andres-tuxtla-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Academic unit identified in the local festival program."
+      }
+    ]
+  },
+  {
+    "id": "flisol-xalapa-2026",
+    "name": "FLISoL Xalapa 2026",
+    "kind": "event_edition",
+    "description": "Student-organized invitation lists free software installation and CTF; April 17 is explicitly dated for the CTF within the festival. Occurrence unconfirmed.",
+    "topics": [
+      "free software",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Veracruz",
+        "city": "Xalapa",
+        "venue": "Facultad de Estadística e Informática",
+        "precision": "venue",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico/Veracruz/Xalapa",
+    "last_reviewed": "2026-12-12",
+    "event_status": "announced",
+    "start_date": "2026-04-17",
+    "end_date": "2026-04-17",
+    "evidence": [
+      {
+        "source_id": "s-flisol-xalapa-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Student-organized invitation lists free software installation and CTF; April 17 is explicitly dated for the CTF within the festival. Occurrence unconfirmed."
+      }
+    ]
+  },
+  {
+    "id": "uv-fei",
+    "name": "Facultad de Estadística e Informática",
+    "kind": "academic_unit",
+    "description": "Academic unit identified in the local festival program.",
+    "topics": [
+      "free software",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Veracruz",
+        "city": "Xalapa",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico/Veracruz/Xalapa",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-xalapa-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Academic unit identified in the local festival program."
+      }
+    ]
+  },
+  {
+    "id": "cybersivxs",
+    "name": "Cybersivxs",
+    "kind": "community",
+    "description": "Hacklab publishing a call for free-software festival contributions in Chiapas.",
+    "topics": [
+      "free software",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Chiapas",
+        "city": "San Cristóbal de las Casas",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://cybersivxs.org/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-cybersivxs-flisol-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Hacklab publishing a call for free-software festival contributions in Chiapas."
+      }
+    ]
+  },
+  {
+    "id": "flisol-san-cristobal-2026",
+    "name": "FLISoL San Cristóbal de las Casas 2026",
+    "kind": "event_edition",
+    "description": "Hacklab call schedules the Chiapas festival on April 25; national index lists San Cristóbal. Venue and occurrence unconfirmed.",
+    "topics": [
+      "free software",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Chiapas",
+        "city": "San Cristóbal de las Casas",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://cybersivxs.org/",
+    "last_reviewed": "2026-12-12",
+    "event_status": "announced",
+    "start_date": "2026-04-25",
+    "evidence": [
+      {
+        "source_id": "s-cybersivxs-flisol-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status",
+          "start_date"
+        ],
+        "note": "Hacklab call schedules the Chiapas festival on April 25; national index lists San Cristóbal. Venue and occurrence unconfirmed."
+      },
+      {
+        "source_id": "s-flisol-mexico-2026",
+        "fields": [
+          "name",
+          "locations"
+        ],
+        "note": "National directory lists San Cristóbal."
+      }
+    ]
+  },
+  {
+    "id": "flisol-morelos-2026",
+    "name": "FLISoL Morelos 2026",
+    "kind": "event_edition",
+    "description": "National directory lists this site; local page unavailable and dates, organizer and occurrence not established.",
+    "topics": [
+      "free software",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Morelos",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico",
+    "last_reviewed": "2026-12-12",
+    "event_status": "unknown",
+    "evidence": [
+      {
+        "source_id": "s-flisol-mexico-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status"
+        ],
+        "note": "National directory lists this site; local page unavailable and dates, organizer and occurrence not established."
+      }
+    ]
+  },
+  {
+    "id": "flisol-minatitlan-2026",
+    "name": "FLISoL Minatitlán 2026",
+    "kind": "event_edition",
+    "description": "National directory lists this site; local page unavailable and dates, organizer and occurrence not established.",
+    "topics": [
+      "free software",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Veracruz",
+        "city": "Minatitlán",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico",
+    "last_reviewed": "2026-12-12",
+    "event_status": "unknown",
+    "evidence": [
+      {
+        "source_id": "s-flisol-mexico-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status"
+        ],
+        "note": "National directory lists this site; local page unavailable and dates, organizer and occurrence not established."
+      }
+    ]
+  },
+  {
+    "id": "flisol-tantoyuca-2026",
+    "name": "FLISoL Tantoyuca 2026",
+    "kind": "event_edition",
+    "description": "National directory lists this site; local page unavailable and dates, organizer and occurrence not established.",
+    "topics": [
+      "free software",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Veracruz",
+        "city": "Tantoyuca",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico",
+    "last_reviewed": "2026-12-12",
+    "event_status": "unknown",
+    "evidence": [
+      {
+        "source_id": "s-flisol-mexico-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status"
+        ],
+        "note": "National directory lists this site; local page unavailable and dates, organizer and occurrence not established."
+      }
+    ]
   }
 ]
