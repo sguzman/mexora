@@ -18,6 +18,7 @@ jobs:
         run: |
           node --check web/app.mjs
           node --check web/core.mjs
+          node --check web/network.mjs
           node scripts/check-directory.mjs
 
   browser:

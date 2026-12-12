@@ -1,0 +1,3 @@
+# C09 atlas implementation
+
+Network explorer: deterministic one-hop neighborhood, ten neighbors per page, directed edges grouped by neighbor with bidirectional arrows if both directions exist. The list preserves individual kinds, direction and evidence; accessible native controls provide the same navigation as the visual graph. Directory filters constrain the central selection; neighbors outside filters remain visible unless restricted. Visual graph position is schematic, not geographic, and degree is not influence. No dependencies. Next: sourced geographic reference layer, precision-aware regional view and profile links; unknown/online alternatives. Browser QA pending.

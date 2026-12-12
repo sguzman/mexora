@@ -59,6 +59,14 @@ def run():
         page.keyboard.press("Escape")
         expect(page.get_by_role("dialog")).not_to_be_visible()
         page.get_by_role("button", name="Clear filters").click()
+        page.locator("#network-center").select_option("event-posadev-2026")
+        expect(page.locator("#network-diagram svg")).to_be_visible()
+        expect(page.locator("#network-list .network-row").first).to_be_visible()
+        page.locator("#network-direction").select_option("incoming")
+        expect(page.locator("#network-list .network-row summary").first).to_contain_text("Incoming")
+        page.locator("#network-direction").select_option("all")
+        page.locator("#network-list .network-row").first.get_by_role("button", name="Explore connections").click()
+        expect(page.locator("#network-center")).not_to_have_value("event-posadev-2026")
         for width in (390, 768, 1440):
             page.set_viewport_size({"width": width, "height": 900})
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), f"horizontal overflow at {width}"
