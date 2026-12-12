@@ -69,6 +69,6 @@
     "id": "C11",
     "name": "Quality and refresh",
     "acceptance": "Deduplication, stale records, event lifecycle and coverage audits",
-    "status": "active"
+    "status": "complete"
   }
 ]

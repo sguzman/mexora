@@ -7,3 +7,5 @@ Review normalized name collisions and repeated URL groups manually; retain separ
 Baseline 2026-12-12: 512 entities, 572 sources, 405 relationships, 20 opportunities, 32 reviewed federal entities; zero normalized-name or directed-edge collisions; 19 repeated exact source URL groups; 34 past announced events and 25 undated event records. These are candidates, not confirmed defects. Source URLs may legitimately repeat across distinct claims. CI #96 passed before this maintenance change.
 
 Targeted lifecycle review: two event statuses updated using indexed institutional retrospective reports, with 32 remaining past announcements retained in research/c11-event-review.json. No claim of exhaustive source revalidation. CI #97 passed before changes.
+
+Project closed after final implementation CI #98. Future refreshes are separate maintenance work; see research/PROJECT-CLOSEOUT.md.

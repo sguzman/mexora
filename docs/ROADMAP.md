@@ -13,6 +13,6 @@ The data registry is authoritative; map, graph, reports, directory and calendar 
 - **C08 — Directory and analysis** (complete): Searchable profiles, filters, coverage dashboard, sector and regional summaries, exports.
 - **C09 — Map and graph** (complete): Geographic precision-aware map and organization relationship graph.
 - **C10 — Participation and opportunities** (complete): Public calls, memberships, workshops, grants and collaboration routes; no outreach without approval.
-- **C11 — Quality and refresh** (active): Deduplication, stale records, event lifecycle and coverage audits.
+- **C11 — Quality and refresh** (complete): Deduplication, stale records, event lifecycle and coverage audits.
 
 C01 completion requires each lead to have a resolved entity or an explicit unresolved/excluded disposition with rationale. C04 coverage means every state has a documented search, not a claim of exhaustiveness. C08–C09 should provide accessible filters, unknown/online handling, CSV/JSON/GeoJSON export, and reproducible builds without a paid API. Later implementation choices remain provisional.
