@@ -1242,7 +1242,7 @@
     ]
   },
   {
-    "id": "canieti-occidente-member_of-ccij",
+    "id": "canieti-occidente-member-of-ccij",
     "from_id": "canieti-occidente",
     "to_id": "ccij",
     "kind": "member_of",
@@ -1260,7 +1260,7 @@
     ]
   },
   {
-    "id": "cadelec-member_of-ccij",
+    "id": "cadelec-member-of-ccij",
     "from_id": "cadelec",
     "to_id": "ccij",
     "kind": "member_of",
@@ -1278,7 +1278,7 @@
     ]
   },
   {
-    "id": "ciat-organized_by-canieti-occidente",
+    "id": "ciat-organized-by-canieti-occidente",
     "from_id": "ciat",
     "to_id": "canieti-occidente",
     "kind": "organized_by",
@@ -1296,7 +1296,7 @@
     ]
   },
   {
-    "id": "sedeco-jalisco-partnered_with-claut-jalisco",
+    "id": "sedeco-jalisco-partnered-with-claut-jalisco",
     "from_id": "sedeco-jalisco",
     "to_id": "claut-jalisco",
     "kind": "partnered_with",
@@ -1314,7 +1314,7 @@
     ]
   },
   {
-    "id": "claut-jalisco-partnered_with-canieti-occidente",
+    "id": "claut-jalisco-partnered-with-canieti-occidente",
     "from_id": "claut-jalisco",
     "to_id": "canieti-occidente",
     "kind": "partnered_with",
@@ -1332,7 +1332,7 @@
     ]
   },
   {
-    "id": "redi-jalisco-associated_with-sicyt-jalisco",
+    "id": "redi-jalisco-associated-with-sicyt-jalisco",
     "from_id": "redi-jalisco",
     "to_id": "sicyt-jalisco",
     "kind": "associated_with",
@@ -1350,7 +1350,7 @@
     ]
   },
   {
-    "id": "jaltec-hosted_at-mind-mexico",
+    "id": "jaltec-hosted-at-mind-mexico",
     "from_id": "jaltec",
     "to_id": "mind-mexico",
     "kind": "hosted_at",
@@ -1368,7 +1368,7 @@
     ]
   },
   {
-    "id": "ceditej-hosted_at-mind-mexico",
+    "id": "ceditej-hosted-at-mind-mexico",
     "from_id": "ceditej",
     "to_id": "mind-mexico",
     "kind": "hosted_at",
@@ -1386,7 +1386,7 @@
     ]
   },
   {
-    "id": "mind-mexico-associated_with-ccij",
+    "id": "mind-mexico-associated-with-ccij",
     "from_id": "mind-mexico",
     "to_id": "ccij",
     "kind": "associated_with",
@@ -1404,7 +1404,7 @@
     ]
   },
   {
-    "id": "i-cluster-jalisco-part_of-iieg-jalisco",
+    "id": "i-cluster-jalisco-part-of-iieg-jalisco",
     "from_id": "i-cluster-jalisco",
     "to_id": "iieg-jalisco",
     "kind": "part_of",
@@ -1422,7 +1422,7 @@
     ]
   },
   {
-    "id": "innovatio-jalisco-organized_by-jaltec",
+    "id": "innovatio-jalisco-organized-by-jaltec",
     "from_id": "innovatio-jalisco",
     "to_id": "jaltec",
     "kind": "organized_by",
@@ -1440,7 +1440,7 @@
     ]
   },
   {
-    "id": "innovatio-jalisco-associated_with-sicyt-jalisco",
+    "id": "innovatio-jalisco-associated-with-sicyt-jalisco",
     "from_id": "innovatio-jalisco",
     "to_id": "sicyt-jalisco",
     "kind": "associated_with",
@@ -1458,7 +1458,7 @@
     ]
   },
   {
-    "id": "innovatio-jalisco-associated_with-coecytjal",
+    "id": "innovatio-jalisco-associated-with-coecytjal",
     "from_id": "innovatio-jalisco",
     "to_id": "coecytjal",
     "kind": "associated_with",
@@ -1476,7 +1476,7 @@
     ]
   },
   {
-    "id": "ccias-member_of-ccij",
+    "id": "ccias-member-of-ccij",
     "from_id": "ccias",
     "to_id": "ccij",
     "kind": "member_of",
@@ -1494,7 +1494,7 @@
     ]
   },
   {
-    "id": "index-occidente-member_of-ccij",
+    "id": "index-occidente-member-of-ccij",
     "from_id": "index-occidente",
     "to_id": "ccij",
     "kind": "member_of",
@@ -1512,7 +1512,7 @@
     ]
   },
   {
-    "id": "apiej-member_of-ccij",
+    "id": "apiej-member-of-ccij",
     "from_id": "apiej",
     "to_id": "ccij",
     "kind": "member_of",
@@ -1530,7 +1530,7 @@
     ]
   },
   {
-    "id": "aisac-member_of-ccij",
+    "id": "aisac-member-of-ccij",
     "from_id": "aisac",
     "to_id": "ccij",
     "kind": "member_of",
@@ -1548,7 +1548,7 @@
     ]
   },
   {
-    "id": "jaltec-galardon-organized_by-jaltec",
+    "id": "jaltec-galardon-organized-by-jaltec",
     "from_id": "jaltec-galardon",
     "to_id": "jaltec",
     "kind": "organized_by",
@@ -1566,7 +1566,7 @@
     ]
   },
   {
-    "id": "redi-impulsa-associated_with-sicyt-jalisco",
+    "id": "redi-impulsa-associated-with-sicyt-jalisco",
     "from_id": "redi-impulsa",
     "to_id": "sicyt-jalisco",
     "kind": "associated_with",
@@ -1584,7 +1584,7 @@
     ]
   },
   {
-    "id": "industrial-cluster-40-associated_with-jalisco-digital-hub",
+    "id": "industrial-cluster-40-associated-with-jalisco-digital-hub",
     "from_id": "industrial-cluster-40",
     "to_id": "jalisco-digital-hub",
     "kind": "associated_with",
@@ -1602,7 +1602,7 @@
     ]
   },
   {
-    "id": "ciiot-jalisco-associated_with-jalisco-digital-hub",
+    "id": "ciiot-jalisco-associated-with-jalisco-digital-hub",
     "from_id": "ciiot-jalisco",
     "to_id": "jalisco-digital-hub",
     "kind": "associated_with",
@@ -1620,7 +1620,7 @@
     ]
   },
   {
-    "id": "agencia-industrias-creativas-hosted_at-ciudad-creativa-digital",
+    "id": "agencia-industrias-creativas-hosted-at-ciudad-creativa-digital",
     "from_id": "agencia-industrias-creativas",
     "to_id": "ciudad-creativa-digital",
     "kind": "hosted_at",
@@ -1638,7 +1638,7 @@
     ]
   },
   {
-    "id": "hackatecnm-ciudad-guzman-organized_by-tecnm-ciudad-guzman",
+    "id": "hackatecnm-ciudad-guzman-organized-by-tecnm-ciudad-guzman",
     "from_id": "hackatecnm-ciudad-guzman",
     "to_id": "tecnm-ciudad-guzman",
     "kind": "organized_by",
@@ -1656,7 +1656,7 @@
     ]
   },
   {
-    "id": "hacking-hub-partnered_with-sicyt-jalisco",
+    "id": "hacking-hub-partnered-with-sicyt-jalisco",
     "from_id": "hacking-hub",
     "to_id": "sicyt-jalisco",
     "kind": "partnered_with",
@@ -1674,7 +1674,7 @@
     ]
   },
   {
-    "id": "crece-cuvalles-part_of-cuvalles",
+    "id": "crece-cuvalles-part-of-cuvalles",
     "from_id": "crece-cuvalles",
     "to_id": "cuvalles",
     "kind": "part_of",
@@ -1692,7 +1692,7 @@
     ]
   },
   {
-    "id": "cuvalles-hackathon-2026-organized_by-cuvalles",
+    "id": "cuvalles-hackathon-2026-organized-by-cuvalles",
     "from_id": "cuvalles-hackathon-2026",
     "to_id": "cuvalles",
     "kind": "organized_by",
@@ -1710,7 +1710,7 @@
     ]
   },
   {
-    "id": "cuvalles-foro-ciencia-organized_by-cuvalles",
+    "id": "cuvalles-foro-ciencia-organized-by-cuvalles",
     "from_id": "cuvalles-foro-ciencia",
     "to_id": "cuvalles",
     "kind": "organized_by",
@@ -1728,7 +1728,7 @@
     ]
   },
   {
-    "id": "cuvalles-foro-ciencia-associated_with-coecytjal",
+    "id": "cuvalles-foro-ciencia-associated-with-coecytjal",
     "from_id": "cuvalles-foro-ciencia",
     "to_id": "coecytjal",
     "kind": "associated_with",
@@ -1746,7 +1746,7 @@
     ]
   },
   {
-    "id": "line-culagos-part_of-culagos",
+    "id": "line-culagos-part-of-culagos",
     "from_id": "line-culagos",
     "to_id": "culagos",
     "kind": "part_of",
@@ -1764,7 +1764,7 @@
     ]
   },
   {
-    "id": "redi-lagos-de-moreno-part_of-redi-jalisco",
+    "id": "redi-lagos-de-moreno-part-of-redi-jalisco",
     "from_id": "redi-lagos-de-moreno",
     "to_id": "redi-jalisco",
     "kind": "part_of",
@@ -1782,7 +1782,7 @@
     ]
   },
   {
-    "id": "cbta-19-sayula-associated_with-ceidtam-jalisco",
+    "id": "cbta-19-sayula-associated-with-ceidtam-jalisco",
     "from_id": "cbta-19-sayula",
     "to_id": "ceidtam-jalisco",
     "kind": "associated_with",
@@ -1800,7 +1800,7 @@
     ]
   },
   {
-    "id": "canieti-occidente-part_of-canieti",
+    "id": "canieti-occidente-part-of-canieti",
     "from_id": "canieti-occidente",
     "to_id": "canieti",
     "kind": "part_of",
@@ -1818,7 +1818,7 @@
     ]
   },
   {
-    "id": "ieee-mexico-section-associated_with-ieee-mexico-council",
+    "id": "ieee-mexico-section-associated-with-ieee-mexico-council",
     "from_id": "ieee-mexico-section",
     "to_id": "ieee-mexico-council",
     "kind": "associated_with",
@@ -1836,7 +1836,7 @@
     ]
   },
   {
-    "id": "ieee-guadalajara-section-associated_with-ieee-mexico-council",
+    "id": "ieee-guadalajara-section-associated-with-ieee-mexico-council",
     "from_id": "ieee-guadalajara-section",
     "to_id": "ieee-mexico-council",
     "kind": "associated_with",
@@ -1854,7 +1854,7 @@
     ]
   },
   {
-    "id": "amiti-partnered_with-alianza-mexico-ciberseguro",
+    "id": "amiti-partnered-with-alianza-mexico-ciberseguro",
     "from_id": "amiti",
     "to_id": "alianza-mexico-ciberseguro",
     "kind": "partnered_with",
@@ -1872,7 +1872,7 @@
     ]
   },
   {
-    "id": "canieti-partnered_with-alianza-mexico-ciberseguro",
+    "id": "canieti-partnered-with-alianza-mexico-ciberseguro",
     "from_id": "canieti",
     "to_id": "alianza-mexico-ciberseguro",
     "kind": "partnered_with",
@@ -1890,7 +1890,7 @@
     ]
   },
   {
-    "id": "canieti-sede-centro-sur-part_of-canieti",
+    "id": "canieti-sede-centro-sur-part-of-canieti",
     "from_id": "canieti-sede-centro-sur",
     "to_id": "canieti",
     "kind": "part_of",
@@ -1908,7 +1908,7 @@
     ]
   },
   {
-    "id": "canieti-sede-noreste-part_of-canieti",
+    "id": "canieti-sede-noreste-part-of-canieti",
     "from_id": "canieti-sede-noreste",
     "to_id": "canieti",
     "kind": "part_of",
@@ -1926,7 +1926,7 @@
     ]
   },
   {
-    "id": "canieti-sede-noroeste-part_of-canieti",
+    "id": "canieti-sede-noroeste-part-of-canieti",
     "from_id": "canieti-sede-noroeste",
     "to_id": "canieti",
     "kind": "part_of",
@@ -1944,7 +1944,7 @@
     ]
   },
   {
-    "id": "canieti-sede-norte-part_of-canieti",
+    "id": "canieti-sede-norte-part-of-canieti",
     "from_id": "canieti-sede-norte",
     "to_id": "canieti",
     "kind": "part_of",
@@ -1962,7 +1962,7 @@
     ]
   },
   {
-    "id": "canieti-sede-sureste-part_of-canieti",
+    "id": "canieti-sede-sureste-part-of-canieti",
     "from_id": "canieti-sede-sureste",
     "to_id": "canieti",
     "kind": "part_of",
@@ -1980,7 +1980,7 @@
     ]
   },
   {
-    "id": "canieti-oficina-campeche-part_of-canieti",
+    "id": "canieti-oficina-campeche-part-of-canieti",
     "from_id": "canieti-oficina-campeche",
     "to_id": "canieti",
     "kind": "part_of",
@@ -1998,7 +1998,7 @@
     ]
   },
   {
-    "id": "canieti-oficina-coahuila-durango-part_of-canieti",
+    "id": "canieti-oficina-coahuila-durango-part-of-canieti",
     "from_id": "canieti-oficina-coahuila-durango",
     "to_id": "canieti",
     "kind": "part_of",
@@ -2016,7 +2016,7 @@
     ]
   },
   {
-    "id": "canieti-oficina-guanajuato-part_of-canieti",
+    "id": "canieti-oficina-guanajuato-part-of-canieti",
     "from_id": "canieti-oficina-guanajuato",
     "to_id": "canieti",
     "kind": "part_of",
@@ -2034,7 +2034,7 @@
     ]
   },
   {
-    "id": "canieti-oficina-guerrero-part_of-canieti",
+    "id": "canieti-oficina-guerrero-part-of-canieti",
     "from_id": "canieti-oficina-guerrero",
     "to_id": "canieti",
     "kind": "part_of",
@@ -2052,7 +2052,7 @@
     ]
   },
   {
-    "id": "canieti-oficina-quintana-roo-part_of-canieti",
+    "id": "canieti-oficina-quintana-roo-part-of-canieti",
     "from_id": "canieti-oficina-quintana-roo",
     "to_id": "canieti",
     "kind": "part_of",
@@ -2070,7 +2070,7 @@
     ]
   },
   {
-    "id": "canieti-oficina-sinaloa-part_of-canieti",
+    "id": "canieti-oficina-sinaloa-part-of-canieti",
     "from_id": "canieti-oficina-sinaloa",
     "to_id": "canieti",
     "kind": "part_of",
@@ -2088,7 +2088,7 @@
     ]
   },
   {
-    "id": "canieti-oficina-sonora-part_of-canieti",
+    "id": "canieti-oficina-sonora-part-of-canieti",
     "from_id": "canieti-oficina-sonora",
     "to_id": "canieti",
     "kind": "part_of",
@@ -2106,7 +2106,7 @@
     ]
   },
   {
-    "id": "canieti-oficina-tabasco-part_of-canieti",
+    "id": "canieti-oficina-tabasco-part-of-canieti",
     "from_id": "canieti-oficina-tabasco",
     "to_id": "canieti",
     "kind": "part_of",
@@ -2124,7 +2124,7 @@
     ]
   },
   {
-    "id": "canieti-oficina-tamaulipas-part_of-canieti",
+    "id": "canieti-oficina-tamaulipas-part-of-canieti",
     "from_id": "canieti-oficina-tamaulipas",
     "to_id": "canieti",
     "kind": "part_of",
@@ -2142,7 +2142,7 @@
     ]
   },
   {
-    "id": "amicee-member_of-umai",
+    "id": "amicee-member-of-umai",
     "from_id": "amicee",
     "to_id": "umai",
     "kind": "member_of",
@@ -2160,7 +2160,7 @@
     ]
   },
   {
-    "id": "fecime-member_of-umai",
+    "id": "fecime-member-of-umai",
     "from_id": "fecime",
     "to_id": "umai",
     "kind": "member_of",
@@ -2178,7 +2178,7 @@
     ]
   },
   {
-    "id": "anfei-associated_with-umai",
+    "id": "anfei-associated-with-umai",
     "from_id": "anfei",
     "to_id": "umai",
     "kind": "associated_with",
@@ -2196,7 +2196,7 @@
     ]
   },
   {
-    "id": "alapsi-partnered_with-alianza-mexico-ciberseguro",
+    "id": "alapsi-partnered-with-alianza-mexico-ciberseguro",
     "from_id": "alapsi",
     "to_id": "alianza-mexico-ciberseguro",
     "kind": "partnered_with",
@@ -2214,7 +2214,7 @@
     ]
   },
   {
-    "id": "ciapem-partnered_with-alianza-mexico-ciberseguro",
+    "id": "ciapem-partnered-with-alianza-mexico-ciberseguro",
     "from_id": "ciapem",
     "to_id": "alianza-mexico-ciberseguro",
     "kind": "partnered_with",
@@ -2232,7 +2232,7 @@
     ]
   },
   {
-    "id": "centro-mexico-digital-partnered_with-alianza-mexico-ciberseguro",
+    "id": "centro-mexico-digital-partnered-with-alianza-mexico-ciberseguro",
     "from_id": "centro-mexico-digital",
     "to_id": "alianza-mexico-ciberseguro",
     "kind": "partnered_with",
@@ -2250,7 +2250,7 @@
     ]
   },
   {
-    "id": "consejosi-partnered_with-alianza-mexico-ciberseguro",
+    "id": "consejosi-partnered-with-alianza-mexico-ciberseguro",
     "from_id": "consejosi",
     "to_id": "alianza-mexico-ciberseguro",
     "kind": "partnered_with",
@@ -2268,7 +2268,7 @@
     ]
   },
   {
-    "id": "fiadi-partnered_with-alianza-mexico-ciberseguro",
+    "id": "fiadi-partnered-with-alianza-mexico-ciberseguro",
     "from_id": "fiadi",
     "to_id": "alianza-mexico-ciberseguro",
     "kind": "partnered_with",
@@ -2286,7 +2286,7 @@
     ]
   },
   {
-    "id": "fintech-mexico-partnered_with-alianza-mexico-ciberseguro",
+    "id": "fintech-mexico-partnered-with-alianza-mexico-ciberseguro",
     "from_id": "fintech-mexico",
     "to_id": "alianza-mexico-ciberseguro",
     "kind": "partnered_with",
@@ -2304,7 +2304,7 @@
     ]
   },
   {
-    "id": "ciapem-partnered_with-centro-mexico-digital",
+    "id": "ciapem-partnered-with-centro-mexico-digital",
     "from_id": "ciapem",
     "to_id": "centro-mexico-digital",
     "kind": "partnered_with",
@@ -2322,7 +2322,7 @@
     ]
   },
   {
-    "id": "consejosi-partnered_with-amiti",
+    "id": "consejosi-partnered-with-amiti",
     "from_id": "consejosi",
     "to_id": "amiti",
     "kind": "partnered_with",
@@ -2340,7 +2340,7 @@
     ]
   },
   {
-    "id": "index-occidente-part_of-index-nacional",
+    "id": "index-occidente-part-of-index-nacional",
     "from_id": "index-occidente",
     "to_id": "index-nacional",
     "kind": "part_of",
@@ -2358,7 +2358,7 @@
     ]
   },
   {
-    "id": "amcid-member_of-fiadi",
+    "id": "amcid-member-of-fiadi",
     "from_id": "amcid",
     "to_id": "fiadi",
     "kind": "member_of",
@@ -2376,7 +2376,7 @@
     ]
   },
   {
-    "id": "amcid-partnered_with-alianza-mexico-ciberseguro",
+    "id": "amcid-partnered-with-alianza-mexico-ciberseguro",
     "from_id": "amcid",
     "to_id": "alianza-mexico-ciberseguro",
     "kind": "partnered_with",
@@ -2394,7 +2394,7 @@
     ]
   },
   {
-    "id": "ujai-member_of-umai",
+    "id": "ujai-member-of-umai",
     "from_id": "ujai",
     "to_id": "umai",
     "kind": "member_of",
@@ -2412,7 +2412,7 @@
     ]
   },
   {
-    "id": "comea-partnered_with-femia",
+    "id": "comea-partnered-with-femia",
     "from_id": "comea",
     "to_id": "femia",
     "kind": "partnered_with",
@@ -2430,7 +2430,7 @@
     ]
   },
   {
-    "id": "canieti-semiconductores-part_of-canieti",
+    "id": "canieti-semiconductores-part-of-canieti",
     "from_id": "canieti-semiconductores",
     "to_id": "canieti",
     "kind": "part_of",
@@ -2448,7 +2448,7 @@
     ]
   },
   {
-    "id": "foro-semiconductores-mx-us-associated_with-canieti",
+    "id": "foro-semiconductores-mx-us-associated-with-canieti",
     "from_id": "foro-semiconductores-mx-us",
     "to_id": "canieti",
     "kind": "associated_with",
@@ -2466,7 +2466,7 @@
     ]
   },
   {
-    "id": "claut-jalisco-member_of-redcam",
+    "id": "claut-jalisco-member-of-redcam",
     "from_id": "claut-jalisco",
     "to_id": "redcam",
     "kind": "member_of",
@@ -2484,7 +2484,7 @@
     ]
   },
   {
-    "id": "ieee-aguascalientes-section-associated_with-ieee-mexico-council",
+    "id": "ieee-aguascalientes-section-associated-with-ieee-mexico-council",
     "from_id": "ieee-aguascalientes-section",
     "to_id": "ieee-mexico-council",
     "kind": "associated_with",
@@ -2502,7 +2502,7 @@
     ]
   },
   {
-    "id": "ieee-centro-occidente-section-associated_with-ieee-mexico-council",
+    "id": "ieee-centro-occidente-section-associated-with-ieee-mexico-council",
     "from_id": "ieee-centro-occidente-section",
     "to_id": "ieee-mexico-council",
     "kind": "associated_with",
@@ -2520,7 +2520,7 @@
     ]
   },
   {
-    "id": "ieee-guanajuato-section-associated_with-ieee-mexico-council",
+    "id": "ieee-guanajuato-section-associated-with-ieee-mexico-council",
     "from_id": "ieee-guanajuato-section",
     "to_id": "ieee-mexico-council",
     "kind": "associated_with",
@@ -2538,7 +2538,7 @@
     ]
   },
   {
-    "id": "ieee-monterrey-section-associated_with-ieee-mexico-council",
+    "id": "ieee-monterrey-section-associated-with-ieee-mexico-council",
     "from_id": "ieee-monterrey-section",
     "to_id": "ieee-mexico-council",
     "kind": "associated_with",
@@ -2556,7 +2556,7 @@
     ]
   },
   {
-    "id": "ieee-morelos-section-associated_with-ieee-mexico-council",
+    "id": "ieee-morelos-section-associated-with-ieee-mexico-council",
     "from_id": "ieee-morelos-section",
     "to_id": "ieee-mexico-council",
     "kind": "associated_with",
@@ -2574,7 +2574,7 @@
     ]
   },
   {
-    "id": "ieee-puebla-section-associated_with-ieee-mexico-council",
+    "id": "ieee-puebla-section-associated-with-ieee-mexico-council",
     "from_id": "ieee-puebla-section",
     "to_id": "ieee-mexico-council",
     "kind": "associated_with",
@@ -2592,7 +2592,7 @@
     ]
   },
   {
-    "id": "ieee-queretaro-section-associated_with-ieee-mexico-council",
+    "id": "ieee-queretaro-section-associated-with-ieee-mexico-council",
     "from_id": "ieee-queretaro-section",
     "to_id": "ieee-mexico-council",
     "kind": "associated_with",
@@ -2610,7 +2610,7 @@
     ]
   },
   {
-    "id": "ieee-veracruz-section-associated_with-ieee-mexico-council",
+    "id": "ieee-veracruz-section-associated-with-ieee-mexico-council",
     "from_id": "ieee-veracruz-section",
     "to_id": "ieee-mexico-council",
     "kind": "associated_with",
@@ -2646,7 +2646,7 @@
     ]
   },
   {
-    "id": "aditech-chiapas-partnered_with-cluster-ti-chiapas",
+    "id": "aditech-chiapas-partnered-with-cluster-ti-chiapas",
     "from_id": "aditech-chiapas",
     "to_id": "cluster-ti-chiapas",
     "kind": "partnered_with",
@@ -2664,7 +2664,7 @@
     ]
   },
   {
-    "id": "red-ecos-associated_with-sectei-cdmx",
+    "id": "red-ecos-associated-with-sectei-cdmx",
     "from_id": "red-ecos",
     "to_id": "sectei-cdmx",
     "kind": "associated_with",
@@ -2682,7 +2682,7 @@
     ]
   },
   {
-    "id": "cdit-vallejo-associated_with-red-ecos",
+    "id": "cdit-vallejo-associated-with-red-ecos",
     "from_id": "cdit-vallejo",
     "to_id": "red-ecos",
     "kind": "associated_with",
@@ -2700,7 +2700,7 @@
     ]
   },
   {
-    "id": "seic-coahuila-part_of-coecyt-coahuila",
+    "id": "seic-coahuila-part-of-coecyt-coahuila",
     "from_id": "seic-coahuila",
     "to_id": "coecyt-coahuila",
     "kind": "part_of",
@@ -2718,7 +2718,7 @@
     ]
   },
   {
-    "id": "ciac-member_of-redcam",
+    "id": "ciac-member-of-redcam",
     "from_id": "ciac",
     "to_id": "redcam",
     "kind": "member_of",
@@ -2736,7 +2736,7 @@
     ]
   },
   {
-    "id": "redes-edomex-associated_with-comecyt",
+    "id": "redes-edomex-associated-with-comecyt",
     "from_id": "redes-edomex",
     "to_id": "comecyt",
     "kind": "associated_with",
@@ -2754,7 +2754,7 @@
     ]
   },
   {
-    "id": "claut-metropolitano-member_of-redcam",
+    "id": "claut-metropolitano-member-of-redcam",
     "from_id": "claut-metropolitano",
     "to_id": "redcam",
     "kind": "member_of",
@@ -2772,7 +2772,7 @@
     ]
   },
   {
-    "id": "valle-mentefactura-associated_with-idea-gto",
+    "id": "valle-mentefactura-associated-with-idea-gto",
     "from_id": "valle-mentefactura",
     "to_id": "idea-gto",
     "kind": "associated_with",
@@ -2790,7 +2790,7 @@
     ]
   },
   {
-    "id": "foro-proveeduria-automotriz-organized_by-claugto",
+    "id": "foro-proveeduria-automotriz-organized-by-claugto",
     "from_id": "foro-proveeduria-automotriz",
     "to_id": "claugto",
     "kind": "organized_by",
@@ -2808,7 +2808,7 @@
     ]
   },
   {
-    "id": "foro-estudios-guerrero-organized_by-cocytieg",
+    "id": "foro-estudios-guerrero-organized-by-cocytieg",
     "from_id": "foro-estudios-guerrero",
     "to_id": "cocytieg",
     "kind": "organized_by",
@@ -2826,7 +2826,7 @@
     ]
   },
   {
-    "id": "pcyth-associated_with-citnova",
+    "id": "pcyth-associated-with-citnova",
     "from_id": "pcyth",
     "to_id": "citnova",
     "kind": "associated_with",
@@ -2844,7 +2844,7 @@
     ]
   },
   {
-    "id": "centro-emprendimiento-citnova-associated_with-citnova",
+    "id": "centro-emprendimiento-citnova-associated-with-citnova",
     "from_id": "centro-emprendimiento-citnova",
     "to_id": "citnova",
     "kind": "associated_with",
@@ -2862,7 +2862,7 @@
     ]
   },
   {
-    "id": "clustertim-associated_with-icti-michoacan",
+    "id": "clustertim-associated-with-icti-michoacan",
     "from_id": "clustertim",
     "to_id": "icti-michoacan",
     "kind": "associated_with",
@@ -2880,7 +2880,7 @@
     ]
   },
   {
-    "id": "cemitt-part_of-ccytem",
+    "id": "cemitt-part-of-ccytem",
     "from_id": "cemitt",
     "to_id": "ccytem",
     "kind": "part_of",
@@ -2898,7 +2898,7 @@
     ]
   },
   {
-    "id": "saberes-emprendimiento-morelos-organized_by-ccytem",
+    "id": "saberes-emprendimiento-morelos-organized-by-ccytem",
     "from_id": "saberes-emprendimiento-morelos",
     "to_id": "ccytem",
     "kind": "organized_by",
@@ -2916,7 +2916,7 @@
     ]
   },
   {
-    "id": "cumbre-innovacion-morelos-2026-associated_with-ccytem",
+    "id": "cumbre-innovacion-morelos-2026-associated-with-ccytem",
     "from_id": "cumbre-innovacion-morelos-2026",
     "to_id": "ccytem",
     "kind": "associated_with",
@@ -2934,7 +2934,7 @@
     ]
   },
   {
-    "id": "piit-nl-associated_with-i2t2-nl",
+    "id": "piit-nl-associated-with-i2t2-nl",
     "from_id": "piit-nl",
     "to_id": "i2t2-nl",
     "kind": "associated_with",
@@ -2952,7 +2952,7 @@
     ]
   },
   {
-    "id": "cluster-puebla-tic-member_of-mxti",
+    "id": "cluster-puebla-tic-member-of-mxti",
     "from_id": "cluster-puebla-tic",
     "to_id": "mxti",
     "kind": "member_of",
@@ -2970,7 +2970,7 @@
     ]
   },
   {
-    "id": "cluster-puebla-tic-member_of-canieti",
+    "id": "cluster-puebla-tic-member-of-canieti",
     "from_id": "cluster-puebla-tic",
     "to_id": "canieti",
     "kind": "member_of",
@@ -2988,7 +2988,7 @@
     ]
   },
   {
-    "id": "cluster-automotriz-slp-member_of-redcam",
+    "id": "cluster-automotriz-slp-member-of-redcam",
     "from_id": "cluster-automotriz-slp",
     "to_id": "redcam",
     "kind": "member_of",
@@ -3006,7 +3006,7 @@
     ]
   },
   {
-    "id": "nodo-innovacion-sinaloa-associated_with-confie",
+    "id": "nodo-innovacion-sinaloa-associated-with-confie",
     "from_id": "nodo-innovacion-sinaloa",
     "to_id": "confie",
     "kind": "associated_with",
@@ -3024,7 +3024,7 @@
     ]
   },
   {
-    "id": "red-ecos-qroo-associated_with-coqhcyt",
+    "id": "red-ecos-qroo-associated-with-coqhcyt",
     "from_id": "red-ecos-qroo",
     "to_id": "coqhcyt",
     "kind": "associated_with",
@@ -3042,7 +3042,7 @@
     ]
   },
   {
-    "id": "seiis-sonora-associated_with-coecyt-sonora",
+    "id": "seiis-sonora-associated-with-coecyt-sonora",
     "from_id": "seiis-sonora",
     "to_id": "coecyt-sonora",
     "kind": "associated_with",
@@ -3060,7 +3060,7 @@
     ]
   },
   {
-    "id": "seicyt-tabasco-associated_with-ccytet",
+    "id": "seicyt-tabasco-associated-with-ccytet",
     "from_id": "seicyt-tabasco",
     "to_id": "ccytet",
     "kind": "associated_with",
@@ -3078,7 +3078,7 @@
     ]
   },
   {
-    "id": "reicti-tabasco-associated_with-ccytet",
+    "id": "reicti-tabasco-associated-with-ccytet",
     "from_id": "reicti-tabasco",
     "to_id": "ccytet",
     "kind": "associated_with",
@@ -3096,7 +3096,7 @@
     ]
   },
   {
-    "id": "congreso-vinculacion-tabasco-2026-organized_by-ccytet",
+    "id": "congreso-vinculacion-tabasco-2026-organized-by-ccytet",
     "from_id": "congreso-vinculacion-tabasco-2026",
     "to_id": "ccytet",
     "kind": "organized_by",
@@ -3114,7 +3114,7 @@
     ]
   },
   {
-    "id": "cotacyt-incubacion-part_of-cotacyt",
+    "id": "cotacyt-incubacion-part-of-cotacyt",
     "from_id": "cotacyt-incubacion",
     "to_id": "cotacyt",
     "kind": "part_of",
@@ -3132,7 +3132,7 @@
     ]
   },
   {
-    "id": "clustec-tlaxcala-associated_with-amiti",
+    "id": "clustec-tlaxcala-associated-with-amiti",
     "from_id": "clustec-tlaxcala",
     "to_id": "amiti",
     "kind": "associated_with",
@@ -3150,7 +3150,7 @@
     ]
   },
   {
-    "id": "clustec-tlaxcala-partnered_with-csoftmty",
+    "id": "clustec-tlaxcala-partnered-with-csoftmty",
     "from_id": "clustec-tlaxcala",
     "to_id": "csoftmty",
     "kind": "partnered_with",
@@ -3168,7 +3168,7 @@
     ]
   },
   {
-    "id": "red-votcyt-associated_with-coveicydet",
+    "id": "red-votcyt-associated-with-coveicydet",
     "from_id": "red-votcyt",
     "to_id": "coveicydet",
     "kind": "associated_with",
@@ -3186,7 +3186,7 @@
     ]
   },
   {
-    "id": "ott-uv-member_of-red-votcyt",
+    "id": "ott-uv-member-of-red-votcyt",
     "from_id": "ott-uv",
     "to_id": "red-votcyt",
     "kind": "member_of",
@@ -3204,7 +3204,7 @@
     ]
   },
   {
-    "id": "naatil-associated_with-secihti-yucatan",
+    "id": "naatil-associated-with-secihti-yucatan",
     "from_id": "naatil",
     "to_id": "secihti-yucatan",
     "kind": "associated_with",
@@ -3222,7 +3222,7 @@
     ]
   },
   {
-    "id": "area-71-partnered_with-secihti-yucatan",
+    "id": "area-71-partnered-with-secihti-yucatan",
     "from_id": "area-71",
     "to_id": "secihti-yucatan",
     "kind": "partnered_with",
@@ -3240,7 +3240,7 @@
     ]
   },
   {
-    "id": "area-71-partnered_with-canieti-sede-sureste",
+    "id": "area-71-partnered-with-canieti-sede-sureste",
     "from_id": "area-71",
     "to_id": "canieti-sede-sureste",
     "kind": "partnered_with",
@@ -3258,7 +3258,7 @@
     ]
   },
   {
-    "id": "quantum-zacatecas-associated_with-cozcyt",
+    "id": "quantum-zacatecas-associated-with-cozcyt",
     "from_id": "quantum-zacatecas",
     "to_id": "cozcyt",
     "kind": "associated_with",
@@ -3276,7 +3276,7 @@
     ]
   },
   {
-    "id": "labsol-network-part_of-cozcyt",
+    "id": "labsol-network-part-of-cozcyt",
     "from_id": "labsol-network",
     "to_id": "cozcyt",
     "kind": "part_of",
@@ -3294,7 +3294,7 @@
     ]
   },
   {
-    "id": "congreso-ciencia-zacatecas-2026-organized_by-cozcyt",
+    "id": "congreso-ciencia-zacatecas-2026-organized-by-cozcyt",
     "from_id": "congreso-ciencia-zacatecas-2026",
     "to_id": "cozcyt",
     "kind": "organized_by",
@@ -3312,7 +3312,7 @@
     ]
   },
   {
-    "id": "encuentro-quantum-2026-organized_by-cozcyt",
+    "id": "encuentro-quantum-2026-organized-by-cozcyt",
     "from_id": "encuentro-quantum-2026",
     "to_id": "cozcyt",
     "kind": "organized_by",
@@ -3330,7 +3330,7 @@
     ]
   },
   {
-    "id": "micai-organized_by-smia-ai",
+    "id": "micai-organized-by-smia-ai",
     "from_id": "micai",
     "to_id": "smia-ai",
     "kind": "organized_by",
@@ -3348,7 +3348,7 @@
     ]
   },
   {
-    "id": "micai-2026-part_of-micai",
+    "id": "micai-2026-part-of-micai",
     "from_id": "micai-2026",
     "to_id": "micai",
     "kind": "part_of",
@@ -3366,7 +3366,7 @@
     ]
   },
   {
-    "id": "micai-2026-organized_by-smia-ai",
+    "id": "micai-2026-organized-by-smia-ai",
     "from_id": "micai-2026",
     "to_id": "smia-ai",
     "kind": "organized_by",
@@ -3384,7 +3384,7 @@
     ]
   },
   {
-    "id": "congreso-aniei-organized_by-aniei",
+    "id": "congreso-aniei-organized-by-aniei",
     "from_id": "congreso-aniei",
     "to_id": "aniei",
     "kind": "organized_by",
@@ -3402,7 +3402,7 @@
     ]
   },
   {
-    "id": "congreso-aniei-2026-part_of-congreso-aniei",
+    "id": "congreso-aniei-2026-part-of-congreso-aniei",
     "from_id": "congreso-aniei-2026",
     "to_id": "congreso-aniei",
     "kind": "part_of",
@@ -3420,7 +3420,7 @@
     ]
   },
   {
-    "id": "devfest-guadalajara-2026-part_of-devfest",
+    "id": "devfest-guadalajara-2026-part-of-devfest",
     "from_id": "devfest-guadalajara-2026",
     "to_id": "devfest",
     "kind": "part_of",
@@ -3438,7 +3438,7 @@
     ]
   },
   {
-    "id": "devfest-guadalajara-2026-organized_by-gdg-guadalajara",
+    "id": "devfest-guadalajara-2026-organized-by-gdg-guadalajara",
     "from_id": "devfest-guadalajara-2026",
     "to_id": "gdg-guadalajara",
     "kind": "organized_by",
@@ -3456,7 +3456,7 @@
     ]
   },
   {
-    "id": "devfest-campeche-2026-part_of-devfest",
+    "id": "devfest-campeche-2026-part-of-devfest",
     "from_id": "devfest-campeche-2026",
     "to_id": "devfest",
     "kind": "part_of",
@@ -3474,7 +3474,7 @@
     ]
   },
   {
-    "id": "devfest-campeche-2026-organized_by-gdg-campeche",
+    "id": "devfest-campeche-2026-organized-by-gdg-campeche",
     "from_id": "devfest-campeche-2026",
     "to_id": "gdg-campeche",
     "kind": "organized_by",
@@ -3492,7 +3492,7 @@
     ]
   },
   {
-    "id": "gran-premio-mexico-organized_by-icpc-mexico",
+    "id": "gran-premio-mexico-organized-by-icpc-mexico",
     "from_id": "gran-premio-mexico",
     "to_id": "icpc-mexico",
     "kind": "organized_by",
@@ -3510,7 +3510,7 @@
     ]
   },
   {
-    "id": "gran-premio-mexico-2026-part_of-gran-premio-mexico",
+    "id": "gran-premio-mexico-2026-part-of-gran-premio-mexico",
     "from_id": "gran-premio-mexico-2026",
     "to_id": "gran-premio-mexico",
     "kind": "part_of",
@@ -3528,7 +3528,7 @@
     ]
   },
   {
-    "id": "aniei-programacion-2026-part_of-congreso-aniei-2026",
+    "id": "aniei-programacion-2026-part-of-congreso-aniei-2026",
     "from_id": "aniei-programacion-2026",
     "to_id": "congreso-aniei-2026",
     "kind": "part_of",
@@ -3546,7 +3546,7 @@
     ]
   },
   {
-    "id": "aniei-programacion-2026-organized_by-aniei",
+    "id": "aniei-programacion-2026-organized-by-aniei",
     "from_id": "aniei-programacion-2026",
     "to_id": "aniei",
     "kind": "organized_by",
@@ -3564,7 +3564,7 @@
     ]
   },
   {
-    "id": "aniei-programacion-2026-associated_with-icpc-mexico",
+    "id": "aniei-programacion-2026-associated-with-icpc-mexico",
     "from_id": "aniei-programacion-2026",
     "to_id": "icpc-mexico",
     "kind": "associated_with",
@@ -3582,7 +3582,7 @@
     ]
   },
   {
-    "id": "aniei-hackathon-2026-part_of-congreso-aniei-2026",
+    "id": "aniei-hackathon-2026-part-of-congreso-aniei-2026",
     "from_id": "aniei-hackathon-2026",
     "to_id": "congreso-aniei-2026",
     "kind": "part_of",
@@ -3600,7 +3600,7 @@
     ]
   },
   {
-    "id": "icpc-masters-mexico-2026-organized_by-icpc-mexico",
+    "id": "icpc-masters-mexico-2026-organized-by-icpc-mexico",
     "from_id": "icpc-masters-mexico-2026",
     "to_id": "icpc-mexico",
     "kind": "organized_by",
@@ -3618,7 +3618,7 @@
     ]
   },
   {
-    "id": "codefem-2026-organized_by-icpc-mexico",
+    "id": "codefem-2026-organized-by-icpc-mexico",
     "from_id": "codefem-2026",
     "to_id": "icpc-mexico",
     "kind": "organized_by",
@@ -3636,7 +3636,7 @@
     ]
   },
   {
-    "id": "code-rush-puebla-2026-organized_by-club-algoritmia-puebla",
+    "id": "code-rush-puebla-2026-organized-by-club-algoritmia-puebla",
     "from_id": "code-rush-puebla-2026",
     "to_id": "club-algoritmia-puebla",
     "kind": "organized_by",
@@ -3654,7 +3654,7 @@
     ]
   },
   {
-    "id": "devfest-cancun-2026-part_of-devfest",
+    "id": "devfest-cancun-2026-part-of-devfest",
     "from_id": "devfest-cancun-2026",
     "to_id": "devfest",
     "kind": "part_of",
@@ -3672,7 +3672,7 @@
     ]
   },
   {
-    "id": "devfest-cancun-2026-organized_by-gdg-cancun",
+    "id": "devfest-cancun-2026-organized-by-gdg-cancun",
     "from_id": "devfest-cancun-2026",
     "to_id": "gdg-cancun",
     "kind": "organized_by",
@@ -3690,7 +3690,7 @@
     ]
   },
   {
-    "id": "hack-maya-2026-part_of-devfest-cancun-2026",
+    "id": "hack-maya-2026-part-of-devfest-cancun-2026",
     "from_id": "hack-maya-2026",
     "to_id": "devfest-cancun-2026",
     "kind": "part_of",
@@ -3708,7 +3708,7 @@
     ]
   },
   {
-    "id": "devfest-tepic-2026-part_of-devfest",
+    "id": "devfest-tepic-2026-part-of-devfest",
     "from_id": "devfest-tepic-2026",
     "to_id": "devfest",
     "kind": "part_of",
@@ -3726,7 +3726,7 @@
     ]
   },
   {
-    "id": "devfest-tepic-2026-organized_by-gdg-tepic",
+    "id": "devfest-tepic-2026-organized-by-gdg-tepic",
     "from_id": "devfest-tepic-2026",
     "to_id": "gdg-tepic",
     "kind": "organized_by",

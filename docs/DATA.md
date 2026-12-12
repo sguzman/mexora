@@ -13,3 +13,5 @@ Coverage file holds all 32 entities of Mexico; status not_started/in_progress/re
 ## Event occurrence status
 
 Every `event_edition` requires `event_status`; individual hackathons may also use it, while recurring series must not. Values: `announced` (published plan, occurrence not established), `completed` (source reports actual occurrence), `cancelled`, `postponed`, `unknown` (insufficient evidence). Each status requires evidence explicitly naming the field. Institutional `status` remains separate. A past announced date is not proof of completion; an upcoming date is not proof of registration availability. Do not infer a date from publication dates or recurrence. Missing start/end dates stay missing. Calendar views must distinguish unknown dates and show date conflicts in notes.
+
+Relationship IDs use hyphens, including the relationship-kind segment; the `kind` value itself is unchanged. Legacy underscore IDs were migrated on 2026-12-12; see `research/relationship-id-migration.json` for the old-to-new mapping.
