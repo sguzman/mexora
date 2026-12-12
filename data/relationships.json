@@ -6928,5 +6928,149 @@
         "note": "University directory identifies CUCosta entrepreneurship center."
       }
     ]
+  },
+  {
+    "id": "reto-zapopan-operated-by-zapopan-emprendimiento",
+    "from_id": "reto-zapopan",
+    "to_id": "zapopan-emprendimiento",
+    "kind": "operated_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-zapopan-reto-15",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Government announcement explicitly names the directorate."
+      }
+    ]
+  },
+  {
+    "id": "lin-zapopan-part-of-reto-zapopan",
+    "from_id": "lin-zapopan",
+    "to_id": "reto-zapopan",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-zapopan-reto-programs",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Government lists LIN among programs of Unidad Reto Zapopan."
+      }
+    ]
+  },
+  {
+    "id": "creativa-gdl-organized-by-guadalajara-emprendimiento",
+    "from_id": "creativa-gdl",
+    "to_id": "guadalajara-emprendimiento",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-plai-creativa-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listing explicitly identifies organizer of 2026 call; not a claim about every historical edition."
+      }
+    ]
+  },
+  {
+    "id": "plai-conectar-lists-creativa-gdl",
+    "from_id": "plai-conectar",
+    "to_id": "creativa-gdl",
+    "kind": "lists",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-plai-creativa-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Portal lists the 2026 call, not evidence of sponsorship."
+      }
+    ]
+  },
+  {
+    "id": "circuito-14-organized-by-sedeco-jalisco",
+    "from_id": "circuito-14",
+    "to_id": "sedeco-jalisco",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-circuito-14",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Indexed state announcement identifies SEDECO as initiating Circuito 14; direct page yielded no readable lines."
+      }
+    ]
+  },
+  {
+    "id": "deskathon-2026-hosted-by-uniat",
+    "from_id": "deskathon-2026",
+    "to_id": "uniat",
+    "kind": "hosted_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-deskathon-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "University announcement explicitly identifies itself as host."
+      }
+    ]
+  },
+  {
+    "id": "uniat-sponsors-deskathon-2026",
+    "from_id": "uniat",
+    "to_id": "deskathon-2026",
+    "kind": "sponsors",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-deskathon-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "University announcement explicitly names itself as sponsor; contribution amount unspecified."
+      }
+    ]
+  },
+  {
+    "id": "deskathon-2026-organized-by-deska",
+    "from_id": "deskathon-2026",
+    "to_id": "deska",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-deskathon-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "University announcement explicitly names Deska organizer."
+      }
+    ]
   }
 ]
