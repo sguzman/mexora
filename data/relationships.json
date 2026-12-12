@@ -5632,5 +5632,59 @@
         "note": "Technical program identifies student branch participation."
       }
     ]
+  },
+  {
+    "id": "cimav-semiconductor-forum-2025-part-of-cimav-semiconductor-forum",
+    "from_id": "cimav-semiconductor-forum-2025",
+    "to_id": "cimav-semiconductor-forum",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-cimav-forum-2025",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Named edition."
+      }
+    ]
+  },
+  {
+    "id": "cimav-semiconductor-forum-2026-part-of-cimav-semiconductor-forum",
+    "from_id": "cimav-semiconductor-forum-2026",
+    "to_id": "cimav-semiconductor-forum",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-cimav-forum-2026-recap",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Named edition."
+      }
+    ]
+  },
+  {
+    "id": "cimav-semiconductor-forum-2026-organized-by-cimav",
+    "from_id": "cimav-semiconductor-forum-2026",
+    "to_id": "cimav",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-cimav-forum-2026-recap",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institution reports organizing event."
+      }
+    ]
   }
 ]
