@@ -12691,5 +12691,717 @@
         "note": "University publishing the program for its free-software symposium."
       }
     ]
+  },
+  {
+    "id": "flisol-lapaz-bcs-2026",
+    "name": "FLISoL La Paz 2026",
+    "kind": "event_edition",
+    "description": "Seventh hosted edition announced; installation, talks and hackathon. Occurrence not confirmed.",
+    "topics": [
+      "free software",
+      "open source",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Baja California Sur",
+        "city": "La Paz",
+        "venue": "UABCS, Aula Turing",
+        "precision": "venue",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico/Baja%20California%20Sur,%20La%20Paz",
+    "last_reviewed": "2026-12-12",
+    "event_status": "announced",
+    "start_date": "2026-04-25",
+    "end_date": "2026-04-25",
+    "evidence": [
+      {
+        "source_id": "s-flisol-lapaz-bcs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Seventh hosted edition announced; installation, talks and hackathon."
+      }
+    ]
+  },
+  {
+    "id": "uabcs-dasc",
+    "name": "Departamento Académico de Sistemas Computacionales, UABCS",
+    "kind": "academic_unit",
+    "description": "Institution or community identified in the local FLISoL 2026 program.",
+    "topics": [
+      "free software",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Baja California Sur",
+        "city": "La Paz",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico/Baja%20California%20Sur,%20La%20Paz",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-lapaz-bcs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Local program identifies participating institution or community."
+      }
+    ]
+  },
+  {
+    "id": "flisol-el-rule-2026",
+    "name": "FLISoL El Rule 2026",
+    "kind": "event_edition",
+    "description": "Program lists Linux, containers, virtualization and homelab talks; local date not stated. Occurrence not confirmed.",
+    "topics": [
+      "free software",
+      "open source",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Ciudad de México",
+        "city": "Ciudad de México",
+        "venue": "Centro Cultural El Rule",
+        "precision": "venue",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico/CDMX/ElRule",
+    "last_reviewed": "2026-12-12",
+    "event_status": "announced",
+    "evidence": [
+      {
+        "source_id": "s-flisol-el-rule-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status"
+        ],
+        "note": "Program lists Linux, containers, virtualization and homelab talks; local date not stated."
+      }
+    ]
+  },
+  {
+    "id": "cdmx-infraestructura-cultural-tecnologica",
+    "name": "Subdirección de Infraestructura Cultural Tecnológica, Secretaría de Cultura CDMX",
+    "kind": "other",
+    "description": "Institution or community identified in the local FLISoL 2026 program.",
+    "topics": [
+      "free software",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Ciudad de México",
+        "city": "Ciudad de México",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico/CDMX/ElRule",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-el-rule-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Local program identifies participating institution or community."
+      }
+    ]
+  },
+  {
+    "id": "flisol-unam-2026",
+    "name": "FLISoL UNAM 2026",
+    "kind": "event_edition",
+    "description": "Lab invitation lists free installation, talks and workshops. Occurrence not confirmed.",
+    "topics": [
+      "free software",
+      "open source",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Ciudad de México",
+        "city": "Ciudad de México",
+        "venue": "Facultad de Ingeniería, Ciudad Universitaria",
+        "precision": "venue",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico/CDMX/UNAM",
+    "last_reviewed": "2026-12-12",
+    "event_status": "announced",
+    "start_date": "2026-05-07",
+    "end_date": "2026-05-08",
+    "evidence": [
+      {
+        "source_id": "s-flisol-unam-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Lab invitation lists free installation, talks and workshops."
+      }
+    ]
+  },
+  {
+    "id": "lidsol",
+    "name": "Laboratorio de Investigación y Desarrollo de Software Libre (LIDSoL)",
+    "kind": "research_institution",
+    "description": "Institution or community identified in the local FLISoL 2026 program.",
+    "topics": [
+      "free software",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Ciudad de México",
+        "city": "Ciudad de México",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico/CDMX/UNAM",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-unam-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Local program identifies participating institution or community."
+      }
+    ]
+  },
+  {
+    "id": "flisol-tesoem-2026",
+    "name": "FLISoL TESOEM 2026",
+    "kind": "event_edition",
+    "description": "Local academic program lists talks and workshops; exact date not established. Occurrence not confirmed.",
+    "topics": [
+      "free software",
+      "open source",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Estado de México",
+        "city": "La Paz",
+        "venue": "TESOEM",
+        "precision": "venue",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico/EdoMex/La%20Paz/Tesoem",
+    "last_reviewed": "2026-12-12",
+    "event_status": "announced",
+    "evidence": [
+      {
+        "source_id": "s-flisol-tesoem-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status"
+        ],
+        "note": "Local academic program lists talks and workshops; exact date not established."
+      }
+    ]
+  },
+  {
+    "id": "tesoem",
+    "name": "Tecnológico de Estudios Superiores del Oriente del Estado de México",
+    "kind": "academic_unit",
+    "description": "Institution or community identified in the local FLISoL 2026 program.",
+    "topics": [
+      "free software",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Estado de México",
+        "city": "La Paz",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico/EdoMex/La%20Paz/Tesoem",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-tesoem-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Local program identifies participating institution or community."
+      }
+    ]
+  },
+  {
+    "id": "flisol-toluca-2026",
+    "name": "FLISoL Toluca 2026",
+    "kind": "event_edition",
+    "description": "Sixteenth hosted edition announced, with workshops and Hackatec; venue in Metepec. Occurrence not confirmed.",
+    "topics": [
+      "free software",
+      "open source",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Estado de México",
+        "city": "Metepec",
+        "venue": "Instituto Tecnológico de Toluca",
+        "precision": "venue",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico/EdoMex/Toluca",
+    "last_reviewed": "2026-12-12",
+    "event_status": "announced",
+    "start_date": "2026-04-24",
+    "end_date": "2026-04-24",
+    "evidence": [
+      {
+        "source_id": "s-flisol-toluca-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Sixteenth hosted edition announced, with workshops and Hackatec; venue in Metepec."
+      }
+    ]
+  },
+  {
+    "id": "tecnm-toluca",
+    "name": "Instituto Tecnológico de Toluca",
+    "kind": "academic_unit",
+    "description": "Institution or community identified in the local FLISoL 2026 program.",
+    "topics": [
+      "free software",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Estado de México",
+        "city": "Metepec",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico/EdoMex/Toluca",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-toluca-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Local program identifies participating institution or community."
+      }
+    ]
+  },
+  {
+    "id": "flisol-ecatepec-2026",
+    "name": "FLISoL Ecatepec 2026",
+    "kind": "event_edition",
+    "description": "Local lab organizes free-software program; stale page heading conflicts with explicit 2026 date. Occurrence not confirmed.",
+    "topics": [
+      "free software",
+      "open source",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Estado de México",
+        "city": "Ecatepec de Morelos",
+        "venue": "Centro de Cultura Emiliano Zapata",
+        "precision": "venue",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico/FLISOL2026/Mexico/EdoMex/Ecatepec",
+    "last_reviewed": "2026-12-12",
+    "event_status": "announced",
+    "start_date": "2026-04-26",
+    "end_date": "2026-04-26",
+    "evidence": [
+      {
+        "source_id": "s-flisol-ecatepec-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Local lab organizes free-software program; stale page heading conflicts with explicit 2026 date."
+      }
+    ]
+  },
+  {
+    "id": "ehekatl",
+    "name": "Laboratorio Software Libre Ehekatl",
+    "kind": "community",
+    "description": "Institution or community identified in the local FLISoL 2026 program.",
+    "topics": [
+      "free software",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Estado de México",
+        "city": "Ecatepec de Morelos",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico/FLISOL2026/Mexico/EdoMex/Ecatepec",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-ecatepec-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Local program identifies participating institution or community."
+      }
+    ]
+  },
+  {
+    "id": "flisol-boca-del-rio-2026",
+    "name": "FLISoL Boca del Río 2026",
+    "kind": "event_edition",
+    "description": "Student invitation announces week of workshops and competitions. Occurrence not confirmed.",
+    "topics": [
+      "free software",
+      "open source",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Veracruz",
+        "city": "Boca del Río",
+        "venue": "Facultad de Ingeniería Eléctrica y Electrónica, Universidad Veracruzana",
+        "precision": "venue",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico/FLISOL2026/Mexico/Veracruz/Boca%20del%20Rio",
+    "last_reviewed": "2026-12-12",
+    "event_status": "announced",
+    "start_date": "2026-04-20",
+    "end_date": "2026-04-24",
+    "evidence": [
+      {
+        "source_id": "s-flisol-boca-del-rio-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Student invitation announces week of workshops and competitions."
+      }
+    ]
+  },
+  {
+    "id": "uv-fiee",
+    "name": "Facultad de Ingeniería Eléctrica y Electrónica, Universidad Veracruzana",
+    "kind": "academic_unit",
+    "description": "Institution or community identified in the local FLISoL 2026 program.",
+    "topics": [
+      "free software",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Veracruz",
+        "city": "Boca del Río",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico/FLISOL2026/Mexico/Veracruz/Boca%20del%20Rio",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-boca-del-rio-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Local program identifies participating institution or community."
+      }
+    ]
+  },
+  {
+    "id": "flisol-chalco-2026",
+    "name": "FLISoL Chalco 2026",
+    "kind": "event_edition",
+    "description": "Academic program announces talks and workshops. Occurrence not confirmed.",
+    "topics": [
+      "free software",
+      "open source",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Estado de México",
+        "city": "Chalco de Díaz Covarrubias",
+        "venue": "Tecnológico de Estudios Superiores de Chalco",
+        "precision": "venue",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico/FLISOL2026/M%C3%A9xico/EdoMex/Chalco/TESCHA",
+    "last_reviewed": "2026-12-12",
+    "event_status": "announced",
+    "start_date": "2026-05-28",
+    "end_date": "2026-05-28",
+    "evidence": [
+      {
+        "source_id": "s-flisol-chalco-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Academic program announces talks and workshops."
+      }
+    ]
+  },
+  {
+    "id": "tescha",
+    "name": "Tecnológico de Estudios Superiores de Chalco",
+    "kind": "academic_unit",
+    "description": "Institution or community identified in the local FLISoL 2026 program.",
+    "topics": [
+      "free software",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Estado de México",
+        "city": "Chalco de Díaz Covarrubias",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico/FLISOL2026/M%C3%A9xico/EdoMex/Chalco/TESCHA",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-chalco-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Local program identifies participating institution or community."
+      }
+    ]
+  },
+  {
+    "id": "flisol-linuxcabal-2026",
+    "name": "FLISoL LinuxCabal Guadalajara 2026",
+    "kind": "event_edition",
+    "description": "Organizer announces installation festival, workshops and community networking. Occurrence not confirmed.",
+    "topics": [
+      "free software",
+      "open source",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "venue": "LinuxCabal",
+        "precision": "venue",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico/Guadalajara/LinuxCabal",
+    "last_reviewed": "2026-12-12",
+    "event_status": "announced",
+    "start_date": "2026-05-02",
+    "end_date": "2026-05-02",
+    "evidence": [
+      {
+        "source_id": "s-flisol-linuxcabal-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Organizer announces installation festival, workshops and community networking."
+      }
+    ]
+  },
+  {
+    "id": "linuxcabal",
+    "name": "LinuxCabal",
+    "kind": "community",
+    "description": "Institution or community identified in the local FLISoL 2026 program.",
+    "topics": [
+      "free software",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico/Guadalajara/LinuxCabal",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-linuxcabal-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Local program identifies participating institution or community."
+      }
+    ]
   }
 ]
