@@ -5686,5 +5686,41 @@
         "note": "Institution reports organizing event."
       }
     ]
+  },
+  {
+    "id": "cidesi-nuevo-leon-part-of-cidesi",
+    "from_id": "cidesi-nuevo-leon",
+    "to_id": "cidesi",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-cidesi-nl-services",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official regional facility."
+      }
+    ]
+  },
+  {
+    "id": "cidesi-nuevo-leon-located-at-piit-nl",
+    "from_id": "cidesi-nuevo-leon",
+    "to_id": "piit-nl",
+    "kind": "located_at",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-cidesi-nl-services",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official location inside PIIT."
+      }
+    ]
   }
 ]
