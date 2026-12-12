@@ -3778,5 +3778,54 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-12",
     "note": "Official indexed institutional content; service access not tested."
+  },
+  {
+    "id": "s-parque-orion-institutional",
+    "url": "https://tec.mx/es/emprendimiento/impacto-regional/chihuahua",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Institutional indexed page supports documented functions; current access terms not tested."
+  },
+  {
+    "id": "s-parque-tecnia-institutional",
+    "url": "https://merida.anahuac.mx/aceleracion",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Institutional indexed page supports documented functions; current access terms not tested."
+  },
+  {
+    "id": "s-anahuac-ahub-aceleradora-institutional",
+    "url": "https://merida.anahuac.mx/ahub/aceleradora",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Institutional indexed page supports documented functions; current access terms not tested."
+  },
+  {
+    "id": "s-idea-gto-incubadoras-institutional",
+    "url": "https://innovacion.guanajuato.gob.mx/incubadoras/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Institutional indexed page supports documented functions; current access terms not tested."
+  },
+  {
+    "id": "s-parque-innovacion-lasalle-institutional",
+    "url": "https://www.parquedeinnovacion.org.mx/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Institutional indexed page supports documented functions; current access terms not tested."
+  },
+  {
+    "id": "s-impulsora-innovacion-mexico-institutional",
+    "url": "https://www.impulsorainnovacion.gob.mx/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Institutional indexed page supports documented functions; current access terms not tested."
+  },
+  {
+    "id": "s-concaem-institutional",
+    "url": "https://concaem.mx/emprende",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Institutional indexed page supports documented functions; current access terms not tested."
   }
 ]
