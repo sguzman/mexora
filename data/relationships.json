@@ -6226,5 +6226,221 @@
         "note": "Institutional service catalog identifies unit."
       }
     ]
+  },
+  {
+    "id": "unam-cvtt-part-of-unam",
+    "from_id": "unam-cvtt",
+    "to_id": "unam",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-unam-cvtt-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional page identifies the organizational connection."
+      }
+    ]
+  },
+  {
+    "id": "unam-dst-part-of-unam-cvtt",
+    "from_id": "unam-dst",
+    "to_id": "unam-cvtt",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-unam-dst-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional page identifies the organizational connection."
+      }
+    ]
+  },
+  {
+    "id": "unam-dtt-part-of-unam-cvtt",
+    "from_id": "unam-dtt",
+    "to_id": "unam-cvtt",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-unam-dtt-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional page identifies the organizational connection."
+      }
+    ]
+  },
+  {
+    "id": "enlace-unam-part-of-unam-cvtt",
+    "from_id": "enlace-unam",
+    "to_id": "unam-cvtt",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-enlace-unam-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional page identifies the organizational connection."
+      }
+    ]
+  },
+  {
+    "id": "unam-red-vinculadores-coordinated-by-unam-dst",
+    "from_id": "unam-red-vinculadores",
+    "to_id": "unam-dst",
+    "kind": "coordinated_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-unam-red-vinculadores-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional page identifies the organizational connection."
+      }
+    ]
+  },
+  {
+    "id": "innovaunam-part-of-unam-cvtt",
+    "from_id": "innovaunam",
+    "to_id": "unam-cvtt",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-innovaunam-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional page identifies the organizational connection."
+      }
+    ]
+  },
+  {
+    "id": "udg-cgv-part-of-udg",
+    "from_id": "udg-cgv",
+    "to_id": "udg",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-udg-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional page identifies the organizational connection."
+      }
+    ]
+  },
+  {
+    "id": "udg-cttc-part-of-udg-cgv",
+    "from_id": "udg-cttc",
+    "to_id": "udg-cgv",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-udg-cttc-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional page identifies the organizational connection."
+      }
+    ]
+  },
+  {
+    "id": "udg-ueapi-part-of-udg",
+    "from_id": "udg-ueapi",
+    "to_id": "udg",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-udg-ueapi-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional page identifies the organizational connection."
+      }
+    ]
+  },
+  {
+    "id": "udg-uiesd-part-of-udg",
+    "from_id": "udg-uiesd",
+    "to_id": "udg",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-udg-uiesd-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional page identifies the organizational connection."
+      }
+    ]
+  },
+  {
+    "id": "cutonala-part-of-udg",
+    "from_id": "cutonala",
+    "to_id": "udg",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-cutonala-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional page identifies the organizational connection."
+      }
+    ]
+  },
+  {
+    "id": "cutonala-transfer-part-of-cutonala",
+    "from_id": "cutonala-transfer",
+    "to_id": "cutonala",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-cutonala-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional page identifies the organizational connection."
+      }
+    ]
   }
 ]
