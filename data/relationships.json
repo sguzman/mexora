@@ -6640,5 +6640,203 @@
         "note": "Institutional article identifies collaboration on spin-offs and market validation."
       }
     ]
+  },
+  {
+    "id": "parque-orion-part-of-tec-monterrey",
+    "from_id": "parque-orion",
+    "to_id": "tec-monterrey",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-parque-orion-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional source identifies organizational relationship."
+      }
+    ]
+  },
+  {
+    "id": "parque-tecnia-part-of-universidad-anahuac-mayab",
+    "from_id": "parque-tecnia",
+    "to_id": "universidad-anahuac-mayab",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-parque-tecnia-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional source identifies organizational relationship."
+      }
+    ]
+  },
+  {
+    "id": "anahuac-ahub-aceleradora-part-of-universidad-anahuac-mayab",
+    "from_id": "anahuac-ahub-aceleradora",
+    "to_id": "universidad-anahuac-mayab",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-anahuac-ahub-aceleradora-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional source identifies organizational relationship."
+      }
+    ]
+  },
+  {
+    "id": "plai-conectar-part-of-plai",
+    "from_id": "plai-conectar",
+    "to_id": "plai",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-plai-conectar",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional source identifies organizational relationship."
+      }
+    ]
+  },
+  {
+    "id": "idea-gto-incubadoras-part-of-idea-gto",
+    "from_id": "idea-gto-incubadoras",
+    "to_id": "idea-gto",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-idea-gto-incubadoras-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional source identifies organizational relationship."
+      }
+    ]
+  },
+  {
+    "id": "concaem-emprende-part-of-concaem",
+    "from_id": "concaem-emprende",
+    "to_id": "concaem",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-concaem-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional source identifies organizational relationship."
+      }
+    ]
+  },
+  {
+    "id": "concaem-impulsa-2027-part-of-concaem-emprende",
+    "from_id": "concaem-impulsa-2027",
+    "to_id": "concaem-emprende",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-concaem-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional source identifies organizational relationship."
+      }
+    ]
+  },
+  {
+    "id": "idea-gto-incubadoras-lists-parque-cien",
+    "from_id": "idea-gto-incubadoras",
+    "to_id": "parque-cien",
+    "kind": "lists",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-idea-gto-incubadoras-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Directory listing only, not membership or funding."
+      }
+    ]
+  },
+  {
+    "id": "idea-gto-incubadoras-lists-ug-innova-tecnoparque",
+    "from_id": "idea-gto-incubadoras",
+    "to_id": "ug-innova-tecnoparque",
+    "kind": "lists",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-idea-gto-incubadoras-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Directory listing only, not membership or funding."
+      }
+    ]
+  },
+  {
+    "id": "idea-gto-incubadoras-lists-la-salle-emprende",
+    "from_id": "idea-gto-incubadoras",
+    "to_id": "la-salle-emprende",
+    "kind": "lists",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-idea-gto-incubadoras-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Directory listing only, not membership or funding."
+      }
+    ]
+  },
+  {
+    "id": "idea-gto-incubadoras-lists-incubadora-tec-purisima",
+    "from_id": "idea-gto-incubadoras",
+    "to_id": "incubadora-tec-purisima",
+    "kind": "lists",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-idea-gto-incubadoras-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Directory listing only, not membership or funding."
+      }
+    ]
   }
 ]
