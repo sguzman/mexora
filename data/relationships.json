@@ -5722,5 +5722,365 @@
         "note": "Official location inside PIIT."
       }
     ]
+  },
+  {
+    "id": "lanitef-represented-by-cidesi",
+    "from_id": "lanitef",
+    "to_id": "cidesi",
+    "kind": "represented_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Federal table explicitly names representative institution; not a claim of ownership, exclusive membership or physical location."
+      }
+    ]
+  },
+  {
+    "id": "lnmg-represented-by-ciqa",
+    "from_id": "lnmg",
+    "to_id": "ciqa",
+    "kind": "represented_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Federal table explicitly names representative institution; not a claim of ownership, exclusive membership or physical location."
+      }
+    ]
+  },
+  {
+    "id": "lancei-represented-by-ipn-cicata-queretaro",
+    "from_id": "lancei",
+    "to_id": "ipn-cicata-queretaro",
+    "kind": "represented_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Federal table explicitly names representative institution; not a claim of ownership, exclusive membership or physical location."
+      }
+    ]
+  },
+  {
+    "id": "madit-represented-by-unam-icat",
+    "from_id": "madit",
+    "to_id": "unam-icat",
+    "kind": "represented_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Federal table explicitly names representative institution; not a claim of ownership, exclusive membership or physical location."
+      }
+    ]
+  },
+  {
+    "id": "lanmib-represented-by-cio",
+    "from_id": "lanmib",
+    "to_id": "cio",
+    "kind": "represented_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Federal table explicitly names representative institution; not a claim of ownership, exclusive membership or physical location."
+      }
+    ]
+  },
+  {
+    "id": "labmyn-represented-by-cideteq",
+    "from_id": "labmyn",
+    "to_id": "cideteq",
+    "kind": "represented_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Federal table explicitly names representative institution; not a claim of ownership, exclusive membership or physical location."
+      }
+    ]
+  },
+  {
+    "id": "sedeam-represented-by-uaz",
+    "from_id": "sedeam",
+    "to_id": "uaz",
+    "kind": "represented_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Federal table explicitly names representative institution; not a claim of ownership, exclusive membership or physical location."
+      }
+    ]
+  },
+  {
+    "id": "lavis-represented-by-unam-neurobiologia",
+    "from_id": "lavis",
+    "to_id": "unam-neurobiologia",
+    "kind": "represented_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Federal table explicitly names representative institution; not a claim of ownership, exclusive membership or physical location."
+      }
+    ]
+  },
+  {
+    "id": "sit-log-represented-by-imt",
+    "from_id": "sit-log",
+    "to_id": "imt",
+    "kind": "represented_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Federal table explicitly names representative institution; not a claim of ownership, exclusive membership or physical location."
+      }
+    ]
+  },
+  {
+    "id": "lncc-represented-by-unam-centro-complejidad",
+    "from_id": "lncc",
+    "to_id": "unam-centro-complejidad",
+    "kind": "represented_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Federal table explicitly names representative institution; not a claim of ownership, exclusive membership or physical location."
+      }
+    ]
+  },
+  {
+    "id": "lanited-represented-by-cidesi",
+    "from_id": "lanited",
+    "to_id": "cidesi",
+    "kind": "represented_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Federal table explicitly names representative institution; not a claim of ownership, exclusive membership or physical location."
+      }
+    ]
+  },
+  {
+    "id": "linan-represented-by-ipicyt",
+    "from_id": "linan",
+    "to_id": "ipicyt",
+    "kind": "represented_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Federal table explicitly names representative institution; not a claim of ownership, exclusive membership or physical location."
+      }
+    ]
+  },
+  {
+    "id": "lanot-represented-by-unam-geografia",
+    "from_id": "lanot",
+    "to_id": "unam-geografia",
+    "kind": "represented_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Federal table explicitly names representative institution; not a claim of ownership, exclusive membership or physical location."
+      }
+    ]
+  },
+  {
+    "id": "lanti-represented-by-tecnm-ciudad-madero",
+    "from_id": "lanti",
+    "to_id": "tecnm-ciudad-madero",
+    "kind": "represented_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Federal table explicitly names representative institution; not a claim of ownership, exclusive membership or physical location."
+      }
+    ]
+  },
+  {
+    "id": "lns-represented-by-buap",
+    "from_id": "lns",
+    "to_id": "buap",
+    "kind": "represented_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Federal table explicitly names representative institution; not a claim of ownership, exclusive membership or physical location."
+      }
+    ]
+  },
+  {
+    "id": "lancad-represented-by-uam-iztapalapa",
+    "from_id": "lancad",
+    "to_id": "uam-iztapalapa",
+    "kind": "represented_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Federal table explicitly names representative institution; not a claim of ownership, exclusive membership or physical location."
+      }
+    ]
+  },
+  {
+    "id": "lanavex-represented-by-cinvestav",
+    "from_id": "lanavex",
+    "to_id": "cinvestav",
+    "kind": "represented_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Federal table explicitly names representative institution; not a claim of ownership, exclusive membership or physical location."
+      }
+    ]
+  },
+  {
+    "id": "eicar-represented-by-uaemex",
+    "from_id": "eicar",
+    "to_id": "uaemex",
+    "kind": "represented_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Federal table explicitly names representative institution; not a claim of ownership, exclusive membership or physical location."
+      }
+    ]
+  },
+  {
+    "id": "lanmise-represented-by-uacj",
+    "from_id": "lanmise",
+    "to_id": "uacj",
+    "kind": "represented_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Federal table explicitly names representative institution; not a claim of ownership, exclusive membership or physical location."
+      }
+    ]
+  },
+  {
+    "id": "cimat-cst-part-of-cimat",
+    "from_id": "cimat-cst",
+    "to_id": "cimat",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-cimat-applied-linkage",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Academic page identifies CST as CIMAT transfer unit."
+      }
+    ]
   }
 ]
