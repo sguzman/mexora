@@ -85,13 +85,17 @@
   },
   {
     "state": "Guerrero",
-    "status": "not_started",
-    "notes": []
+    "status": "reviewed",
+    "notes": [
+      "2026-12-11: bounded initial institutional and event searches. COCYTIEG, GDG Acapulco and research forum; other municipalities and industry coalitions remain gaps."
+    ]
   },
   {
     "state": "Hidalgo",
-    "status": "not_started",
-    "notes": []
+    "status": "reviewed",
+    "notes": [
+      "2026-12-11: bounded initial institutional and event searches. CITNOVA, science park and entrepreneurship center; independent developer and industry groups remain gaps; existing metropolitan cluster remit retained."
+    ]
   },
   {
     "state": "Jalisco",
@@ -108,13 +112,17 @@
   },
   {
     "state": "Michoacán",
-    "status": "not_started",
-    "notes": []
+    "status": "reviewed",
+    "notes": [
+      "2026-12-11: bounded initial institutional and event searches. ICTI, ClusterTIM and congress; member directory and 11-region outreach provide further leads; secondary-city communities remain gaps."
+    ]
   },
   {
     "state": "Morelos",
-    "status": "not_started",
-    "notes": []
+    "status": "reviewed",
+    "notes": [
+      "2026-12-11: bounded initial institutional and event searches. CCyTEM, CeMITT and entrepreneurship events; IEEE Morelos already registered; FUMEC/Cenidet follow-up and independent communities remain gaps."
+    ]
   },
   {
     "state": "Nayarit",

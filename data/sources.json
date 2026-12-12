@@ -2259,5 +2259,166 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-11",
     "note": "Historical reports identify innovation gyms and CREATVIKA node; individual nodes require separate verification."
+  },
+  {
+    "id": "s-cocytieg",
+    "url": "https://www.cocytieg.gob.mx/acercade",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State council promoting inclusive scientific research and technological innovation."
+  },
+  {
+    "id": "s-gdg-acapulco",
+    "url": "https://gdg.community.dev/gdg-acapulco/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Developer community with documented AI workshop announcements."
+  },
+  {
+    "id": "s-foro-estudios-guerrero",
+    "url": "https://www.guerrero.gob.mx/2025/09/convoca-gobierno-del-estado-al-xxx-foro-de-estudios-sobre-guerrero-en-el-instituto-tecnologico-nacional-campus-acapulco/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Research forum whose 30th edition was announced for November 2025 in Acapulco; location is edition-specific."
+  },
+  {
+    "id": "s-citnova",
+    "url": "https://citnova.hidalgo.gob.mx/?p=1961",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State council responsible for scientific research, technological development, innovation and postgraduate policy."
+  },
+  {
+    "id": "s-pcyth",
+    "url": "https://ruts.hidalgo.gob.mx/ver/1425",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State service directory identifies office facilities for science and technology businesses."
+  },
+  {
+    "id": "s-centro-emprendimiento-citnova",
+    "url": "https://ruts.hidalgo.gob.mx/ver/1700",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State center offering collaborative spaces and technology entrepreneurship services."
+  },
+  {
+    "id": "s-icti-michoacan",
+    "url": "https://icti.michoacan.gob.mx/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State institute with science outreach, innovation and research programs."
+  },
+  {
+    "id": "s-clustertim",
+    "url": "https://clustertim.org/Incio",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Technology industry association connecting companies, academic institutions, research centers and government."
+  },
+  {
+    "id": "s-congreso-ciencia-michoacan",
+    "url": "https://icti.michoacan.gob.mx/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State science and technology congress; institute homepage identifies 21st edition."
+  },
+  {
+    "id": "s-ccytem",
+    "url": "https://www.morelos.gob.mx/inicio/consejo-de-ciencia-y-tecnologia-del-estado-de-morelos",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Decentralized state science and technology council supporting research, training and innovation."
+  },
+  {
+    "id": "s-cemitt",
+    "url": "https://www.morelos.gob.mx/ultimas-noticias/posiciona-ccytem-a-morelos-como-referente-nacional-en-ciencia-tecnologia-e-innovacion",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Technology transfer center supporting prototyping, industrial property protection and commercialization."
+  },
+  {
+    "id": "s-saberes-emprendimiento-morelos",
+    "url": "https://www.morelos.gob.mx/ultimas-noticias/acerca-gobierno-de-morelos-herramientas-para-impulsar-startups-y-empresas-de-base-tecnologica",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Entrepreneurship learning series for technology businesses; government advertised a startup scaling session in 2026."
+  },
+  {
+    "id": "s-cumbre-innovacion-morelos-2026",
+    "url": "https://www.morelos.gob.mx/ultimas-noticias/conecta-morelos-a-empresas-tecnologicas-con-inversionistas-y-aliados-internacionales",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Government reports completed 2026 summit linking technology firms to investors and international partners."
+  },
+  {
+    "id": "s-cocytieg-stem-2026",
+    "url": "https://www.guerrero.gob.mx/2026/10/impulsa-cocytieg-educacion-stem-en-guerrero-con-formacion-y-certificacion-docente/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "October 7 2026 government report documents STEM teacher training."
+  },
+  {
+    "id": "s-gdg-acapulco-adk",
+    "url": "https://gdg.community.dev/v0/events/details/google-gdg-acapulco-presents-ia-que-actua-taller-practico-para-construir-agentes-efectivos-con-adk-de-google-cloud/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Organizer advertises hands-on AI agent workshop; occurrence not independently established."
+  },
+  {
+    "id": "s-citnova-spaces",
+    "url": "https://ruts.hidalgo.gob.mx/ver/1699",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State service directory names CITNOVA and science park in entrepreneurship space service."
+  },
+  {
+    "id": "s-icti-michoacan-regions",
+    "url": "https://icti.michoacan.gob.mx/destina-icti-600-mil-pesos-para-fortalecer-divulgacion-cientifica-en-11-regiones-del-estado/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "September 29 2026 report documents outreach across 11 regions."
+  },
+  {
+    "id": "s-clustertim-2026",
+    "url": "https://iemsysem.michoacan.gob.mx/estudias-en-michoacan-tendras-acceso-a-laboratorios-de-vanguardia-y-certificaciones-en-tecnologia/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "February 25 2026 government report describes agreement and reports 30+ firms and 34 educational agreements."
+  },
+  {
+    "id": "s-clustertim-members",
+    "url": "https://www.clustertim.com.mx/Afilidados",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Organization directory lists ICTI among affiliated institutions; legal membership type not specified."
+  },
+  {
+    "id": "s-clustertim-morelia",
+    "url": "https://convenios.tecnm.mx/Accesopublico/ver/5419",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Institutional agreement identifies association and Morelia location."
+  },
+  {
+    "id": "s-cemitt-ccytem",
+    "url": "https://www.morelos.gob.mx/ultimas-noticias/ratifica-ccytem-nombramientos-de-su-cuerpo-directivo",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Government identifies CeMITT as council directorate."
+  },
+  {
+    "id": "s-ccytem-fumec-2030",
+    "url": "https://www.morelos.gob.mx/ultimas-noticias/potencia-morelos-oportunidades-de-investigacion-innovacion-y-desarrollo-tecnologico",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Government reports FUMEC collaboration agreement through July 15 2030; follow-up entity candidate."
+  },
+  {
+    "id": "s-ccytem-cenidet",
+    "url": "https://www.morelos.gob.mx/ultimas-noticias/firman-convenio-ccytem-y-cenidet-para-fortalecer-la-innovacion-en-morelos",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Government reports collaboration with TecNM/Cenidet; research institution candidate."
   }
 ]

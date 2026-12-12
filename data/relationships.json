@@ -2806,5 +2806,131 @@
         "note": "Organizer report of ninth edition."
       }
     ]
+  },
+  {
+    "id": "foro-estudios-guerrero-organized_by-cocytieg",
+    "from_id": "foro-estudios-guerrero",
+    "to_id": "cocytieg",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-foro-estudios-guerrero",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Government announces 30th edition through council."
+      }
+    ]
+  },
+  {
+    "id": "pcyth-associated_with-citnova",
+    "from_id": "pcyth",
+    "to_id": "citnova",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-pcyth",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Council identified as responsible agency in state facilities service."
+      }
+    ]
+  },
+  {
+    "id": "centro-emprendimiento-citnova-associated_with-citnova",
+    "from_id": "centro-emprendimiento-citnova",
+    "to_id": "citnova",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-centro-emprendimiento-citnova",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Council identified as responsible agency."
+      }
+    ]
+  },
+  {
+    "id": "clustertim-associated_with-icti-michoacan",
+    "from_id": "clustertim",
+    "to_id": "icti-michoacan",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-clustertim-members",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Cluster lists institute; no legal membership inference."
+      }
+    ]
+  },
+  {
+    "id": "cemitt-part_of-ccytem",
+    "from_id": "cemitt",
+    "to_id": "ccytem",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cemitt-ccytem",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Government identifies directorate within council structure."
+      }
+    ]
+  },
+  {
+    "id": "saberes-emprendimiento-morelos-organized_by-ccytem",
+    "from_id": "saberes-emprendimiento-morelos",
+    "to_id": "ccytem",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-saberes-emprendimiento-morelos",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Government announces session through council."
+      }
+    ]
+  },
+  {
+    "id": "cumbre-innovacion-morelos-2026-associated_with-ccytem",
+    "from_id": "cumbre-innovacion-morelos-2026",
+    "to_id": "ccytem",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cumbre-innovacion-morelos-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Council coordinated event."
+      }
+    ]
   }
 ]

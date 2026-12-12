@@ -8454,5 +8454,534 @@
         "note": "Recurring automotive supplier forum; organizer documents ninth edition in 2022. No next date inferred."
       }
     ]
+  },
+  {
+    "id": "cocytieg",
+    "name": "Consejo de Ciencia, Tecnología e Innovación del Estado de Guerrero (COCYTIEG)",
+    "kind": "other",
+    "description": "State council promoting inclusive scientific research and technological innovation.",
+    "topics": [
+      "science policy",
+      "innovation"
+    ],
+    "scope": "regional",
+    "status": "active",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Guerrero",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or reported city; exact facility unverified"
+      }
+    ],
+    "website": "https://www.cocytieg.gob.mx/acercade",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cocytieg",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "State council promoting inclusive scientific research and technological innovation."
+      },
+      {
+        "source_id": "s-cocytieg-stem-2026",
+        "fields": [
+          "status"
+        ],
+        "note": "October 7 2026 government report documents STEM teacher training."
+      }
+    ]
+  },
+  {
+    "id": "gdg-acapulco",
+    "name": "GDG Acapulco",
+    "kind": "community",
+    "description": "Developer community with documented AI workshop announcements.",
+    "topics": [
+      "software",
+      "AI",
+      "training"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Guerrero",
+        "city": "Acapulco",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or reported city; exact facility unverified"
+      }
+    ],
+    "website": "https://gdg.community.dev/gdg-acapulco/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-gdg-acapulco",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Developer community with documented AI workshop announcements."
+      }
+    ]
+  },
+  {
+    "id": "foro-estudios-guerrero",
+    "name": "Foro de Estudios Sobre Guerrero",
+    "kind": "conference_series",
+    "description": "Research forum whose 30th edition was announced for November 2025 in Acapulco; location is edition-specific.",
+    "topics": [
+      "research",
+      "technology"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Guerrero",
+        "city": "Acapulco",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Announced 2025 edition city, not permanent headquarters"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-foro-estudios-guerrero",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations"
+        ],
+        "note": "Research forum whose 30th edition was announced for November 2025 in Acapulco; location is edition-specific."
+      }
+    ]
+  },
+  {
+    "id": "citnova",
+    "name": "Consejo de Ciencia, Tecnología e Innovación de Hidalgo (CITNOVA)",
+    "kind": "other",
+    "description": "State council responsible for scientific research, technological development, innovation and postgraduate policy.",
+    "topics": [
+      "science policy",
+      "innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Hidalgo",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or reported city; exact facility unverified"
+      }
+    ],
+    "website": "https://citnova.hidalgo.gob.mx/?p=1961",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-citnova",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "State council responsible for scientific research, technological development, innovation and postgraduate policy."
+      }
+    ]
+  },
+  {
+    "id": "pcyth",
+    "name": "Parque Científico y Tecnológico de Hidalgo",
+    "kind": "technology_park",
+    "description": "State service directory identifies office facilities for science and technology businesses.",
+    "topics": [
+      "technology infrastructure",
+      "entrepreneurship"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Hidalgo",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or reported city; exact facility unverified"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-pcyth",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations"
+        ],
+        "note": "State service directory identifies office facilities for science and technology businesses."
+      }
+    ]
+  },
+  {
+    "id": "centro-emprendimiento-citnova",
+    "name": "Centro de Innovación y Emprendimiento de Alto Impacto en Sectores Estratégicos",
+    "kind": "other",
+    "description": "State center offering collaborative spaces and technology entrepreneurship services.",
+    "topics": [
+      "entrepreneurship",
+      "innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Hidalgo",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or reported city; exact facility unverified"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-centro-emprendimiento-citnova",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations"
+        ],
+        "note": "State center offering collaborative spaces and technology entrepreneurship services."
+      }
+    ]
+  },
+  {
+    "id": "icti-michoacan",
+    "name": "Instituto de Ciencia, Tecnología e Innovación de Michoacán (ICTI)",
+    "kind": "other",
+    "description": "State institute with science outreach, innovation and research programs.",
+    "topics": [
+      "science policy",
+      "innovation"
+    ],
+    "scope": "regional",
+    "status": "active",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Michoacán",
+        "city": "Morelia",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or reported city; exact facility unverified"
+      }
+    ],
+    "website": "https://icti.michoacan.gob.mx/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-icti-michoacan",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "State institute with science outreach, innovation and research programs."
+      },
+      {
+        "source_id": "s-icti-michoacan-regions",
+        "fields": [
+          "status"
+        ],
+        "note": "September 29 2026 report documents outreach across 11 regions."
+      }
+    ]
+  },
+  {
+    "id": "clustertim",
+    "name": "Clúster de Tecnologías de la Información y Comunicaciones de Michoacán (ClusterTIM)",
+    "kind": "industry_cluster",
+    "description": "Technology industry association connecting companies, academic institutions, research centers and government.",
+    "topics": [
+      "IT",
+      "industry collaboration"
+    ],
+    "scope": "regional",
+    "status": "active",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Michoacán",
+        "city": "Morelia",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or reported city; exact facility unverified"
+      }
+    ],
+    "website": "https://clustertim.org/Incio",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-clustertim",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Technology industry association connecting companies, academic institutions, research centers and government."
+      },
+      {
+        "source_id": "s-clustertim-2026",
+        "fields": [
+          "status"
+        ],
+        "note": "February 25 2026 government report describes agreement and reports 30+ firms and 34 educational agreements."
+      },
+      {
+        "source_id": "s-clustertim-morelia",
+        "fields": [
+          "locations"
+        ],
+        "note": "Institutional agreement identifies association and Morelia location."
+      }
+    ]
+  },
+  {
+    "id": "congreso-ciencia-michoacan",
+    "name": "Congreso Estatal de Ciencia, Tecnología e Innovación de Michoacán",
+    "kind": "conference_series",
+    "description": "State science and technology congress; institute homepage identifies 21st edition.",
+    "topics": [
+      "research",
+      "science outreach"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Michoacán",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or reported city; exact facility unverified"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-congreso-ciencia-michoacan",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations"
+        ],
+        "note": "State science and technology congress; institute homepage identifies 21st edition."
+      }
+    ]
+  },
+  {
+    "id": "ccytem",
+    "name": "Consejo de Ciencia y Tecnología del Estado de Morelos (CCyTEM)",
+    "kind": "other",
+    "description": "Decentralized state science and technology council supporting research, training and innovation.",
+    "topics": [
+      "science policy",
+      "technology transfer"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Morelos",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or reported city; exact facility unverified"
+      }
+    ],
+    "website": "https://www.morelos.gob.mx/inicio/consejo-de-ciencia-y-tecnologia-del-estado-de-morelos",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ccytem",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Decentralized state science and technology council supporting research, training and innovation."
+      }
+    ]
+  },
+  {
+    "id": "cemitt",
+    "name": "Centro Morelense de Innovación y Transferencia Tecnológica (CeMITT)",
+    "kind": "research_institution",
+    "description": "Technology transfer center supporting prototyping, industrial property protection and commercialization.",
+    "topics": [
+      "technology transfer",
+      "prototyping"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Morelos",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or reported city; exact facility unverified"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cemitt",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations"
+        ],
+        "note": "Technology transfer center supporting prototyping, industrial property protection and commercialization."
+      }
+    ]
+  },
+  {
+    "id": "saberes-emprendimiento-morelos",
+    "name": "Saberes para el Emprendimiento",
+    "kind": "workshop_series",
+    "description": "Entrepreneurship learning series for technology businesses; government advertised a startup scaling session in 2026.",
+    "topics": [
+      "entrepreneurship",
+      "training"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Morelos",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or reported city; exact facility unverified"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-saberes-emprendimiento-morelos",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations"
+        ],
+        "note": "Entrepreneurship learning series for technology businesses; government advertised a startup scaling session in 2026."
+      }
+    ]
+  },
+  {
+    "id": "cumbre-innovacion-morelos-2026",
+    "name": "Cumbre Internacional de Innovación y Diplomacia Tecnológica Morelos 2026",
+    "kind": "event_edition",
+    "description": "Government reports completed 2026 summit linking technology firms to investors and international partners.",
+    "topics": [
+      "innovation",
+      "international collaboration"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Morelos",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or reported city; exact facility unverified"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cumbre-innovacion-morelos-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations"
+        ],
+        "note": "Government reports completed 2026 summit linking technology firms to investors and international partners."
+      }
+    ]
   }
 ]
