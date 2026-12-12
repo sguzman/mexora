@@ -3742,5 +3742,365 @@
         "note": "Chapter organizer."
       }
     ]
+  },
+  {
+    "id": "jsconf-mexico-2023-part-of-jsconf-mexico",
+    "from_id": "jsconf-mexico-2023",
+    "to_id": "jsconf-mexico",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-jsconf-mx-archive",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer identifies this edition as part of the series."
+      }
+    ]
+  },
+  {
+    "id": "jsconf-mexico-2024-part-of-jsconf-mexico",
+    "from_id": "jsconf-mexico-2024",
+    "to_id": "jsconf-mexico",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-jsconf-mx-archive",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer identifies this edition as part of the series."
+      }
+    ]
+  },
+  {
+    "id": "jsconf-mexico-2025-part-of-jsconf-mexico",
+    "from_id": "jsconf-mexico-2025",
+    "to_id": "jsconf-mexico",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-jsconf-mx-archive",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer identifies this edition as part of the series."
+      }
+    ]
+  },
+  {
+    "id": "jsconf-mexico-2026-part-of-jsconf-mexico",
+    "from_id": "jsconf-mexico-2026",
+    "to_id": "jsconf-mexico",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-jsconf-mx-archive",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer identifies this edition as part of the series."
+      }
+    ]
+  },
+  {
+    "id": "jsconf-mexico-2027-part-of-jsconf-mexico",
+    "from_id": "jsconf-mexico-2027",
+    "to_id": "jsconf-mexico",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-jsconf-mx-2027",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer identifies this edition as part of the series."
+      }
+    ]
+  },
+  {
+    "id": "bsides-cdmx-2018-part-of-bsides-cdmx",
+    "from_id": "bsides-cdmx-2018",
+    "to_id": "bsides-cdmx",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-bsides-cdmx-history",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer identifies this edition as part of the series."
+      }
+    ]
+  },
+  {
+    "id": "bsides-cdmx-2019-part-of-bsides-cdmx",
+    "from_id": "bsides-cdmx-2019",
+    "to_id": "bsides-cdmx",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-bsides-cdmx-history",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer identifies this edition as part of the series."
+      }
+    ]
+  },
+  {
+    "id": "bsides-cdmx-2023-part-of-bsides-cdmx",
+    "from_id": "bsides-cdmx-2023",
+    "to_id": "bsides-cdmx",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-bsides-cdmx-history",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer identifies this edition as part of the series."
+      }
+    ]
+  },
+  {
+    "id": "bsides-cdmx-2024-part-of-bsides-cdmx",
+    "from_id": "bsides-cdmx-2024",
+    "to_id": "bsides-cdmx",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-bsides-cdmx-history",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer identifies this edition as part of the series."
+      }
+    ]
+  },
+  {
+    "id": "bsides-cdmx-2025-part-of-bsides-cdmx",
+    "from_id": "bsides-cdmx-2025",
+    "to_id": "bsides-cdmx",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-bsides-cdmx-history",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer identifies this edition as part of the series."
+      }
+    ]
+  },
+  {
+    "id": "bsides-cdmx-2027-part-of-bsides-cdmx",
+    "from_id": "bsides-cdmx-2027",
+    "to_id": "bsides-cdmx",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-bsides-cdmx-2027",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer identifies this edition as part of the series."
+      }
+    ]
+  },
+  {
+    "id": "flisol-mexico-2026-part-of-flisol-mexico",
+    "from_id": "flisol-mexico-2026",
+    "to_id": "flisol-mexico",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-mexico-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer identifies this edition as part of the series."
+      }
+    ]
+  },
+  {
+    "id": "flisol-acayucan-2026-part-of-flisol-mexico",
+    "from_id": "flisol-acayucan-2026",
+    "to_id": "flisol-mexico",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-acayucan-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer identifies this edition as part of the series."
+      }
+    ]
+  },
+  {
+    "id": "flisol-acayucan-2026-part-of-flisol-mexico-2026",
+    "from_id": "flisol-acayucan-2026",
+    "to_id": "flisol-mexico-2026",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-acayucan-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Local edition of the 2026 festival."
+      }
+    ]
+  },
+  {
+    "id": "flisol-tecamac-2026-part-of-flisol-mexico",
+    "from_id": "flisol-tecamac-2026",
+    "to_id": "flisol-mexico",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-tecamac-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer identifies this edition as part of the series."
+      }
+    ]
+  },
+  {
+    "id": "flisol-tecamac-2026-part-of-flisol-mexico-2026",
+    "from_id": "flisol-tecamac-2026",
+    "to_id": "flisol-mexico-2026",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-tecamac-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Local edition of the 2026 festival."
+      }
+    ]
+  },
+  {
+    "id": "simposio-software-libre-mixteca-2026-part-of-simposio-software-libre-mixteca",
+    "from_id": "simposio-software-libre-mixteca-2026",
+    "to_id": "simposio-software-libre-mixteca",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-utm-simposio-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer identifies this edition as part of the series."
+      }
+    ]
+  },
+  {
+    "id": "flisol-acayucan-2026-organized-by-itsa-acayucan",
+    "from_id": "flisol-acayucan-2026",
+    "to_id": "itsa-acayucan",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-acayucan-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Academic institution organizing local FLISoL with its computing academy."
+      }
+    ]
+  },
+  {
+    "id": "flisol-tecamac-2026-hosted-by-ut-tecamac",
+    "from_id": "flisol-tecamac-2026",
+    "to_id": "ut-tecamac",
+    "kind": "hosted_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-tecamac-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "University hosting FLISoL activities."
+      }
+    ]
+  },
+  {
+    "id": "simposio-software-libre-mixteca-2026-organized-by-universidad-tecnologica-mixteca",
+    "from_id": "simposio-software-libre-mixteca-2026",
+    "to_id": "universidad-tecnologica-mixteca",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-utm-simposio-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "University publishing the program for its free-software symposium."
+      }
+    ]
   }
 ]
