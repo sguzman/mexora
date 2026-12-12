@@ -294,5 +294,202 @@
         "note": "Indexed official page describes technology projects and collaboration with productive-sector firms of varying sizes; no specific agreement or funding guaranteed."
       }
     ]
+  },
+  {
+    "id": "bsides-2027-content",
+    "entity_id": "bsides-cdmx-2027",
+    "kind": "collaboration",
+    "title": "Call for Content 2027",
+    "availability": "listed_open",
+    "deadline": "2027-04-17",
+    "cost": null,
+    "eligibility": "Original technical talks, workshops, specialized program tracks or competition challenges; Spanish or English.",
+    "url": "https://bsidescdmx.org/es/evento/2027/cfp/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-op-bsides-2027-content",
+        "fields": [
+          "title",
+          "kind",
+          "availability",
+          "url",
+          "eligibility",
+          "deadline"
+        ],
+        "note": "Direct organizer page states opening November 6 2026, submissions close April 17 2027; proposal link published. Actual form acceptance not tested."
+      }
+    ]
+  },
+  {
+    "id": "python-cdmx-speaker",
+    "entity_id": "python-cdmx",
+    "kind": "collaboration",
+    "title": "Propose a technical talk",
+    "availability": "route_listed",
+    "deadline": null,
+    "cost": null,
+    "eligibility": null,
+    "url": "https://www.pythoncdmx.org/comunidad/como-contribuir",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-op-python-cdmx-speaker",
+        "fields": [
+          "title",
+          "kind",
+          "availability",
+          "url"
+        ],
+        "note": "Direct contribution guide invites technical talks and case studies."
+      }
+    ]
+  },
+  {
+    "id": "python-cdmx-volunteer",
+    "entity_id": "python-cdmx",
+    "kind": "collaboration",
+    "title": "Volunteer with the community",
+    "availability": "route_listed",
+    "deadline": null,
+    "cost": null,
+    "eligibility": null,
+    "url": "https://www.pythoncdmx.org/comunidad/como-contribuir",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-op-python-cdmx-speaker",
+        "fields": [
+          "title",
+          "kind",
+          "availability",
+          "url"
+        ],
+        "note": "Direct contribution guide describes event organization, communications and website support."
+      }
+    ]
+  },
+  {
+    "id": "python-cdmx-development",
+    "entity_id": "python-cdmx",
+    "kind": "collaboration",
+    "title": "Contribute website and automation development",
+    "availability": "route_listed",
+    "deadline": null,
+    "cost": null,
+    "eligibility": null,
+    "url": "https://www.pythoncdmx.org/comunidad/como-contribuir",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-op-python-cdmx-speaker",
+        "fields": [
+          "title",
+          "kind",
+          "availability",
+          "url"
+        ],
+        "note": "Direct guide invites maintenance of website, tools and automations; no specific task availability verified."
+      }
+    ]
+  },
+  {
+    "id": "aniei-institutional-affiliation",
+    "entity_id": "aniei",
+    "kind": "membership",
+    "title": "Institutional affiliation application",
+    "availability": "route_listed",
+    "deadline": null,
+    "cost": "Enrollment fee required; amount not established",
+    "eligibility": "Institutions with IT degree programs operating at least two years.",
+    "url": "https://www.aniei.org.mx/como-asociarse/requisitos-de-afiliacion/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-op-aniei-institutional-affiliation",
+        "fields": [
+          "title",
+          "kind",
+          "availability",
+          "url",
+          "eligibility",
+          "cost"
+        ],
+        "note": "Direct requirements page describes institutional application, curricular records, fee and unanimous assembly approval."
+      }
+    ]
+  },
+  {
+    "id": "smia-student-chapters",
+    "entity_id": "smia-ai",
+    "kind": "membership",
+    "title": "Propose or join an AI student chapter",
+    "availability": "route_listed",
+    "deadline": null,
+    "cost": null,
+    "eligibility": "Undergraduate or postgraduate students in computing-related fields interested in AI; academic/professional coordination.",
+    "url": "https://smia.mx/inicio/smia_CapitulosEstudiantiles.php",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-op-smia-student-chapters",
+        "fields": [
+          "title",
+          "kind",
+          "availability",
+          "url",
+          "eligibility"
+        ],
+        "note": "Direct chapter page describes student membership and invites proposals for regional chapters."
+      }
+    ]
+  },
+  {
+    "id": "fmr-tmr2027-watch",
+    "entity_id": "fmr",
+    "kind": "event",
+    "title": "Torneo Mexicano de Robótica 2027 registration information",
+    "availability": "unknown",
+    "deadline": null,
+    "cost": null,
+    "eligibility": null,
+    "url": "https://femexrobotica.org/tmr2027/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-tmr-2027",
+        "fields": [
+          "title",
+          "kind",
+          "availability",
+          "url"
+        ],
+        "note": "Direct page states platform is being prepared, official call and enrollment calendar forthcoming; March 2027 announced."
+      }
+    ]
+  },
+  {
+    "id": "bsides-community",
+    "entity_id": "bsides-cdmx",
+    "kind": "collaboration",
+    "title": "Year-round security community",
+    "availability": "route_listed",
+    "deadline": null,
+    "cost": null,
+    "eligibility": null,
+    "url": "https://bsidescdmx.org/es/comunidad/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-op-bsides-community",
+        "fields": [
+          "title",
+          "kind",
+          "availability",
+          "url"
+        ],
+        "note": "Indexed official community page describes sharing projects, questions and collaboration; current acceptance not verified."
+      }
+    ]
   }
 ]

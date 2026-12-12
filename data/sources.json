@@ -3967,5 +3967,40 @@
     "kind": "primary_institutional_site",
     "accessed_on": "2026-12-12",
     "note": "Indexed official page describes technology projects and collaboration with productive-sector firms of varying sizes; no specific agreement or funding guaranteed."
+  },
+  {
+    "id": "s-op-bsides-2027-content",
+    "url": "https://bsidescdmx.org/es/evento/2027/cfp/",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-12",
+    "note": "Direct organizer page states opening November 6 2026, submissions close April 17 2027; proposal link published. Actual form acceptance not tested."
+  },
+  {
+    "id": "s-op-python-cdmx-speaker",
+    "url": "https://www.pythoncdmx.org/comunidad/como-contribuir",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-12",
+    "note": "Direct contribution guide invites technical talks and case studies."
+  },
+  {
+    "id": "s-op-aniei-institutional-affiliation",
+    "url": "https://www.aniei.org.mx/como-asociarse/requisitos-de-afiliacion/",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-12",
+    "note": "Direct requirements page describes institutional application, curricular records, fee and unanimous assembly approval."
+  },
+  {
+    "id": "s-op-smia-student-chapters",
+    "url": "https://smia.mx/inicio/smia_CapitulosEstudiantiles.php",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-12",
+    "note": "Direct chapter page describes student membership and invites proposals for regional chapters."
+  },
+  {
+    "id": "s-op-bsides-community",
+    "url": "https://bsidescdmx.org/es/comunidad/",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-12",
+    "note": "Indexed official community page describes sharing projects, questions and collaboration; current acceptance not verified."
   }
 ]
