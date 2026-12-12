@@ -4002,5 +4002,19 @@
     "kind": "primary_institutional_site",
     "accessed_on": "2026-12-12",
     "note": "Indexed official community page describes sharing projects, questions and collaboration; current acceptance not verified."
+  },
+  {
+    "id": "s-posadev-2026-participant-report",
+    "url": "https://es.linkedin.com/posts/aws-student-builder-group-at-univa_posadev2026-awsstudentbuildergroup-univa-activity-7533556109190582272--qb3",
+    "kind": "organizational_social_post",
+    "accessed_on": "2026-12-12",
+    "note": "Indexed retrospective post by participating AWS Student Builder Group at UNIVA states that it attended Posadev on November 28, 2026. Supports actual occurrence, not all advertised activities."
+  },
+  {
+    "id": "s-tmr-2026-uaz-results",
+    "url": "https://comunicacionsocial.uaz.edu.mx/estudiantes-de-la-uaz-destacan-en-el-torneo-mexicano-de-robotica-2026-con-podios-y-logros-nacionales/",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-12",
+    "note": "Indexed UAZ institutional report describes actual participation and competition results April 16–18 in San José Chiapa, Puebla."
   }
 ]

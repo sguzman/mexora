@@ -51,7 +51,7 @@ def run():
         page.locator("#q").fill("event-posadev-2026")
         page.get_by_role("button", name="View profile: Posadev 2026", exact=True).click()
         expect(page.get_by_role("dialog")).to_be_visible()
-        expect(page.locator("#profile-content")).to_contain_text("Announcement only")
+        expect(page.locator("#profile-content")).to_contain_text("completed")
         expect(page.locator("#profile-content")).to_contain_text("Claim-level evidence")
         page.locator("#profile-content details summary").first.click()
         page.get_by_role("button", name="Open related profile").first.click()

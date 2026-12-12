@@ -1,0 +1,191 @@
+{
+  "as_of": "2026-12-12",
+  "scope": "Targeted four-event search; two supported status updates; other past announcements retained without claiming a fresh search.",
+  "reviewed": [
+    {
+      "id": "event-posadev-2026",
+      "outcome": "completed",
+      "source_id": "s-posadev-2026-participant-report"
+    },
+    {
+      "id": "tmr-2026",
+      "outcome": "completed",
+      "source_id": "s-tmr-2026-uaz-results"
+    },
+    {
+      "id": "devfest-guadalajara-2026",
+      "outcome": "retain_announced",
+      "reason": "Organizer schedule and indirect retrospective search results; no direct institutional retrospective source verified."
+    },
+    {
+      "id": "xmedia-fest-2026",
+      "outcome": "retain_announced",
+      "reason": "Search returned schedule, not retrospective."
+    }
+  ],
+  "remaining": [
+    {
+      "id": "aniei-hackathon-2026",
+      "website": "https://www.aniei.org.mx/eventos-aniei/congreso-nacional-e-internacional/12-hackaton-aniei-2026/",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    },
+    {
+      "id": "xmedia-fest-2026",
+      "website": "https://2026.xmediafest.com/",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    },
+    {
+      "id": "devfest-guadalajara-2026",
+      "website": "https://gdg.community.dev/events/details/google-gdg-guadalajara-presents-devfest-2026/",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    },
+    {
+      "id": "devfest-campeche-2026",
+      "website": "https://www.devfestcampeche.com/",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    },
+    {
+      "id": "devfest-cancun-2026",
+      "website": "https://gdg.community.dev/events/details/google-gdg-cancun-presents-devfest-cancun-2026/",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    },
+    {
+      "id": "hack-maya-2026",
+      "website": "https://gdg.community.dev/events/details/google-gdg-cancun-presents-devfest-cancun-2026/",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    },
+    {
+      "id": "flisol-mexico-2026",
+      "website": "https://flisol.info/FLISOL2026/Mexico",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    },
+    {
+      "id": "flisol-acayucan-2026",
+      "website": "https://flisol.info/FLISOL2026/Mexico/Acayucan",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    },
+    {
+      "id": "flisol-tecamac-2026",
+      "website": "https://flisol.info/FLISOL2026/Mexico/EdoMex/Tec%C3%A1mac/UTTEC",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    },
+    {
+      "id": "simposio-software-libre-mixteca-2026",
+      "website": "https://simposio.utm.mx/",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    },
+    {
+      "id": "flisol-lapaz-bcs-2026",
+      "website": "https://flisol.info/FLISOL2026/Mexico/Baja%20California%20Sur,%20La%20Paz",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    },
+    {
+      "id": "flisol-unam-2026",
+      "website": "https://flisol.info/FLISOL2026/Mexico/CDMX/UNAM",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    },
+    {
+      "id": "flisol-toluca-2026",
+      "website": "https://flisol.info/FLISOL2026/Mexico/EdoMex/Toluca",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    },
+    {
+      "id": "flisol-ecatepec-2026",
+      "website": "https://flisol.info/FLISOL2026/Mexico/FLISOL2026/Mexico/EdoMex/Ecatepec",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    },
+    {
+      "id": "flisol-boca-del-rio-2026",
+      "website": "https://flisol.info/FLISOL2026/Mexico/FLISOL2026/Mexico/Veracruz/Boca%20del%20Rio",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    },
+    {
+      "id": "flisol-chalco-2026",
+      "website": "https://flisol.info/FLISOL2026/Mexico/FLISOL2026/M%C3%A9xico/EdoMex/Chalco/TESCHA",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    },
+    {
+      "id": "flisol-linuxcabal-2026",
+      "website": "https://flisol.info/FLISOL2026/Mexico/Guadalajara/LinuxCabal",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    },
+    {
+      "id": "flisol-tizayuca-2026",
+      "website": "https://flisol.info/FLISOL2026/Mexico/Hidalgo/Tizayuca",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    },
+    {
+      "id": "flisol-patzcuaro-2026",
+      "website": "https://flisol.info/FLISOL2026/Mexico/Michoacan/Patzcuaro/ITSPA",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    },
+    {
+      "id": "flisol-san-andres-tuxtla-2026",
+      "website": "https://flisol.info/FLISOL2026/Mexico/Veracruz/San%20Andr%C3%A9s%20Tuxtla",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    },
+    {
+      "id": "flisol-xalapa-2026",
+      "website": "https://flisol.info/FLISOL2026/Mexico/Veracruz/Xalapa",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    },
+    {
+      "id": "flisol-san-cristobal-2026",
+      "website": "https://cybersivxs.org/",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    },
+    {
+      "id": "gulag-congreso-2024",
+      "website": "https://www.gulag.org.mx/category/eventos.html",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    },
+    {
+      "id": "pycon-latam-2024",
+      "website": "https://2024.pylatam.org/",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    },
+    {
+      "id": "gnome-ccoss-2026",
+      "website": "https://events.gnome.org/event/409/overview",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    },
+    {
+      "id": "mexcir-2025",
+      "website": "https://femexrobotica.org/fmr/eventos/",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    },
+    {
+      "id": "mexcir-2026",
+      "website": "https://femexrobotica.org/mexcir2026/",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    },
+    {
+      "id": "ropec-2026",
+      "website": "https://enotice.vtools.ieee.org/public/202998",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    },
+    {
+      "id": "smta-guadalajara-expo-2026",
+      "website": "https://www.smtagdl.org/es",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    },
+    {
+      "id": "smta-guadalajara-foro-estudiantil-2026",
+      "website": "https://smta.org/events/EventDetails.aspx?group=&id=2091115",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    },
+    {
+      "id": "sea-inaoe-2026",
+      "website": "https://www-elec.inaoep.mx/~SEA/2026/",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    },
+    {
+      "id": "fism-2026",
+      "website": "https://trusthub.cidesi.com/en/eventos/",
+      "disposition": "retain_announced_pending_retrospective_evidence"
+    }
+  ],
+  "duplicate_url_policy": "retain separate claim records; no merge without reviewing all references",
+  "stale_entities": 0,
+  "stale_sources": 0
+}

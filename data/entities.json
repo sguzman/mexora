@@ -45,9 +45,16 @@
           "event_status"
         ],
         "note": "Classification from previously recorded source evidence: Organizer page advertises date, venue and software conference focus; actual occurrence not independently confirmed."
+      },
+      {
+        "source_id": "s-posadev-2026-participant-report",
+        "fields": [
+          "event_status"
+        ],
+        "note": "Indexed retrospective post by participating AWS Student Builder Group at UNIVA states that it attended Posadev on November 28, 2026. Supports actual occurrence, not all advertised activities."
       }
     ],
-    "event_status": "announced"
+    "event_status": "completed"
   },
   {
     "id": "linuxeros-zapopan",
@@ -14903,7 +14910,7 @@
     ],
     "website": "https://femexrobotica.org/tmr2026/index.php/tmr-2026/historia/",
     "last_reviewed": "2026-12-12",
-    "event_status": "announced",
+    "event_status": "completed",
     "start_date": "2026-04-16",
     "end_date": "2026-04-18",
     "evidence": [
@@ -14919,6 +14926,13 @@
           "end_date"
         ],
         "note": "Organizer history announces April dates and collaborating university; actual occurrence not established here."
+      },
+      {
+        "source_id": "s-tmr-2026-uaz-results",
+        "fields": [
+          "event_status"
+        ],
+        "note": "Indexed UAZ institutional report describes actual participation and competition results April 16–18 in San José Chiapa, Puebla."
       }
     ]
   },
