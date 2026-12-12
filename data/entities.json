@@ -18089,5 +18089,411 @@
         "note": "Supports campus researchers and inventors with institutional and intellectual property procedures."
       }
     ]
+  },
+  {
+    "id": "ipn",
+    "name": "Instituto Politécnico Nacional (IPN)",
+    "kind": "academic_unit",
+    "description": "Public higher education institution offering industrial and technical collaboration through DSETT.",
+    "topics": [
+      "technology transfer",
+      "innovation",
+      "entrepreneurship"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://www.ipn.mx/dsett/conocenos/mision-y-vision.html",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-ipn-institutional",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "website"
+        ],
+        "note": "Public higher education institution offering industrial and technical collaboration through DSETT."
+      }
+    ]
+  },
+  {
+    "id": "ipn-dsett",
+    "name": "Dirección de Servicios Empresariales y Transferencia Tecnológica (IPN)",
+    "kind": "other",
+    "description": "Provides business consultancy, training, certification, licensing and technology services to productive and social sectors.",
+    "topics": [
+      "technology transfer",
+      "innovation",
+      "entrepreneurship"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://www.ipn.mx/dsett/conocenos/mision-y-vision.html",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-ipn-institutional",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "website"
+        ],
+        "note": "Provides business consultancy, training, certification, licensing and technology services to productive and social sectors."
+      }
+    ]
+  },
+  {
+    "id": "ipn-diet",
+    "name": "Dirección de Incubación de Empresas Tecnológicas (IPN)",
+    "kind": "incubator",
+    "description": "Institutional incubation program under Modelo de Emprendimiento Politécnico 2024, directed to students, staff, researchers and the IPN community.",
+    "topics": [
+      "technology transfer",
+      "innovation",
+      "entrepreneurship"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://www.ipn.mx/diet/incubacion.html",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-ipn-diet-institutional",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "website"
+        ],
+        "note": "Institutional incubation program under Modelo de Emprendimiento Politécnico 2024, directed to students, staff, researchers and the IPN community."
+      }
+    ]
+  },
+  {
+    "id": "ipn-vitrina-tecnologica",
+    "name": "Vitrina Tecnológica IPN",
+    "kind": "public_program",
+    "description": "Technology showcase linked from the DSETT public services portal; catalog contents and access terms not individually reviewed.",
+    "topics": [
+      "technology transfer",
+      "innovation",
+      "entrepreneurship"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://www.ipn.mx/dsett/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-ipn-vitrina-tecnologica-institutional",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "website"
+        ],
+        "note": "Technology showcase linked from the DSETT public services portal; catalog contents and access terms not individually reviewed."
+      }
+    ]
+  },
+  {
+    "id": "tec-monterrey",
+    "name": "Tecnológico de Monterrey",
+    "kind": "academic_unit",
+    "description": "University with institutional technology transfer and entrepreneurship programs.",
+    "topics": [
+      "technology transfer",
+      "innovation",
+      "entrepreneurship"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://tecscience.tec.mx/es/negocios-innovacion/direccion-de-transferencia-de-tecnologia/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-tec-monterrey-institutional",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "website"
+        ],
+        "note": "University with institutional technology transfer and entrepreneurship programs."
+      }
+    ]
+  },
+  {
+    "id": "tec-dtt",
+    "name": "Dirección de Transferencia de Tecnología (Tec de Monterrey)",
+    "kind": "other",
+    "description": "Institutional transfer office describes spin-off creation, direct licensing and joint technology development with companies.",
+    "topics": [
+      "technology transfer",
+      "innovation",
+      "entrepreneurship"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://tecscience.tec.mx/es/negocios-innovacion/direccion-de-transferencia-de-tecnologia/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-tec-monterrey-institutional",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "website"
+        ],
+        "note": "Institutional transfer office describes spin-off creation, direct licensing and joint technology development with companies."
+      }
+    ]
+  },
+  {
+    "id": "tec-ieegl",
+    "name": "Instituto de Emprendimiento Eugenio Garza Lagüera",
+    "kind": "other",
+    "description": "Collaborates with the transfer office on business validation and market development of scientific spin-offs.",
+    "topics": [
+      "technology transfer",
+      "innovation",
+      "entrepreneurship"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://tecscience.tec.mx/es/negocios-innovacion/direccion-de-transferencia-de-tecnologia/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-tec-monterrey-institutional",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "website"
+        ],
+        "note": "Collaborates with the transfer office on business validation and market development of scientific spin-offs."
+      }
+    ]
+  },
+  {
+    "id": "distrito-innovacion-monterrey",
+    "name": "Distrito de Innovación Monterrey",
+    "kind": "other",
+    "description": "Innovation district with an institutional hub providing startup, research and prototyping spaces.",
+    "topics": [
+      "technology transfer",
+      "innovation",
+      "entrepreneurship"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://distritoinnovacionmonterrey.tec.mx/es/hub-innovacion-emprendimiento",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-distrito-innovacion-monterrey-institutional",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "website"
+        ],
+        "note": "Innovation district with an institutional hub providing startup, research and prototyping spaces."
+      }
+    ]
+  },
+  {
+    "id": "tec-hub-eduardo-garza",
+    "name": "HUB de Innovación y Emprendimiento Eduardo Garza T.",
+    "kind": "other",
+    "description": "Innovation hub providing spaces to develop, prototype and validate technology; access conditions not reviewed.",
+    "topics": [
+      "technology transfer",
+      "innovation",
+      "entrepreneurship"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://distritoinnovacionmonterrey.tec.mx/es/hub-innovacion-emprendimiento",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-distrito-innovacion-monterrey-institutional",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "website"
+        ],
+        "note": "Innovation hub providing spaces to develop, prototype and validate technology; access conditions not reviewed."
+      }
+    ]
+  },
+  {
+    "id": "uanl",
+    "name": "Universidad Autónoma de Nuevo León (UANL)",
+    "kind": "academic_unit",
+    "description": "University with institutional knowledge transfer and entrepreneurship functions.",
+    "topics": [
+      "technology transfer",
+      "innovation",
+      "entrepreneurship"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://www.uanl.mx/dependencias/direccion-de-transferencia-de-conocimiento/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-uanl-institutional",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "website"
+        ],
+        "note": "University with institutional knowledge transfer and entrepreneurship functions."
+      }
+    ]
+  },
+  {
+    "id": "uanl-dtc",
+    "name": "Dirección de Transferencia de Conocimiento (UANL)",
+    "kind": "other",
+    "description": "Coordinates protection, management, market validation and commercialization of university knowledge.",
+    "topics": [
+      "technology transfer",
+      "innovation",
+      "entrepreneurship"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://www.uanl.mx/dependencias/direccion-de-transferencia-de-conocimiento/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-uanl-institutional",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "website"
+        ],
+        "note": "Coordinates protection, management, market validation and commercialization of university knowledge."
+      }
+    ]
+  },
+  {
+    "id": "uanl-ciett",
+    "name": "Centro de Incubación de Empresas y Transferencia de Tecnología (CIETT)",
+    "kind": "other",
+    "description": "Institutional center supporting innovation, intellectual property, incubation and transfer to productive sectors; organizational relationship to DTC not established.",
+    "topics": [
+      "technology transfer",
+      "innovation",
+      "entrepreneurship"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://www.uanl.mx/dependencias/centro-de-incubacion-de-empresas-y-transferencia-de-tecnologia/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-uanl-ciett-institutional",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "website"
+        ],
+        "note": "Institutional center supporting innovation, intellectual property, incubation and transfer to productive sectors; organizational relationship to DTC not established."
+      }
+    ]
+  },
+  {
+    "id": "uanl-incubadora-aceleradora",
+    "name": "Incubadora y Aceleradora de Empresas (UANL)",
+    "kind": "incubator",
+    "description": "Supports small enterprises through advice, training, consultancy and financing guidance; eligibility and fees not verified.",
+    "topics": [
+      "technology transfer",
+      "innovation",
+      "entrepreneurship"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://propiedadindustrial.uanl.mx/incubadora-y-aceleradora-de-empresas/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-uanl-incubadora-aceleradora-institutional",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "website"
+        ],
+        "note": "Supports small enterprises through advice, training, consultancy and financing guidance; eligibility and fees not verified."
+      }
+    ]
+  },
+  {
+    "id": "uanl-dede",
+    "name": "Dirección de Emprendimiento y Desarrollo Empresarial (UANL)",
+    "kind": "other",
+    "description": "Promotes innovation culture, knowledge networks, funding strategies and business development.",
+    "topics": [
+      "technology transfer",
+      "innovation",
+      "entrepreneurship"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://www.uanl.mx/dependencias/direccion-de-emprendimiento-y-desarrollo-empresarial/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-uanl-dede-institutional",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "website"
+        ],
+        "note": "Promotes innovation culture, knowledge networks, funding strategies and business development."
+      }
+    ]
   }
 ]
