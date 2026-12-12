@@ -1,0 +1,583 @@
+{
+  "date": "2026-12-12",
+  "basis": "Stored evidence notes only; original URLs not reopened in this pass. Stable IDs intentionally retained; kind is authoritative.",
+  "changes": [
+    {
+      "id": "mdc-collaborated-with-gdg-gdl-2026",
+      "previous_kind": "partnered_with",
+      "new_kind": "event_collaboration",
+      "evidence": [
+        {
+          "source_id": "s-mdc-gdg-coding",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Event-specific coding session collaboration; not a standing partnership."
+        }
+      ]
+    },
+    {
+      "id": "chidas-tech-cloud-native-cdmx-posada-404",
+      "previous_kind": "partnered_with",
+      "new_kind": "event_collaboration",
+      "evidence": [
+        {
+          "source_id": "s-chidas-tech",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Jointly announced December 17 event with FinOps Foundation Mexico; event-specific planned collaboration, not standing partnership or completed event."
+        }
+      ]
+    },
+    {
+      "id": "nexis-collaborates-oaxaca-ciberseguro",
+      "previous_kind": "partnered_with",
+      "new_kind": "listed_ally",
+      "evidence": [
+        {
+          "source_id": "s-nexis-alliances",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed collaborator; specific joint event also documented."
+        }
+      ]
+    },
+    {
+      "id": "nexis-collaborates-linuxeros",
+      "previous_kind": "partnered_with",
+      "new_kind": "listed_ally",
+      "evidence": [
+        {
+          "source_id": "s-nexis-alliances",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed community collaborator; no formal membership inferred."
+        }
+      ]
+    },
+    {
+      "id": "python-cdmx-pytalavera-alliance",
+      "previous_kind": "partnered_with",
+      "new_kind": "listed_ally",
+      "evidence": [
+        {
+          "source_id": "s-python-cdmx-alliances",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed community ally."
+        }
+      ]
+    },
+    {
+      "id": "python-cdmx-sudo-alliance",
+      "previous_kind": "partnered_with",
+      "new_kind": "listed_ally",
+      "evidence": [
+        {
+          "source_id": "s-python-cdmx-alliances",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed community ally."
+        }
+      ]
+    },
+    {
+      "id": "python-cdmx-fedora-alliance",
+      "previous_kind": "partnered_with",
+      "new_kind": "listed_ally",
+      "evidence": [
+        {
+          "source_id": "s-python-cdmx-alliances",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed community ally."
+        }
+      ]
+    },
+    {
+      "id": "playas-guayaba-anniversary",
+      "previous_kind": "partnered_with",
+      "new_kind": "event_collaboration",
+      "evidence": [
+        {
+          "source_id": "s-guayaba-playas",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Seventh anniversary event alliance only."
+        }
+      ]
+    },
+    {
+      "id": "playas-proyecto-ada-anniversary",
+      "previous_kind": "partnered_with",
+      "new_kind": "event_collaboration",
+      "evidence": [
+        {
+          "source_id": "s-proyecto-ada",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Seventh anniversary event alliance only."
+        }
+      ]
+    },
+    {
+      "id": "j4g-jug-joint-meetup",
+      "previous_kind": "partnered_with",
+      "new_kind": "event_collaboration",
+      "evidence": [
+        {
+          "source_id": "s-j4guanatos",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Joint meetup July 2025; event-specific."
+        }
+      ]
+    },
+    {
+      "id": "canieti-occidente-collab-ijalti",
+      "previous_kind": "partnered_with",
+      "new_kind": "project_collaboration",
+      "evidence": [
+        {
+          "source_id": "s-it-talent-2024",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Joint 2024 study."
+        }
+      ]
+    },
+    {
+      "id": "canieti-occidente-collab-coecytjal",
+      "previous_kind": "partnered_with",
+      "new_kind": "project_support",
+      "evidence": [
+        {
+          "source_id": "s-it-talent-2024",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Study supported through state council."
+        }
+      ]
+    },
+    {
+      "id": "canieti-occidente-collab-cadelec",
+      "previous_kind": "partnered_with",
+      "new_kind": "project_collaboration",
+      "evidence": [
+        {
+          "source_id": "s-jalisco-supplier-crusade",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Named collaborators on supplier development initiative."
+        }
+      ]
+    },
+    {
+      "id": "cadelec-collab-tooling-cluster-jalisco",
+      "previous_kind": "partnered_with",
+      "new_kind": "project_collaboration",
+      "evidence": [
+        {
+          "source_id": "s-jalisco-supplier-crusade",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Named collaborators on supplier development initiative."
+        }
+      ]
+    },
+    {
+      "id": "redi-jalisco-collab-plai",
+      "previous_kind": "partnered_with",
+      "new_kind": "listed_service",
+      "evidence": [
+        {
+          "source_id": "s-redi-jalisco",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "PLAi listed among REDi offerings; no governance inference."
+        }
+      ]
+    },
+    {
+      "id": "sedeco-jalisco-partnered-with-claut-jalisco",
+      "previous_kind": "partnered_with",
+      "new_kind": "project_collaboration",
+      "evidence": [
+        {
+          "source_id": "s-jalisco-supplier-crusade",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Supplier development initiative collaboration."
+        }
+      ]
+    },
+    {
+      "id": "claut-jalisco-partnered-with-canieti-occidente",
+      "previous_kind": "partnered_with",
+      "new_kind": "project_collaboration",
+      "evidence": [
+        {
+          "source_id": "s-jalisco-supplier-crusade",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Supplier development initiative collaboration."
+        }
+      ]
+    },
+    {
+      "id": "amiti-partnered-with-alianza-mexico-ciberseguro",
+      "previous_kind": "partnered_with",
+      "new_kind": "listed_ally",
+      "evidence": [
+        {
+          "source_id": "s-amcs-allies",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed ally."
+        }
+      ]
+    },
+    {
+      "id": "canieti-partnered-with-alianza-mexico-ciberseguro",
+      "previous_kind": "partnered_with",
+      "new_kind": "listed_ally",
+      "evidence": [
+        {
+          "source_id": "s-amcs-allies",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed ally."
+        }
+      ]
+    },
+    {
+      "id": "alapsi-partnered-with-alianza-mexico-ciberseguro",
+      "previous_kind": "partnered_with",
+      "new_kind": "listed_ally",
+      "evidence": [
+        {
+          "source_id": "s-amcs-allies-recheck",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed organizational ally; no formal membership or permanence inferred."
+        }
+      ]
+    },
+    {
+      "id": "ciapem-partnered-with-alianza-mexico-ciberseguro",
+      "previous_kind": "partnered_with",
+      "new_kind": "listed_ally",
+      "evidence": [
+        {
+          "source_id": "s-amcs-allies-recheck",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed organizational ally; no formal membership or permanence inferred."
+        }
+      ]
+    },
+    {
+      "id": "centro-mexico-digital-partnered-with-alianza-mexico-ciberseguro",
+      "previous_kind": "partnered_with",
+      "new_kind": "listed_ally",
+      "evidence": [
+        {
+          "source_id": "s-amcs-allies-recheck",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed organizational ally; no formal membership or permanence inferred."
+        }
+      ]
+    },
+    {
+      "id": "consejosi-partnered-with-alianza-mexico-ciberseguro",
+      "previous_kind": "partnered_with",
+      "new_kind": "listed_ally",
+      "evidence": [
+        {
+          "source_id": "s-amcs-allies-recheck",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed organizational ally; no formal membership or permanence inferred."
+        }
+      ]
+    },
+    {
+      "id": "fiadi-partnered-with-alianza-mexico-ciberseguro",
+      "previous_kind": "partnered_with",
+      "new_kind": "listed_ally",
+      "evidence": [
+        {
+          "source_id": "s-amcs-allies-recheck",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed organizational ally; no formal membership or permanence inferred."
+        }
+      ]
+    },
+    {
+      "id": "fintech-mexico-partnered-with-alianza-mexico-ciberseguro",
+      "previous_kind": "partnered_with",
+      "new_kind": "listed_ally",
+      "evidence": [
+        {
+          "source_id": "s-amcs-allies-recheck",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed organizational ally; no formal membership or permanence inferred."
+        }
+      ]
+    },
+    {
+      "id": "ciapem-partnered-with-centro-mexico-digital",
+      "previous_kind": "partnered_with",
+      "new_kind": "event_collaboration",
+      "evidence": [
+        {
+          "source_id": "s-ciapem-events",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Joint accessibility seminar, event-specific."
+        }
+      ]
+    },
+    {
+      "id": "consejosi-partnered-with-amiti",
+      "previous_kind": "partnered_with",
+      "new_kind": "documented_agreement",
+      "evidence": [
+        {
+          "source_id": "s-consejosi-amiti-agreement",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Historical agreement, current validity unknown."
+        }
+      ]
+    },
+    {
+      "id": "amcid-partnered-with-alianza-mexico-ciberseguro",
+      "previous_kind": "partnered_with",
+      "new_kind": "listed_ally",
+      "evidence": [
+        {
+          "source_id": "s-amcs-allies-2026-12-11",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed ally."
+        }
+      ]
+    },
+    {
+      "id": "comea-partnered-with-femia",
+      "previous_kind": "partnered_with",
+      "new_kind": "documented_agreement",
+      "evidence": [
+        {
+          "source_id": "s-comea",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Agreement signed at FAMEX 2021; joint vocational orientation program described."
+        }
+      ]
+    },
+    {
+      "id": "aditech-chiapas-partnered-with-cluster-ti-chiapas",
+      "previous_kind": "partnered_with",
+      "new_kind": "documented_agreement",
+      "evidence": [
+        {
+          "source_id": "s-aditech-cluster-agreement",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Documented agreement April 2025; current validity not independently established."
+        }
+      ]
+    },
+    {
+      "id": "clustec-tlaxcala-partnered-with-csoftmty",
+      "previous_kind": "partnered_with",
+      "new_kind": "documented_agreement",
+      "evidence": [
+        {
+          "source_id": "s-clustec-csoftmty-agreement",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Historical signed agreement."
+        }
+      ]
+    },
+    {
+      "id": "area-71-partnered-with-secihti-yucatan",
+      "previous_kind": "partnered_with",
+      "new_kind": "documented_agreement",
+      "evidence": [
+        {
+          "source_id": "s-area-71",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "2026 signed agreement."
+        }
+      ]
+    },
+    {
+      "id": "area-71-partnered-with-canieti-sede-sureste",
+      "previous_kind": "partnered_with",
+      "new_kind": "documented_agreement",
+      "evidence": [
+        {
+          "source_id": "s-area-71",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Joint collaboration agreement, not formal membership."
+        }
+      ]
+    }
+  ],
+  "remaining_partnered_with": [
+    {
+      "id": "hacking-hub-partnered-with-sicyt-jalisco",
+      "evidence": [
+        {
+          "source_id": "s-hacking-hub",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Organizer describes state ministry alliance; historical timing not verified."
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "supported_promotion_of": 40,
+    "event_collaboration": 6,
+    "listed_ally": 14,
+    "hosted_at": 4,
+    "edition_of": 1,
+    "organized_by": 61,
+    "project_collaboration": 5,
+    "project_support": 1,
+    "listed_service": 1,
+    "part_of": 141,
+    "member_of": 17,
+    "associated_with": 40,
+    "partnered_with": 1,
+    "documented_agreement": 6,
+    "hosted_by": 4,
+    "promotes": 3,
+    "lists_as_friendly_community": 11,
+    "held_at": 1,
+    "chapter_of": 2,
+    "supports": 1,
+    "endorses": 2,
+    "participates_in": 2,
+    "located_at": 1,
+    "represented_by": 19,
+    "has_constituent": 3,
+    "has_consortium_member": 3,
+    "coordinated_by": 1,
+    "collaborates_with": 1,
+    "lists": 5,
+    "operated_by": 1,
+    "sponsors": 1
+  }
+}
