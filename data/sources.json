@@ -3638,5 +3638,82 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-12",
     "note": "Indexed institution service page describes analytical and metrological services for agroindustry."
+  },
+  {
+    "id": "s-unam-cvtt-institutional",
+    "url": "https://vinculacion.unam.mx/quienes-somos/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Official indexed institutional page supports the stated organizational function; service terms not independently verified."
+  },
+  {
+    "id": "s-unam-dst-institutional",
+    "url": "https://vinculacion.unam.mx/direccion-de-servicios-tecnologicos/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Official indexed institutional page supports the stated organizational function; service terms not independently verified."
+  },
+  {
+    "id": "s-unam-dtt-institutional",
+    "url": "https://vinculacion.unam.mx/direccion-de-transferencia-tecnologica/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Official indexed institutional page supports the stated organizational function; service terms not independently verified."
+  },
+  {
+    "id": "s-enlace-unam-institutional",
+    "url": "https://enlace.unam.mx/quienes-somos/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Official indexed institutional page supports the stated organizational function; service terms not independently verified."
+  },
+  {
+    "id": "s-unam-red-vinculadores-institutional",
+    "url": "https://cognos.unam.mx/inicio/red_vinculadores",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Official indexed institutional page supports the stated organizational function; service terms not independently verified."
+  },
+  {
+    "id": "s-innovaunam-institutional",
+    "url": "https://www.unam.mx/vinculacion/academicos/incubadora-de-empresas",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Official indexed institutional page supports the stated organizational function; service terms not independently verified."
+  },
+  {
+    "id": "s-udg-institutional",
+    "url": "https://www.udg.mx/vicerrectoria-ejecutiva/VAAI/CGV?q=es%2Fvicerrectoria-ejecutiva%2FVAAI%2FCGV",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Official indexed institutional page supports the stated organizational function; service terms not independently verified."
+  },
+  {
+    "id": "s-udg-cttc-institutional",
+    "url": "https://cgv.udg.mx/coordinacion-de-transferencia-tecnologica-y-del-conocimiento",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Official indexed institutional page supports the stated organizational function; service terms not independently verified."
+  },
+  {
+    "id": "s-udg-ueapi-institutional",
+    "url": "https://cgv.udg.mx/unidad-de-estudios-y-analisis-de-propiedad-intelectual",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Official indexed institutional page supports the stated organizational function; service terms not independently verified."
+  },
+  {
+    "id": "s-udg-uiesd-institutional",
+    "url": "https://cgv.udg.mx/unidad-de-inversion-y-enlace-con-sectores-de-desarrollo",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Official indexed institutional page supports the stated organizational function; service terms not independently verified."
+  },
+  {
+    "id": "s-cutonala-institutional",
+    "url": "https://cutonala.udg.mx/coordinacion_investigacion/transferencia-cientifica",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Official indexed institutional page supports the stated organizational function; service terms not independently verified."
   }
 ]
