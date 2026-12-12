@@ -33,13 +33,13 @@
     "id": "C05",
     "name": "Events and learning",
     "acceptance": "Recurring conferences, workshops, hackathons, meetup series and calendars; distinguish editions",
-    "status": "active"
+    "status": "complete"
   },
   {
     "id": "C06",
     "name": "Research and industry interfaces",
     "acceptance": "Labs, universities, tech parks, accelerators and public programs with ecosystem-facing activities",
-    "status": "queued"
+    "status": "active"
   },
   {
     "id": "C07",
