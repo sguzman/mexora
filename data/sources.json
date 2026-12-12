@@ -3827,5 +3827,26 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-12",
     "note": "Institutional indexed page supports documented functions; current access terms not tested."
+  },
+  {
+    "id": "s-zapopan-reto-15",
+    "url": "https://www.zapopan.gob.mx/v3/inclusion/noticias/reto-zapopan-abre-convocatoria-extendida-para-su-15a-generacion",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Municipal government identifies its entrepreneurship directorate as program operator."
+  },
+  {
+    "id": "s-zapopan-reto-programs",
+    "url": "https://www.zapopan.gob.mx/v3/noticias/lanza-zapopan-convocatoria-para-participar-en-programas-de-emprendimiento",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Municipality identifies LIN Zapopan as a program of Unidad Reto Zapopan and describes prototyping facilities."
+  },
+  {
+    "id": "s-plai-creativa-2026",
+    "url": "https://conectar.plai.mx/convocatoria-detalle/Creativa%20GDL%202026",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Institutional listing identifies Guadalajara entrepreneurship directorate as organizer of 2026 call."
   }
 ]
