@@ -1,3 +1,5 @@
 # C09 atlas implementation
 
 Network explorer: deterministic one-hop neighborhood, ten neighbors per page, directed edges grouped by neighbor with bidirectional arrows if both directions exist. The list preserves individual kinds, direction and evidence; accessible native controls provide the same navigation as the visual graph. Directory filters constrain the central selection; neighbors outside filters remain visible unless restricted. Visual graph position is schematic, not geographic, and degree is not influence. No dependencies. Next: sourced geographic reference layer, precision-aware regional view and profile links; unknown/online alternatives. Browser QA pending.
+
+State atlas: locally vendored Natural Earth polygons, exact 32-state name join, filtered association counts, clickable state boundaries and native state buttons, explicit unknown-state option. State selection changes shared directory filters. No institutional point locations inferred. GeoJSON institutional export remains unchanged. See data/geography/README.md for source and transformations. Browser and geography validation added to CI; new run pending.

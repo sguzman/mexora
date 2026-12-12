@@ -19,6 +19,8 @@ jobs:
           node --check web/app.mjs
           node --check web/core.mjs
           node --check web/network.mjs
+          node --check web/atlas.mjs
+          python3 scripts/check-geography.py
           node scripts/check-directory.mjs
 
   browser:

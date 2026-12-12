@@ -67,6 +67,15 @@ def run():
         page.locator("#network-direction").select_option("all")
         page.locator("#network-list .network-row").first.get_by_role("button", name="Explore connections").click()
         expect(page.locator("#network-center")).not_to_have_value("event-posadev-2026")
+        expect(page.locator("#atlas-map svg path")).to_have_count(32)
+        expect(page.locator("#atlas-list button")).to_have_count(32)
+        page.locator('#atlas-list button[data-state="Jalisco"]').click()
+        expect(page.locator("#state")).to_have_value("Jalisco")
+        expect(page.locator("#atlas-map path.selected")).to_have_count(1)
+        page.locator("#atlas-unknown").click()
+        expect(page.locator("#state")).to_have_value("__unknown")
+        page.locator("#atlas-clear").click()
+        expect(page.locator("#state")).to_have_value("")
         for width in (390, 768, 1440):
             page.set_viewport_size({"width": width, "height": 900})
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), f"horizontal overflow at {width}"
