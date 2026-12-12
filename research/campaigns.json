@@ -51,13 +51,13 @@
     "id": "C08",
     "name": "Directory and analysis",
     "acceptance": "Searchable profiles, filters, coverage dashboard, sector and regional summaries, exports",
-    "status": "active"
+    "status": "complete"
   },
   {
     "id": "C09",
     "name": "Map and graph",
     "acceptance": "Geographic precision-aware map and organization relationship graph",
-    "status": "queued"
+    "status": "active"
   },
   {
     "id": "C10",

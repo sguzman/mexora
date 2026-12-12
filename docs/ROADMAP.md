@@ -10,8 +10,8 @@ The data registry is authoritative; map, graph, reports, directory and calendar 
 - **C05 — Events and learning** (complete): Recurring conferences, workshops, hackathons, meetup series and calendars; distinguish editions.
 - **C06 — Research and industry interfaces** (complete): Labs, universities, tech parks, accelerators and public programs with ecosystem-facing activities.
 - **C07 — Relationships** (complete): Evidence-backed membership, chapter, organizing, venue, sponsor and partnership edges.
-- **C08 — Directory and analysis** (active): Searchable profiles, filters, coverage dashboard, sector and regional summaries, exports.
-- **C09 — Map and graph** (queued): Geographic precision-aware map and organization relationship graph.
+- **C08 — Directory and analysis** (complete): Searchable profiles, filters, coverage dashboard, sector and regional summaries, exports.
+- **C09 — Map and graph** (active): Geographic precision-aware map and organization relationship graph.
 - **C10 — Participation and opportunities** (queued): Public calls, memberships, workshops, grants and collaboration routes; no outreach without approval.
 - **C11 — Quality and refresh** (queued): Deduplication, stale records, event lifecycle and coverage audits.
 
