@@ -5344,5 +5344,239 @@
         "note": "Conference site names section as organizer."
       }
     ]
+  },
+  {
+    "id": "smta-guadalajara-chapter-of-smta",
+    "from_id": "smta-guadalajara",
+    "to_id": "smta",
+    "kind": "chapter_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-smta-gdl-chapter",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official chapter directory."
+      }
+    ]
+  },
+  {
+    "id": "smta-juarez-chapter-of-smta",
+    "from_id": "smta-juarez",
+    "to_id": "smta",
+    "kind": "chapter_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-smta-juarez-chapter",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official chapter directory."
+      }
+    ]
+  },
+  {
+    "id": "smta-guadalajara-expo-organized-by-smta",
+    "from_id": "smta-guadalajara-expo",
+    "to_id": "smta",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-smta-gdl-expo-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official site names SMTA presenter."
+      }
+    ]
+  },
+  {
+    "id": "smta-guadalajara-expo-2025-part-of-smta-guadalajara-expo",
+    "from_id": "smta-guadalajara-expo-2025",
+    "to_id": "smta-guadalajara-expo",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-smta-gdl-expo-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Edition of named program."
+      }
+    ]
+  },
+  {
+    "id": "smta-guadalajara-expo-2026-part-of-smta-guadalajara-expo",
+    "from_id": "smta-guadalajara-expo-2026",
+    "to_id": "smta-guadalajara-expo",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-smta-gdl-expo-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Edition of named program."
+      }
+    ]
+  },
+  {
+    "id": "smta-guadalajara-foro-estudiantil-2026-organized-by-smta-guadalajara",
+    "from_id": "smta-guadalajara-foro-estudiantil-2026",
+    "to_id": "smta-guadalajara",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-smta-gdl-student-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Chapter presents forum."
+      }
+    ]
+  },
+  {
+    "id": "sea-inaoe-organized-by-inaoe",
+    "from_id": "sea-inaoe",
+    "to_id": "inaoe",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-sea-inaoe-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "INAOE electronics coordination organizes seminar."
+      }
+    ]
+  },
+  {
+    "id": "sea-inaoe-2025-part-of-sea-inaoe",
+    "from_id": "sea-inaoe-2025",
+    "to_id": "sea-inaoe",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-sea-inaoe-2025",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Edition of named program."
+      }
+    ]
+  },
+  {
+    "id": "sea-inaoe-2026-part-of-sea-inaoe",
+    "from_id": "sea-inaoe-2026",
+    "to_id": "sea-inaoe",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-sea-inaoe-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Edition of named program."
+      }
+    ]
+  },
+  {
+    "id": "ieee-puebla-section-supports-sea-inaoe-2026",
+    "from_id": "ieee-puebla-section",
+    "to_id": "sea-inaoe-2026",
+    "kind": "supports",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-sea-inaoe-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Named supporting IEEE section."
+      }
+    ]
+  },
+  {
+    "id": "ieee-sice-sii-2026-part-of-ieee-sice-sii",
+    "from_id": "ieee-sice-sii-2026",
+    "to_id": "ieee-sice-sii",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-sii-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Edition of named program."
+      }
+    ]
+  },
+  {
+    "id": "fmr-endorses-ieee-sice-sii-2026",
+    "from_id": "fmr",
+    "to_id": "ieee-sice-sii-2026",
+    "kind": "endorses",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-sii-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Explicitly listed among endorsers."
+      }
+    ]
+  },
+  {
+    "id": "coqhcyt-endorses-ieee-sice-sii-2026",
+    "from_id": "coqhcyt",
+    "to_id": "ieee-sice-sii-2026",
+    "kind": "endorses",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-sii-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Explicitly listed among endorsers."
+      }
+    ]
   }
 ]
