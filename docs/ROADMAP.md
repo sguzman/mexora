@@ -3,12 +3,12 @@
 The data registry is authoritative; map, graph, reports, directory and calendar are derived views. Do not build a polished frontend before testing the data model on a representative sample.
 
 - **C00 — Bootstrap** (complete): Schema, research protocol, source registry, validator and handoff.
-- **C01 — Posadev network** (active): Resolve all 47 source leads; distinguish events, organizations, sponsors and affiliations; record unresolved cases.
-- **C02 — Jalisco ecosystem** (queued): Research regional coalitions, chambers, associations, communities, conferences and workshops across municipalities.
-- **C03 — National umbrella organizations** (queued): Trade bodies, engineering societies, alliances, industry clusters and national professional networks.
-- **C04 — Regional coverage** (queued): Audit all 32 federal entities; search capitals and secondary cities; document gaps.
-- **C05 — Events and learning** (queued): Recurring conferences, workshops, hackathons, meetup series and calendars; distinguish editions.
-- **C06 — Research and industry interfaces** (queued): Labs, universities, tech parks, accelerators and public programs with ecosystem-facing activities.
+- **C01 — Posadev network** (complete): Resolve all 47 source leads; distinguish events, organizations, sponsors and affiliations; record unresolved cases.
+- **C02 — Jalisco ecosystem** (complete): Research regional coalitions, chambers, associations, communities, conferences and workshops across municipalities.
+- **C03 — National umbrella organizations** (complete): Trade bodies, engineering societies, alliances, industry clusters and national professional networks.
+- **C04 — Regional coverage** (complete): Audit all 32 federal entities; search capitals and secondary cities; document gaps.
+- **C05 — Events and learning** (complete): Recurring conferences, workshops, hackathons, meetup series and calendars; distinguish editions.
+- **C06 — Research and industry interfaces** (active): Labs, universities, tech parks, accelerators and public programs with ecosystem-facing activities.
 - **C07 — Relationships** (queued): Evidence-backed membership, chapter, organizing, venue, sponsor and partnership edges.
 - **C08 — Directory and analysis** (queued): Searchable profiles, filters, coverage dashboard, sector and regional summaries, exports.
 - **C09 — Map and graph** (queued): Geographic precision-aware map and organization relationship graph.
