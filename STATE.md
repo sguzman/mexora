@@ -16,3 +16,5 @@ Acceptance: evidence-backed membership, chapter, organizing, venue, sponsor and 
 
 # C08 checkpoint — 2026-12-12
 C07 final CI passed (49021401540). Static directory foundation implemented: root index, responsive stylesheet, pure search/filter model, 36-record pagination, native profile dialog, source evidence, directed related profiles and registry metrics. No data changes, no dependencies or deployment. JS core smoke checks executed in connector runtime; Node tests and syntax checks added to CI, not yet run. Browser QA not performed. Next: coverage dashboard, regional and sector summaries, filtered CSV/JSON/precision-aware GeoJSON exports; then browser QA and close C08. See docs/DIRECTORY.md.
+
+C08 analytics/export checkpoint: prior CI #85 passed (49022873525). Added filtered state/topic/kind summaries, full coverage notes, CSV/JSON bundle/GeoJSON export, formula-safe CSV cells, no inferred coordinates. Connector-runtime pure-function checks passed against canonical data; expanded Node tests await CI. No registry changes. Next: browser smoke and accessibility QA, fix defects, close C08 after verification. No deployment.
