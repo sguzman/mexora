@@ -3379,5 +3379,75 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-12",
     "note": "Organizer lists January 11–14 Cancun venue and endorsers; November retrospective establishes occurrence."
+  },
+  {
+    "id": "s-rustmx-official",
+    "url": "https://rustmx.github.io/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Community website identifies Mexican Rust community."
+  },
+  {
+    "id": "s-rustmx-meetup",
+    "url": "https://www.meetup.com/rust-mx/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Community group identifies Mexico City and Rust knowledge exchange."
+  },
+  {
+    "id": "s-pythonistas-gdl-about",
+    "url": "https://pythonistas-gdl.org/acerca-de.html",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Community describes volunteer nonprofit organization."
+  },
+  {
+    "id": "s-pythonistas-gdl-home",
+    "url": "https://pythonistas-gdl.org/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Community homepage identifies Guadalajara and meeting history."
+  },
+  {
+    "id": "s-pyladies-cuernavaca-about",
+    "url": "https://pyladies-cuernavaca.quarto.pub/web/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Local chapter identifies computational bioinformatics focus."
+  },
+  {
+    "id": "s-pyladies-cuernavaca-intro",
+    "url": "https://pyladies-cuernavaca.quarto.pub/web/talleres/intro.html",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "First meetup material describes last-Friday monthly workshop cadence; current cadence not re-established."
+  },
+  {
+    "id": "s-cce-2026-home",
+    "url": "https://cce.cinvestav.mx/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Official conference page identifies 23rd CCE edition and Cinvestav."
+  },
+  {
+    "id": "s-cce-2026-schedule",
+    "url": "https://cce.cinvestav.mx/index.php/technical-program/cce-2026/schedule-cce-2026-html.html",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Technical schedule identifies September 9 session and EDS student branch participation."
+  },
+  {
+    "id": "s-ieee-eds-cinvestav-seminars",
+    "url": "https://events.vtools.ieee.org/m/559054",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Third 2026 seminar cycle invitation names EDS student chapter and SEES collaboration."
+  },
+  {
+    "id": "s-ieee-eds-cinvestav-fourth",
+    "url": "https://events.vtools.ieee.org/m/560837",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Fourth seminar cycle invitation confirms recurring activity."
   }
 ]
