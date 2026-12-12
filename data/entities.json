@@ -13920,24 +13920,24 @@
     "id": "pymty",
     "name": "PyMTY",
     "kind": "community",
-    "description": "Named in Python CDMX's friendly-community directory; independent activity and meeting schedule not verified.",
+    "description": "Self-described Python community in Monterrey connecting developers, companies and related communities.",
     "topics": [
       "Python",
       "technical education"
     ],
     "scope": "regional",
     "status": "unknown",
-    "verification": "source_supported",
+    "verification": "primary_verified",
     "locations": [
       {
         "state": "Nuevo León",
-        "city": null,
-        "precision": "region",
+        "city": "Monterrey",
+        "precision": "city",
         "latitude": null,
         "longitude": null
       }
     ],
-    "website": "https://pythoncdmx.org/comunidad/comunidades/",
+    "website": "https://www.pymty.org/",
     "last_reviewed": "2026-12-12",
     "evidence": [
       {
@@ -13949,6 +13949,17 @@
           "locations"
         ],
         "note": "Named in Python CDMX's friendly-community directory; independent activity and meeting schedule not verified."
+      },
+      {
+        "source_id": "s-pymty-official",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "Self-described Python community in Monterrey connecting developers, companies and related communities."
       }
     ]
   },
@@ -14066,23 +14077,23 @@
     "id": "ajolotes-nube",
     "name": "Ajolotes en la Nube",
     "kind": "community",
-    "description": "Named in Python CDMX's friendly-community directory; independent activity and meeting schedule not verified.",
+    "description": "AWS user group listing announces cloud and AI technical talks in Mexico City, including November 27 2026.",
     "topics": [
       "cloud computing"
     ],
     "scope": "regional",
     "status": "unknown",
-    "verification": "source_supported",
+    "verification": "primary_verified",
     "locations": [
       {
         "state": "Ciudad de México",
-        "city": null,
-        "precision": "region",
+        "city": "Ciudad de México",
+        "precision": "city",
         "latitude": null,
         "longitude": null
       }
     ],
-    "website": "https://pythoncdmx.org/comunidad/comunidades/",
+    "website": "https://www.meetup.com/aws-user-group-ajolotes-en-la-nube/",
     "last_reviewed": "2026-12-12",
     "evidence": [
       {
@@ -14094,6 +14105,17 @@
           "locations"
         ],
         "note": "Named in Python CDMX's friendly-community directory; independent activity and meeting schedule not verified."
+      },
+      {
+        "source_id": "s-ajolotes-meetup",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "AWS user group listing announces cloud and AI technical talks in Mexico City, including November 27 2026."
       }
     ]
   },
@@ -14155,16 +14177,16 @@
   {
     "id": "enchiladas-devops",
     "name": "Enchiladas DevOps",
-    "kind": "community",
-    "description": "Named in Python CDMX's friendly-community directory; independent activity and meeting schedule not verified.",
+    "kind": "other",
+    "description": "First-party site describes Spanish-language technology podcast and learning initiative; formal meetup organization not established.",
     "topics": [
       "DevOps"
     ],
     "scope": "national",
     "status": "unknown",
-    "verification": "source_supported",
+    "verification": "primary_verified",
     "locations": [],
-    "website": "https://pythoncdmx.org/comunidad/comunidades/",
+    "website": "https://enchiladasdevops.com/",
     "last_reviewed": "2026-12-12",
     "evidence": [
       {
@@ -14176,6 +14198,17 @@
           "locations"
         ],
         "note": "Named in Python CDMX's friendly-community directory; independent activity and meeting schedule not verified."
+      },
+      {
+        "source_id": "s-enchiladas-official",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "First-party site describes Spanish-language technology podcast and learning initiative; formal meetup organization not established."
       }
     ]
   },
@@ -14183,15 +14216,15 @@
     "id": "salamandra-devs",
     "name": "Salamandra Devs",
     "kind": "community",
-    "description": "Named in Python CDMX's friendly-community directory; independent activity and meeting schedule not verified.",
+    "description": "Community website repository describes collaborative technology and software learning; current meeting cadence unknown.",
     "topics": [
       "software development"
     ],
     "scope": "national",
     "status": "unknown",
-    "verification": "source_supported",
+    "verification": "primary_verified",
     "locations": [],
-    "website": "https://pythoncdmx.org/comunidad/comunidades/",
+    "website": "https://github.com/SalamandraDevs/salamandradevs.site",
     "last_reviewed": "2026-12-12",
     "evidence": [
       {
@@ -14203,6 +14236,17 @@
           "locations"
         ],
         "note": "Named in Python CDMX's friendly-community directory; independent activity and meeting schedule not verified."
+      },
+      {
+        "source_id": "s-salamandra-official",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "Community website repository describes collaborative technology and software learning; current meeting cadence unknown."
       }
     ]
   },
@@ -15855,6 +15899,210 @@
           "description"
         ],
         "note": "Fourth cycle invitation."
+      }
+    ]
+  },
+  {
+    "id": "cimav",
+    "name": "Centro de Investigación en Materiales Avanzados (CIMAV)",
+    "kind": "research_institution",
+    "description": "Public materials research center with industry services and semiconductor workshops.",
+    "topics": [
+      "semiconductors",
+      "electronics",
+      "technical education"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Chihuahua",
+        "city": "Chihuahua",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      },
+      {
+        "state": "Nuevo León",
+        "city": "Apodaca",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      },
+      {
+        "state": "Durango",
+        "city": "Durango",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://cimav.edu.mx/2026/10/2-foro-internacional-de-semiconductores-y-electronica-avanzada/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-cimav-forum-2026-recap",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Public materials research center with industry services and semiconductor workshops."
+      }
+    ]
+  },
+  {
+    "id": "cimav-semiconductor-forum",
+    "name": "Foro Internacional de Semiconductores y Electrónica Avanzada",
+    "kind": "conference_series",
+    "description": "Institutional forum documented in 2025 and 2026.",
+    "topics": [
+      "semiconductors",
+      "electronics",
+      "technical education"
+    ],
+    "scope": "international",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://cimav.edu.mx/2026/10/2-foro-internacional-de-semiconductores-y-electronica-avanzada/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-cimav-forum-2026-recap",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Institutional forum documented in 2025 and 2026."
+      }
+    ]
+  },
+  {
+    "id": "cimav-semiconductor-forum-2025",
+    "name": "Primer Foro Internacional de Semiconductores 2025",
+    "kind": "event_edition",
+    "description": "Official first forum listing; exact dates and actual occurrence not established.",
+    "topics": [
+      "semiconductors",
+      "electronics",
+      "technical education"
+    ],
+    "scope": "international",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://cimav.edu.mx/2025/09/1er-foro-internacional-de-semiconductores-2025/",
+    "last_reviewed": "2026-12-12",
+    "event_status": "announced",
+    "evidence": [
+      {
+        "source_id": "s-cimav-forum-2025",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status"
+        ],
+        "note": "Official first forum listing; exact dates and actual occurrence not established."
+      }
+    ]
+  },
+  {
+    "id": "cimav-semiconductor-forum-2026",
+    "name": "Segundo Foro Internacional de Semiconductores y Electrónica Avanzada",
+    "kind": "event_edition",
+    "description": "Organizer confirms workshops and presentations on semiconductor design, characterization and testing.",
+    "topics": [
+      "semiconductors",
+      "electronics",
+      "technical education"
+    ],
+    "scope": "international",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Chihuahua",
+        "city": "Chihuahua",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://cimav.edu.mx/2026/10/2-foro-internacional-de-semiconductores-y-electronica-avanzada/",
+    "last_reviewed": "2026-12-12",
+    "event_status": "completed",
+    "start_date": "2026-10-01",
+    "end_date": "2026-10-02",
+    "evidence": [
+      {
+        "source_id": "s-cimav-forum-2026-recap",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Organizer confirms workshops and presentations on semiconductor design, characterization and testing."
+      }
+    ]
+  },
+  {
+    "id": "fism-2026",
+    "name": "Foro Internacional de Semiconductores y Metrología 2026",
+    "kind": "event_edition",
+    "description": "Institutional calendar announces forum in Querétaro; participant report indicates attendance on first day, but full occurrence not independently established in registry.",
+    "topics": [
+      "semiconductors",
+      "electronics",
+      "technical education"
+    ],
+    "scope": "international",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Querétaro",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://trusthub.cidesi.com/en/eventos/",
+    "last_reviewed": "2026-12-12",
+    "event_status": "announced",
+    "start_date": "2026-11-03",
+    "end_date": "2026-11-04",
+    "evidence": [
+      {
+        "source_id": "s-cidesi-fism-calendar",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Institutional calendar announces forum in Querétaro; participant report indicates attendance on first day, but full occurrence not independently established in registry."
+      },
+      {
+        "source_id": "s-cenam-fism-index",
+        "fields": [
+          "description"
+        ],
+        "note": "Official indexed description; direct page inaccessible."
       }
     ]
   }
