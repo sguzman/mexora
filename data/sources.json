@@ -3449,5 +3449,61 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-12",
     "note": "Fourth seminar cycle invitation confirms recurring activity."
+  },
+  {
+    "id": "s-pymty-official",
+    "url": "https://www.pymty.org/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Self-described Python community in Monterrey connecting developers, companies and related communities."
+  },
+  {
+    "id": "s-ajolotes-meetup",
+    "url": "https://www.meetup.com/aws-user-group-ajolotes-en-la-nube/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "AWS user group listing announces cloud and AI technical talks in Mexico City, including November 27 2026."
+  },
+  {
+    "id": "s-salamandra-official",
+    "url": "https://github.com/SalamandraDevs/salamandradevs.site",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Community website repository describes collaborative technology and software learning; current meeting cadence unknown."
+  },
+  {
+    "id": "s-enchiladas-official",
+    "url": "https://enchiladasdevops.com/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "First-party site describes Spanish-language technology podcast and learning initiative; formal meetup organization not established."
+  },
+  {
+    "id": "s-cimav-forum-2026-recap",
+    "url": "https://cimav.edu.mx/2026/10/2-foro-internacional-de-semiconductores-y-electronica-avanzada/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Institution reports actual October 1–2 2026 forum, practical workshops and laboratory demonstrations in Chihuahua."
+  },
+  {
+    "id": "s-cimav-forum-2025",
+    "url": "https://cimav.edu.mx/2025/09/1er-foro-internacional-de-semiconductores-2025/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Official first forum listing; no occurrence inferred."
+  },
+  {
+    "id": "s-cenam-fism-index",
+    "url": "https://www.cenam.mx/fism",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Official indexed description of forum; direct page inaccessible."
+  },
+  {
+    "id": "s-cidesi-fism-calendar",
+    "url": "https://trusthub.cidesi.com/en/eventos/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Institutional calendar lists November 3–4 2026 in Querétaro."
   }
 ]
