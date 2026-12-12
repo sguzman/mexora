@@ -11768,5 +11768,928 @@
     "start_date": "2026-12-18",
     "end_date": "2026-12-20",
     "event_status": "announced"
+  },
+  {
+    "id": "jsconf-mexico",
+    "name": "JSConf México",
+    "kind": "conference_series",
+    "description": "Recurring community JavaScript conference with talks and workshops; 2027 edition announced.",
+    "topics": [
+      "JavaScript",
+      "web development",
+      "technical education"
+    ],
+    "scope": "national",
+    "status": "active",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://www.jsconf.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-jsconf-mx-2027",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website",
+          "status"
+        ],
+        "note": "Recurring community JavaScript conference with talks and workshops; 2027 edition announced."
+      }
+    ]
+  },
+  {
+    "id": "jsconf-mexico-2023",
+    "name": "JSConf México 2023",
+    "kind": "event_edition",
+    "description": "Organizer archive reports the edition took place at Jardín Americana.",
+    "topics": [
+      "JavaScript",
+      "web development",
+      "technical education"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "venue",
+        "latitude": null,
+        "longitude": null,
+        "venue": "Jardín Americana"
+      }
+    ],
+    "website": "https://www.jsconf.mx/past-editions",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-jsconf-mx-archive",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Organizer archive reports the edition took place at Jardín Americana."
+      }
+    ],
+    "event_status": "completed",
+    "start_date": "2023-09-14",
+    "end_date": "2023-09-15"
+  },
+  {
+    "id": "jsconf-mexico-2024",
+    "name": "JSConf México 2024",
+    "kind": "event_edition",
+    "description": "Organizer archive reports the edition took place at Jardín Americana.",
+    "topics": [
+      "JavaScript",
+      "web development",
+      "technical education"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "venue",
+        "latitude": null,
+        "longitude": null,
+        "venue": "Jardín Americana"
+      }
+    ],
+    "website": "https://www.jsconf.mx/past-editions",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-jsconf-mx-archive",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Organizer archive reports the edition took place at Jardín Americana."
+      }
+    ],
+    "event_status": "completed",
+    "start_date": "2024-10-30",
+    "end_date": "2024-10-31"
+  },
+  {
+    "id": "jsconf-mexico-2025",
+    "name": "JSConf México 2025",
+    "kind": "event_edition",
+    "description": "Organizer archive reports the edition took place at Jardín Americana.",
+    "topics": [
+      "JavaScript",
+      "web development",
+      "technical education"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "venue",
+        "latitude": null,
+        "longitude": null,
+        "venue": "Jardín Americana"
+      }
+    ],
+    "website": "https://www.jsconf.mx/past-editions",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-jsconf-mx-archive",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Organizer archive reports the edition took place at Jardín Americana."
+      }
+    ],
+    "event_status": "completed",
+    "start_date": "2025-10-30",
+    "end_date": "2025-10-31"
+  },
+  {
+    "id": "jsconf-mexico-2026",
+    "name": "JSConf México 2026",
+    "kind": "event_edition",
+    "description": "Organizer archive reports the edition took place at Jardín Americana.",
+    "topics": [
+      "JavaScript",
+      "web development",
+      "technical education"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "venue",
+        "latitude": null,
+        "longitude": null,
+        "venue": "Jardín Americana"
+      }
+    ],
+    "website": "https://www.jsconf.mx/past-editions",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-jsconf-mx-archive",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Organizer archive reports the edition took place at Jardín Americana."
+      }
+    ],
+    "event_status": "completed",
+    "start_date": "2026-10-29",
+    "end_date": "2026-10-30"
+  },
+  {
+    "id": "jsconf-mexico-2027",
+    "name": "JSConf México 2027",
+    "kind": "event_edition",
+    "description": "Organizer announces talks and workshops at Jardín Americana.",
+    "topics": [
+      "JavaScript",
+      "web development",
+      "technical education"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "venue",
+        "latitude": null,
+        "longitude": null,
+        "venue": "Jardín Americana"
+      }
+    ],
+    "website": "https://www.jsconf.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-jsconf-mx-2027",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Organizer announces talks and workshops at Jardín Americana."
+      }
+    ],
+    "event_status": "announced",
+    "start_date": "2027-11-18",
+    "end_date": "2027-11-19"
+  },
+  {
+    "id": "bsides-cdmx",
+    "name": "Security BSides CDMX",
+    "kind": "conference_series",
+    "description": "Volunteer-led free security conference in Mexico City; organizer documents recurring editions and community workshops.",
+    "topics": [
+      "cybersecurity",
+      "technical education"
+    ],
+    "scope": "regional",
+    "status": "active",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Ciudad de México",
+        "city": "Ciudad de México",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://bsidescdmx.org/es/acerca/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-bsides-cdmx-history",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website",
+          "status"
+        ],
+        "note": "Volunteer-led free security conference in Mexico City; organizer documents recurring editions and community workshops."
+      }
+    ]
+  },
+  {
+    "id": "bsides-cdmx-2018",
+    "name": "BSides CDMX 2018",
+    "kind": "event_edition",
+    "description": "Organizer history reports an edition with talks, workshops and attendees; exact dates not established.",
+    "topics": [
+      "cybersecurity",
+      "technical education"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Ciudad de México",
+        "city": "Ciudad de México",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://bsidescdmx.org/es/acerca/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-bsides-cdmx-history",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website",
+          "event_status"
+        ],
+        "note": "Organizer history reports an edition with talks, workshops and attendees; exact dates not established."
+      }
+    ],
+    "event_status": "completed"
+  },
+  {
+    "id": "bsides-cdmx-2019",
+    "name": "BSides CDMX 2019",
+    "kind": "event_edition",
+    "description": "Organizer history reports an edition with talks, workshops and attendees; exact dates not established.",
+    "topics": [
+      "cybersecurity",
+      "technical education"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Ciudad de México",
+        "city": "Ciudad de México",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://bsidescdmx.org/es/acerca/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-bsides-cdmx-history",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website",
+          "event_status"
+        ],
+        "note": "Organizer history reports an edition with talks, workshops and attendees; exact dates not established."
+      }
+    ],
+    "event_status": "completed"
+  },
+  {
+    "id": "bsides-cdmx-2023",
+    "name": "BSides CDMX 2023",
+    "kind": "event_edition",
+    "description": "Organizer history reports an edition with talks, workshops and attendees; exact dates not established.",
+    "topics": [
+      "cybersecurity",
+      "technical education"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Ciudad de México",
+        "city": "Ciudad de México",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://bsidescdmx.org/es/acerca/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-bsides-cdmx-history",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website",
+          "event_status"
+        ],
+        "note": "Organizer history reports an edition with talks, workshops and attendees; exact dates not established."
+      }
+    ],
+    "event_status": "completed"
+  },
+  {
+    "id": "bsides-cdmx-2024",
+    "name": "BSides CDMX 2024",
+    "kind": "event_edition",
+    "description": "Organizer history reports an edition with talks, workshops and attendees; exact dates not established.",
+    "topics": [
+      "cybersecurity",
+      "technical education"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Ciudad de México",
+        "city": "Ciudad de México",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://bsidescdmx.org/es/acerca/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-bsides-cdmx-history",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website",
+          "event_status"
+        ],
+        "note": "Organizer history reports an edition with talks, workshops and attendees; exact dates not established."
+      }
+    ],
+    "event_status": "completed"
+  },
+  {
+    "id": "bsides-cdmx-2025",
+    "name": "BSides CDMX 2025",
+    "kind": "event_edition",
+    "description": "Organizer history reports an edition with talks, workshops and attendees; exact dates not established.",
+    "topics": [
+      "cybersecurity",
+      "technical education"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Ciudad de México",
+        "city": "Ciudad de México",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://bsidescdmx.org/es/acerca/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-bsides-cdmx-history",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website",
+          "event_status"
+        ],
+        "note": "Organizer history reports an edition with talks, workshops and attendees; exact dates not established."
+      }
+    ],
+    "event_status": "completed"
+  },
+  {
+    "id": "bsides-cdmx-2027",
+    "name": "BSides CDMX 2027",
+    "kind": "event_edition",
+    "description": "Sixth edition announced; venue and program not confirmed.",
+    "topics": [
+      "cybersecurity",
+      "technical education"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Ciudad de México",
+        "city": "Ciudad de México",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://bsidescdmx.org/es/evento/2027/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-bsides-cdmx-2027",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Sixth edition announced; venue and program not confirmed."
+      }
+    ],
+    "event_status": "announced",
+    "start_date": "2027-07-16",
+    "end_date": "2027-07-16"
+  },
+  {
+    "id": "flisol-mexico",
+    "name": "FLISoL México",
+    "kind": "conference_series",
+    "description": "Mexican network of local free-software festival sites, offering installation assistance, talks and workshops; 2026 national index lists 19 sites.",
+    "topics": [
+      "free software",
+      "open source",
+      "technical education"
+    ],
+    "scope": "national",
+    "status": "active",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://flisol.info/FLISOL2026/Mexico",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-mexico-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website",
+          "status"
+        ],
+        "note": "Mexican network of local free-software festival sites, offering installation assistance, talks and workshops; 2026 national index lists 19 sites."
+      }
+    ]
+  },
+  {
+    "id": "flisol-mexico-2026",
+    "name": "FLISoL México 2026",
+    "kind": "event_edition",
+    "description": "National index announces general festival date; local editions may use different dates.",
+    "topics": [
+      "free software",
+      "open source",
+      "technical education"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://flisol.info/FLISOL2026/Mexico",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-mexico-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "National index announces general festival date; local editions may use different dates."
+      }
+    ],
+    "event_status": "announced",
+    "start_date": "2026-04-25",
+    "end_date": "2026-04-25"
+  },
+  {
+    "id": "flisol-acayucan-2026",
+    "name": "FLISoL Acayucan 2026",
+    "kind": "event_edition",
+    "description": "Local program announces talks, workshops and installation activities; actual occurrence not verified.",
+    "topics": [
+      "free software",
+      "open source",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Veracruz",
+        "city": "Acayucan",
+        "precision": "venue",
+        "latitude": null,
+        "longitude": null,
+        "venue": "Instituto Tecnológico Superior de Acayucan"
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico/Acayucan",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-acayucan-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Local program announces talks, workshops and installation activities; actual occurrence not verified."
+      }
+    ],
+    "event_status": "announced",
+    "start_date": "2026-05-09",
+    "end_date": "2026-05-09"
+  },
+  {
+    "id": "flisol-tecamac-2026",
+    "name": "FLISoL Tecámac 2026",
+    "kind": "event_edition",
+    "description": "Local program announces talks, workshops and installation activities; actual occurrence not verified.",
+    "topics": [
+      "free software",
+      "open source",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Estado de México",
+        "city": "Tecámac",
+        "precision": "venue",
+        "latitude": null,
+        "longitude": null,
+        "venue": "Universidad Tecnológica de Tecámac"
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico/EdoMex/Tec%C3%A1mac/UTTEC",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-tecamac-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Local program announces talks, workshops and installation activities; actual occurrence not verified."
+      }
+    ],
+    "event_status": "announced",
+    "start_date": "2026-03-13",
+    "end_date": "2026-03-13"
+  },
+  {
+    "id": "simposio-software-libre-mixteca",
+    "name": "Simposio de Software Libre y Código Abierto de la Mixteca",
+    "kind": "conference_series",
+    "description": "University symposium with conferences, workshops and installation festival; 2026 eleventh edition and 2024 tenth edition documented.",
+    "topics": [
+      "free software",
+      "open source",
+      "technical education"
+    ],
+    "scope": "regional",
+    "status": "active",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://simposio.utm.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-utm-simposio-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website",
+          "status"
+        ],
+        "note": "University symposium with conferences, workshops and installation festival; 2026 eleventh edition and 2024 tenth edition documented."
+      }
+    ]
+  },
+  {
+    "id": "simposio-software-libre-mixteca-2026",
+    "name": "XI Simposio de Software Libre y Código Abierto de la Mixteca",
+    "kind": "event_edition",
+    "description": "University program announces October 15–16 symposium and workshops; occurrence not yet verified.",
+    "topics": [
+      "free software",
+      "open source",
+      "technical education"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://simposio.utm.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-utm-simposio-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "University program announces October 15–16 symposium and workshops; occurrence not yet verified."
+      },
+      {
+        "source_id": "s-utm-simposio-talleres-2026",
+        "fields": [
+          "description",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Workshop program confirms the scheduled dates."
+      }
+    ],
+    "event_status": "announced",
+    "start_date": "2026-10-15",
+    "end_date": "2026-10-16"
+  },
+  {
+    "id": "itsa-acayucan",
+    "name": "Instituto Tecnológico Superior de Acayucan",
+    "kind": "academic_unit",
+    "description": "Academic institution organizing local FLISoL with its computing academy.",
+    "topics": [
+      "free software",
+      "open source",
+      "technical education"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Veracruz",
+        "city": "Acayucan",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico/Acayucan",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-acayucan-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "Academic institution organizing local FLISoL with its computing academy."
+      }
+    ]
+  },
+  {
+    "id": "ut-tecamac",
+    "name": "Universidad Tecnológica de Tecámac",
+    "kind": "academic_unit",
+    "description": "University hosting FLISoL activities.",
+    "topics": [
+      "free software",
+      "open source",
+      "technical education"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Estado de México",
+        "city": "Tecámac",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://flisol.info/FLISOL2026/Mexico/EdoMex/Tec%C3%A1mac/UTTEC",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-tecamac-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "University hosting FLISoL activities."
+      }
+    ]
+  },
+  {
+    "id": "universidad-tecnologica-mixteca",
+    "name": "Universidad Tecnológica de la Mixteca",
+    "kind": "academic_unit",
+    "description": "University publishing the program for its free-software symposium.",
+    "topics": [
+      "free software",
+      "open source",
+      "technical education"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://simposio.utm.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-utm-simposio-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "website"
+        ],
+        "note": "University publishing the program for its free-software symposium."
+      }
+    ]
   }
 ]
