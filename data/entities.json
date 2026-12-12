@@ -15119,5 +15119,525 @@
         "note": "Institution named in ROPEC 2026 organizing group."
       }
     ]
+  },
+  {
+    "id": "smta",
+    "name": "Surface Mount Technology Association (SMTA)",
+    "kind": "professional_society",
+    "description": "International electronics manufacturing association presenting Guadalajara technical expo.",
+    "topics": [
+      "electronics",
+      "hardware",
+      "manufacturing"
+    ],
+    "scope": "international",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://www.smtagdl.org/es",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-smta-gdl-expo-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "International electronics manufacturing association presenting Guadalajara technical expo."
+      }
+    ]
+  },
+  {
+    "id": "smta-guadalajara",
+    "name": "SMTA México — Capítulo Guadalajara",
+    "kind": "professional_society",
+    "description": "Listed Mexican regional chapter of SMTA.",
+    "topics": [
+      "electronics",
+      "hardware",
+      "manufacturing"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://smta.org/group/mexico-guadalajara",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-smta-gdl-chapter",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Listed Mexican regional chapter of SMTA."
+      }
+    ]
+  },
+  {
+    "id": "smta-juarez",
+    "name": "SMTA México — Capítulo Juárez",
+    "kind": "professional_society",
+    "description": "Listed Mexican regional chapter of SMTA.",
+    "topics": [
+      "electronics",
+      "hardware",
+      "manufacturing"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Chihuahua",
+        "city": "Ciudad Juárez",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://smta.org/members/group.aspx?id=225201",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-smta-juarez-chapter",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Listed Mexican regional chapter of SMTA."
+      }
+    ]
+  },
+  {
+    "id": "smta-guadalajara-expo",
+    "name": "SMTA Guadalajara Expo & Tech Forum",
+    "kind": "conference_series",
+    "description": "Electronics manufacturing expo and technical presentations; 2025 and 2026 editions documented.",
+    "topics": [
+      "electronics",
+      "hardware",
+      "manufacturing"
+    ],
+    "scope": "international",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://www.smtagdl.org/es",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-smta-gdl-expo-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Electronics manufacturing expo and technical presentations; 2025 and 2026 editions documented."
+      }
+    ]
+  },
+  {
+    "id": "smta-guadalajara-expo-2025",
+    "name": "SMTA Guadalajara Expo & Tech Forum 2025",
+    "kind": "event_edition",
+    "description": "Organizer provides retrospective photos and recap.",
+    "topics": [
+      "electronics",
+      "hardware",
+      "manufacturing"
+    ],
+    "scope": "international",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://www.smtagdl.org/es",
+    "last_reviewed": "2026-12-12",
+    "event_status": "completed",
+    "evidence": [
+      {
+        "source_id": "s-smta-gdl-expo-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status"
+        ],
+        "note": "Organizer provides retrospective photos and recap."
+      }
+    ]
+  },
+  {
+    "id": "smta-guadalajara-expo-2026",
+    "name": "SMTA Guadalajara Expo & Tech Forum 2026",
+    "kind": "event_edition",
+    "description": "Official schedule at Expo Guadalajara; actual occurrence not confirmed here.",
+    "topics": [
+      "electronics",
+      "hardware",
+      "manufacturing"
+    ],
+    "scope": "international",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "venue": "Expo Guadalajara",
+        "precision": "venue",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://www.smtagdl.org/es",
+    "last_reviewed": "2026-12-12",
+    "event_status": "announced",
+    "start_date": "2026-10-07",
+    "end_date": "2026-10-08",
+    "evidence": [
+      {
+        "source_id": "s-smta-gdl-expo-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Official schedule at Expo Guadalajara; actual occurrence not confirmed here."
+      }
+    ]
+  },
+  {
+    "id": "smta-guadalajara-foro-estudiantil-2026",
+    "name": "Foro Estudiantil SMTA Guadalajara 2026",
+    "kind": "event_edition",
+    "description": "Chapter announces student forum at Universidad Cuauhtémoc; occurrence unverified.",
+    "topics": [
+      "electronics",
+      "hardware",
+      "manufacturing"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Zapopan",
+        "venue": "Universidad Cuauhtémoc",
+        "precision": "venue",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://smta.org/events/EventDetails.aspx?group=&id=2091115",
+    "last_reviewed": "2026-12-12",
+    "event_status": "announced",
+    "start_date": "2026-11-06",
+    "evidence": [
+      {
+        "source_id": "s-smta-gdl-student-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status",
+          "start_date"
+        ],
+        "note": "Chapter announces student forum at Universidad Cuauhtémoc; occurrence unverified."
+      }
+    ]
+  },
+  {
+    "id": "inaoe",
+    "name": "Instituto Nacional de Astrofísica, Óptica y Electrónica (INAOE)",
+    "kind": "research_institution",
+    "description": "Public research center hosting advanced electronics seminar.",
+    "topics": [
+      "electronics",
+      "semiconductors",
+      "technical education"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Puebla",
+        "city": "Santa María Tonantzintla",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://www.inaoep.mx/noticias/?anio=2025&noticia=1412",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-sea-inaoe-2025",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Public research center hosting advanced electronics seminar."
+      }
+    ]
+  },
+  {
+    "id": "sea-inaoe",
+    "name": "Seminario de Electrónica Avanzada (SEA)",
+    "kind": "conference_series",
+    "description": "Recurring INAOE electronics seminar, with IEEE support.",
+    "topics": [
+      "electronics",
+      "semiconductors",
+      "technical education"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://www-elec.inaoep.mx/~SEA/2026/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-sea-inaoe-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Recurring INAOE electronics seminar, with IEEE support."
+      }
+    ]
+  },
+  {
+    "id": "sea-inaoe-2025",
+    "name": "15º Seminario de Electrónica Avanzada",
+    "kind": "event_edition",
+    "description": "INAOE reports opening with over 350 attendees.",
+    "topics": [
+      "electronics",
+      "semiconductors",
+      "technical education"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Puebla",
+        "city": "Santa María Tonantzintla",
+        "venue": "INAOE",
+        "precision": "venue",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://www.inaoep.mx/noticias/?anio=2025&noticia=1412",
+    "last_reviewed": "2026-12-12",
+    "event_status": "completed",
+    "start_date": "2025-09-24",
+    "evidence": [
+      {
+        "source_id": "s-sea-inaoe-2025",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status",
+          "start_date"
+        ],
+        "note": "INAOE reports opening with over 350 attendees."
+      }
+    ]
+  },
+  {
+    "id": "sea-inaoe-2026",
+    "name": "16º Seminario de Electrónica Avanzada",
+    "kind": "event_edition",
+    "description": "Scheduled seminar on advanced electronics; occurrence unverified.",
+    "topics": [
+      "electronics",
+      "semiconductors",
+      "technical education"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Puebla",
+        "city": "Santa María Tonantzintla",
+        "venue": "INAOE",
+        "precision": "venue",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://www-elec.inaoep.mx/~SEA/2026/",
+    "last_reviewed": "2026-12-12",
+    "event_status": "announced",
+    "start_date": "2026-09-09",
+    "end_date": "2026-09-11",
+    "evidence": [
+      {
+        "source_id": "s-sea-inaoe-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Scheduled seminar on advanced electronics; occurrence unverified."
+      },
+      {
+        "source_id": "s-sea-inaoe-2026-program",
+        "fields": [
+          "description"
+        ],
+        "note": "Technical program includes FPGA, MEMS and semiconductor devices."
+      }
+    ]
+  },
+  {
+    "id": "ieee-sscs-mexico",
+    "name": "IEEE Solid-State Circuits Society — Mexico Chapter",
+    "kind": "professional_society",
+    "description": "Mexican chapter identified in INAOE seminar program.",
+    "topics": [
+      "electronics",
+      "semiconductors",
+      "technical education"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://www-elec.inaoep.mx/~SEA/2026/programa.html",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-sea-inaoe-2026-program",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Mexican chapter identified in INAOE seminar program."
+      }
+    ]
+  },
+  {
+    "id": "ieee-sice-sii",
+    "name": "IEEE/SICE International Symposium on System Integration",
+    "kind": "conference_series",
+    "description": "International symposium on system integration, cyber-physical systems and engineering.",
+    "topics": [
+      "system integration",
+      "robotics",
+      "hardware",
+      "automation"
+    ],
+    "scope": "international",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://sii2026.sice-si.org/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-sii-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "International symposium on system integration, cyber-physical systems and engineering."
+      }
+    ]
+  },
+  {
+    "id": "ieee-sice-sii-2026",
+    "name": "IEEE/SICE SII 2026",
+    "kind": "event_edition",
+    "description": "Organizer publishes retrospective of January conference in Cancún.",
+    "topics": [
+      "system integration",
+      "robotics",
+      "hardware",
+      "automation"
+    ],
+    "scope": "international",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Quintana Roo",
+        "city": "Cancún",
+        "venue": "Cancun Center",
+        "precision": "venue",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://sii2026.sice-si.org/",
+    "last_reviewed": "2026-12-12",
+    "event_status": "completed",
+    "start_date": "2026-01-11",
+    "end_date": "2026-01-14",
+    "evidence": [
+      {
+        "source_id": "s-sii-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Organizer publishes retrospective of January conference in Cancún."
+      }
+    ]
   }
 ]
