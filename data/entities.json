@@ -19005,5 +19005,176 @@
         "note": "Organizer advertises acceleration and mentoring program with call opening December 7 2026; current application status and eligibility not independently verified."
       }
     ]
+  },
+  {
+    "id": "zapopan-emprendimiento",
+    "name": "Dirección de Emprendimiento — Gobierno de Zapopan",
+    "kind": "other",
+    "description": "Municipal office named as operator of Reto Zapopan.",
+    "topics": [
+      "entrepreneurship"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Zapopan",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://www.zapopan.gob.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-zapopan-reto-15",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Municipal office named as operator of Reto Zapopan."
+      }
+    ]
+  },
+  {
+    "id": "lin-zapopan",
+    "name": "LIN Zapopan",
+    "kind": "makerspace",
+    "description": "Municipal program offering entrepreneurs prototyping equipment, workspaces and specialized software; current access terms unknown.",
+    "topics": [
+      "prototyping",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Zapopan",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://www.zapopan.gob.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-zapopan-reto-programs",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Municipal program offering entrepreneurs prototyping equipment, workspaces and specialized software; current access terms unknown."
+      }
+    ]
+  },
+  {
+    "id": "guadalajara-emprendimiento",
+    "name": "Dirección de Emprendimiento y Promoción Económica — Gobierno de Guadalajara",
+    "kind": "other",
+    "description": "Municipal office identified as organizer of Creativa GDL 2026.",
+    "topics": [
+      "entrepreneurship",
+      "creative industries"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://conectar.plai.mx/convocatoria-detalle/Creativa%20GDL%202026",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-plai-creativa-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Municipal office identified as organizer of Creativa GDL 2026."
+      }
+    ]
+  },
+  {
+    "id": "uniat",
+    "name": "Universidad UNIAT",
+    "kind": "academic_unit",
+    "description": "University explicitly identified as host and sponsor of Deskathon 2026.",
+    "topics": [
+      "technical education",
+      "computing"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Zapopan",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://uniat.edu.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-deskathon-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "University explicitly identified as host and sponsor of Deskathon 2026."
+      }
+    ]
+  },
+  {
+    "id": "deska",
+    "name": "Deska",
+    "kind": "other",
+    "description": "Named organizer of Deskathon 2026; included solely for event attribution, not as a general company profile.",
+    "topics": [
+      "artificial intelligence",
+      "hackathons"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://deskathon.deska.dev/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-deskathon-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Named organizer of Deskathon 2026; included solely for event attribution, not as a general company profile."
+      }
+    ]
   }
 ]
