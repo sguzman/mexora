@@ -13915,5 +13915,601 @@
         "note": "National directory lists this site; local page unavailable and dates, organizer and occurrence not established."
       }
     ]
+  },
+  {
+    "id": "pymty",
+    "name": "PyMTY",
+    "kind": "community",
+    "description": "Named in Python CDMX's friendly-community directory; independent activity and meeting schedule not verified.",
+    "topics": [
+      "Python",
+      "technical education"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Nuevo León",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://pythoncdmx.org/comunidad/comunidades/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-python-cdmx-friends",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Named in Python CDMX's friendly-community directory; independent activity and meeting schedule not verified."
+      }
+    ]
+  },
+  {
+    "id": "pythonistas-gdl",
+    "name": "Pythonistas GDL",
+    "kind": "community",
+    "description": "Named in Python CDMX's friendly-community directory; independent activity and meeting schedule not verified.",
+    "topics": [
+      "Python",
+      "technical education"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://pythoncdmx.org/comunidad/comunidades/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-python-cdmx-friends",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Named in Python CDMX's friendly-community directory; independent activity and meeting schedule not verified."
+      }
+    ]
+  },
+  {
+    "id": "pyladies-cuernavaca",
+    "name": "PyLadies Cuernavaca",
+    "kind": "community",
+    "description": "Named in Python CDMX's friendly-community directory; independent activity and meeting schedule not verified.",
+    "topics": [
+      "Python",
+      "technical education"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Morelos",
+        "city": "Cuernavaca",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://pythoncdmx.org/comunidad/comunidades/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-python-cdmx-friends",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Named in Python CDMX's friendly-community directory; independent activity and meeting schedule not verified."
+      }
+    ]
+  },
+  {
+    "id": "ajolotes-nube",
+    "name": "Ajolotes en la Nube",
+    "kind": "community",
+    "description": "Named in Python CDMX's friendly-community directory; independent activity and meeting schedule not verified.",
+    "topics": [
+      "cloud computing"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Ciudad de México",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://pythoncdmx.org/comunidad/comunidades/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-python-cdmx-friends",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Named in Python CDMX's friendly-community directory; independent activity and meeting schedule not verified."
+      }
+    ]
+  },
+  {
+    "id": "rustmx",
+    "name": "RustMX",
+    "kind": "community",
+    "description": "Named in Python CDMX's friendly-community directory; independent activity and meeting schedule not verified.",
+    "topics": [
+      "Rust"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://pythoncdmx.org/comunidad/comunidades/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-python-cdmx-friends",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Named in Python CDMX's friendly-community directory; independent activity and meeting schedule not verified."
+      }
+    ]
+  },
+  {
+    "id": "enchiladas-devops",
+    "name": "Enchiladas DevOps",
+    "kind": "community",
+    "description": "Named in Python CDMX's friendly-community directory; independent activity and meeting schedule not verified.",
+    "topics": [
+      "DevOps"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://pythoncdmx.org/comunidad/comunidades/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-python-cdmx-friends",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Named in Python CDMX's friendly-community directory; independent activity and meeting schedule not verified."
+      }
+    ]
+  },
+  {
+    "id": "salamandra-devs",
+    "name": "Salamandra Devs",
+    "kind": "community",
+    "description": "Named in Python CDMX's friendly-community directory; independent activity and meeting schedule not verified.",
+    "topics": [
+      "software development"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://pythoncdmx.org/comunidad/comunidades/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-python-cdmx-friends",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Named in Python CDMX's friendly-community directory; independent activity and meeting schedule not verified."
+      }
+    ]
+  },
+  {
+    "id": "gulag",
+    "name": "Grupo de Usuarios de GNU/Linux de La Laguna (GULAG)",
+    "kind": "community",
+    "description": "Group reports knowledge-sharing meetings on the second Friday of each month since 2005.",
+    "topics": [
+      "free software",
+      "open source",
+      "technical education"
+    ],
+    "scope": "regional",
+    "status": "active",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Coahuila",
+        "city": "Torreón",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://www.gulag.org.mx/convocatoria-de-ponentes-congreso-de-software-libre-y-open-source-2026.html",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-gulag-congreso-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "status"
+        ],
+        "note": "Group reports knowledge-sharing meetings on the second Friday of each month since 2005."
+      }
+    ]
+  },
+  {
+    "id": "gulag-congreso-software-libre",
+    "name": "Congreso de Software Libre — GULAG",
+    "kind": "conference_series",
+    "description": "Recurring congress documented by organizer announcements in 2024 and 2026.",
+    "topics": [
+      "free software",
+      "open source",
+      "technical education"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://www.gulag.org.mx/category/eventos.html",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-gulag-events",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Recurring congress documented by organizer announcements in 2024 and 2026."
+      }
+    ]
+  },
+  {
+    "id": "gulag-congreso-2024",
+    "name": "Congreso de Software Libre 2024",
+    "kind": "event_edition",
+    "description": "Organizer announced anniversary congress at TecNM La Laguna.",
+    "topics": [
+      "free software",
+      "open source",
+      "technical education"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Coahuila",
+        "city": "Torreón",
+        "venue": "TecNM Campus La Laguna",
+        "precision": "venue",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://www.gulag.org.mx/category/eventos.html",
+    "last_reviewed": "2026-12-12",
+    "event_status": "announced",
+    "start_date": "2024-09-20",
+    "evidence": [
+      {
+        "source_id": "s-gulag-events",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status",
+          "start_date"
+        ],
+        "note": "Organizer announced anniversary congress at TecNM La Laguna."
+      }
+    ]
+  },
+  {
+    "id": "gulag-congreso-2026",
+    "name": "Congreso de Software Libre 2026",
+    "kind": "event_edition",
+    "description": "Organizer call gives September 25 as tentative; definitive date and occurrence unconfirmed.",
+    "topics": [
+      "free software",
+      "open source",
+      "technical education"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Coahuila",
+        "city": "Torreón",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://www.gulag.org.mx/convocatoria-de-ponentes-congreso-de-software-libre-y-open-source-2026.html",
+    "last_reviewed": "2026-12-12",
+    "event_status": "announced",
+    "evidence": [
+      {
+        "source_id": "s-gulag-congreso-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status"
+        ],
+        "note": "Organizer call gives September 25 as tentative; definitive date and occurrence unconfirmed."
+      }
+    ]
+  },
+  {
+    "id": "pycon-latam",
+    "name": "PyCon Latam",
+    "kind": "conference_series",
+    "description": "International Python conference with Mexican editions; 2026 edition in Costa Rica.",
+    "topics": [
+      "Python",
+      "technical education"
+    ],
+    "scope": "international",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://2024.pylatam.org/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-pycon-latam-2024",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "International Python conference with Mexican editions; 2026 edition in Costa Rica."
+      },
+      {
+        "source_id": "s-pycon-latam-2026",
+        "fields": [
+          "description"
+        ],
+        "note": "2026 host country is Costa Rica."
+      }
+    ]
+  },
+  {
+    "id": "pycon-latam-2024",
+    "name": "PyCon Latam 2024",
+    "kind": "event_edition",
+    "description": "Organizer announces conference in Mazatlán; occurrence not established by this program alone.",
+    "topics": [
+      "Python",
+      "technical education"
+    ],
+    "scope": "international",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Sinaloa",
+        "city": "Mazatlán",
+        "venue": "El Cid Resorts",
+        "precision": "venue",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://2024.pylatam.org/",
+    "last_reviewed": "2026-12-12",
+    "event_status": "announced",
+    "start_date": "2024-09-19",
+    "end_date": "2024-09-22",
+    "evidence": [
+      {
+        "source_id": "s-pycon-latam-2024",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Organizer announces conference in Mazatlán; occurrence not established by this program alone."
+      }
+    ]
+  },
+  {
+    "id": "ccoss",
+    "name": "Cumbre de Contribuidores de Open Source Software (CCOSS)",
+    "kind": "conference_series",
+    "description": "Organizer describes practical contribution summit operating since 2019.",
+    "topics": [
+      "free software",
+      "open source",
+      "technical education"
+    ],
+    "scope": "international",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://events.gnome.org/event/409/overview",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-gnome-ccoss-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Organizer describes practical contribution summit operating since 2019."
+      }
+    ]
+  },
+  {
+    "id": "gnome-latam",
+    "name": "GNOME Latam",
+    "kind": "conference_series",
+    "description": "Regional GNOME event documented by the joint 2026 program.",
+    "topics": [
+      "free software",
+      "open source",
+      "technical education"
+    ],
+    "scope": "international",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://events.gnome.org/event/409/overview",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-gnome-ccoss-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Regional GNOME event documented by the joint 2026 program."
+      }
+    ]
+  },
+  {
+    "id": "gnome-ccoss-2026",
+    "name": "GNOME Latam & CCOSS 2026",
+    "kind": "event_edition",
+    "description": "Joint hybrid program with practical contribution workshops, technical talks and open hardware sessions; actual occurrence unconfirmed.",
+    "topics": [
+      "free software",
+      "open source",
+      "technical education",
+      "open hardware"
+    ],
+    "scope": "international",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Yucatán",
+        "city": "Mérida",
+        "venue": "Universidad Anáhuac Mayab",
+        "precision": "venue",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://events.gnome.org/event/409/overview",
+    "last_reviewed": "2026-12-12",
+    "event_status": "announced",
+    "start_date": "2026-11-12",
+    "end_date": "2026-11-14",
+    "evidence": [
+      {
+        "source_id": "s-gnome-ccoss-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Joint hybrid program with practical contribution workshops, technical talks and open hardware sessions; actual occurrence unconfirmed."
+      },
+      {
+        "source_id": "s-ieee-gnome-ccoss-2026",
+        "fields": [
+          "description",
+          "topics"
+        ],
+        "note": "IEEE listing identifies open hardware sessions."
+      }
+    ]
+  },
+  {
+    "id": "universidad-anahuac-mayab",
+    "name": "Universidad Anáhuac Mayab",
+    "kind": "academic_unit",
+    "description": "University identified as physical venue of joint GNOME Latam and CCOSS event.",
+    "topics": [
+      "technical education"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Yucatán",
+        "city": "Mérida",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://events.gnome.org/event/409/overview",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-gnome-ccoss-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "University identified as physical venue of joint GNOME Latam and CCOSS event."
+      }
+    ]
   }
 ]
