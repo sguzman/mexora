@@ -4426,5 +4426,239 @@
         "note": "Local program identifies organizer or organizing institutional unit."
       }
     ]
+  },
+  {
+    "id": "flisol-tizayuca-2026-part-of-flisol-mexico-2026",
+    "from_id": "flisol-tizayuca-2026",
+    "to_id": "flisol-mexico-2026",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-tizayuca-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Local festival edition."
+      }
+    ]
+  },
+  {
+    "id": "flisol-tizayuca-2026-organized-by-uaeh-esti",
+    "from_id": "flisol-tizayuca-2026",
+    "to_id": "uaeh-esti",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-tizayuca-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Program includes computer vision, IoT and open-source tools. Heading ends April 28 but prose ends April 27; end date withheld."
+      }
+    ]
+  },
+  {
+    "id": "flisol-patzcuaro-2026-part-of-flisol-mexico-2026",
+    "from_id": "flisol-patzcuaro-2026",
+    "to_id": "flisol-mexico-2026",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-patzcuaro-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Local festival edition."
+      }
+    ]
+  },
+  {
+    "id": "flisol-patzcuaro-2026-organized-by-itspa",
+    "from_id": "flisol-patzcuaro-2026",
+    "to_id": "itspa",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-patzcuaro-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional invitation lists Linux web servers, Godot, virtualization and programming workshops."
+      }
+    ]
+  },
+  {
+    "id": "flisol-san-andres-tuxtla-2026-part-of-flisol-mexico-2026",
+    "from_id": "flisol-san-andres-tuxtla-2026",
+    "to_id": "flisol-mexico-2026",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-san-andres-tuxtla-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Local festival edition."
+      }
+    ]
+  },
+  {
+    "id": "flisol-san-andres-tuxtla-2026-organized-by-itssat",
+    "from_id": "flisol-san-andres-tuxtla-2026",
+    "to_id": "itssat",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-san-andres-tuxtla-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Program lists its LabSol coordinator and informatics faculty, with security, Godot and LaTeX workshops."
+      }
+    ]
+  },
+  {
+    "id": "flisol-xalapa-2026-part-of-flisol-mexico-2026",
+    "from_id": "flisol-xalapa-2026",
+    "to_id": "flisol-mexico-2026",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-xalapa-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Local festival edition."
+      }
+    ]
+  },
+  {
+    "id": "flisol-xalapa-2026-hosted-by-uv-fei",
+    "from_id": "flisol-xalapa-2026",
+    "to_id": "uv-fei",
+    "kind": "hosted_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-xalapa-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Student-organized invitation lists free software installation and CTF; April 17 is explicitly dated for the CTF within the festival."
+      }
+    ]
+  },
+  {
+    "id": "flisol-san-cristobal-2026-part-of-flisol-mexico-2026",
+    "from_id": "flisol-san-cristobal-2026",
+    "to_id": "flisol-mexico-2026",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-mexico-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "National directory listing."
+      }
+    ]
+  },
+  {
+    "id": "cybersivxs-promotes-flisol-san-cristobal-2026",
+    "from_id": "cybersivxs",
+    "to_id": "flisol-san-cristobal-2026",
+    "kind": "promotes",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-cybersivxs-flisol-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Publishes call for contributions; sole organizer not established."
+      }
+    ]
+  },
+  {
+    "id": "flisol-morelos-2026-part-of-flisol-mexico-2026",
+    "from_id": "flisol-morelos-2026",
+    "to_id": "flisol-mexico-2026",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-mexico-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed in national festival directory."
+      }
+    ]
+  },
+  {
+    "id": "flisol-minatitlan-2026-part-of-flisol-mexico-2026",
+    "from_id": "flisol-minatitlan-2026",
+    "to_id": "flisol-mexico-2026",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-mexico-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed in national festival directory."
+      }
+    ]
+  },
+  {
+    "id": "flisol-tantoyuca-2026-part-of-flisol-mexico-2026",
+    "from_id": "flisol-tantoyuca-2026",
+    "to_id": "flisol-mexico-2026",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-mexico-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed in national festival directory."
+      }
+    ]
   }
 ]
