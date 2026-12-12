@@ -13956,24 +13956,24 @@
     "id": "pythonistas-gdl",
     "name": "Pythonistas GDL",
     "kind": "community",
-    "description": "Named in Python CDMX's friendly-community directory; independent activity and meeting schedule not verified.",
+    "description": "Volunteer-run nonprofit Python enthusiast community in Guadalajara.",
     "topics": [
       "Python",
       "technical education"
     ],
     "scope": "regional",
     "status": "unknown",
-    "verification": "source_supported",
+    "verification": "primary_verified",
     "locations": [
       {
         "state": "Jalisco",
-        "city": null,
-        "precision": "region",
+        "city": "Guadalajara",
+        "precision": "city",
         "latitude": null,
         "longitude": null
       }
     ],
-    "website": "https://pythoncdmx.org/comunidad/comunidades/",
+    "website": "https://pythonistas-gdl.org/",
     "last_reviewed": "2026-12-12",
     "evidence": [
       {
@@ -13985,6 +13985,25 @@
           "locations"
         ],
         "note": "Named in Python CDMX's friendly-community directory; independent activity and meeting schedule not verified."
+      },
+      {
+        "source_id": "s-pythonistas-gdl-about",
+        "fields": [
+          "name",
+          "description",
+          "locations",
+          "topics",
+          "website"
+        ],
+        "note": "Volunteer-run nonprofit Python enthusiast community in Guadalajara."
+      },
+      {
+        "source_id": "s-pythonistas-gdl-home",
+        "fields": [
+          "locations",
+          "website"
+        ],
+        "note": "Community homepage identifies Guadalajara."
       }
     ]
   },
@@ -13992,14 +14011,15 @@
     "id": "pyladies-cuernavaca",
     "name": "PyLadies Cuernavaca",
     "kind": "community",
-    "description": "Named in Python CDMX's friendly-community directory; independent activity and meeting schedule not verified.",
+    "description": "Local PyLadies chapter focused on computational bioinformatics; introductory workshop describes monthly last-Friday meetings, not independently confirmed as current.",
     "topics": [
       "Python",
+      "bioinformatics",
       "technical education"
     ],
     "scope": "regional",
     "status": "unknown",
-    "verification": "source_supported",
+    "verification": "primary_verified",
     "locations": [
       {
         "state": "Morelos",
@@ -14009,7 +14029,7 @@
         "longitude": null
       }
     ],
-    "website": "https://pythoncdmx.org/comunidad/comunidades/",
+    "website": "https://pyladies-cuernavaca.quarto.pub/web/",
     "last_reviewed": "2026-12-12",
     "evidence": [
       {
@@ -14021,6 +14041,24 @@
           "locations"
         ],
         "note": "Named in Python CDMX's friendly-community directory; independent activity and meeting schedule not verified."
+      },
+      {
+        "source_id": "s-pyladies-cuernavaca-about",
+        "fields": [
+          "name",
+          "description",
+          "locations",
+          "topics",
+          "website"
+        ],
+        "note": "Local PyLadies chapter focused on computational bioinformatics; introductory workshop describes monthly last-Friday meetings, not independently confirmed as current."
+      },
+      {
+        "source_id": "s-pyladies-cuernavaca-intro",
+        "fields": [
+          "description"
+        ],
+        "note": "Historical introductory workshop describes cadence."
       }
     ]
   },
@@ -14063,15 +14101,24 @@
     "id": "rustmx",
     "name": "RustMX",
     "kind": "community",
-    "description": "Named in Python CDMX's friendly-community directory; independent activity and meeting schedule not verified.",
+    "description": "Mexican community for Rust programming knowledge exchange; Meetup group lists Mexico City. Current event cadence unverified.",
     "topics": [
-      "Rust"
+      "Rust",
+      "software development"
     ],
     "scope": "national",
     "status": "unknown",
-    "verification": "source_supported",
-    "locations": [],
-    "website": "https://pythoncdmx.org/comunidad/comunidades/",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Ciudad de México",
+        "city": "Ciudad de México",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://rustmx.github.io/",
     "last_reviewed": "2026-12-12",
     "evidence": [
       {
@@ -14083,6 +14130,25 @@
           "locations"
         ],
         "note": "Named in Python CDMX's friendly-community directory; independent activity and meeting schedule not verified."
+      },
+      {
+        "source_id": "s-rustmx-official",
+        "fields": [
+          "name",
+          "description",
+          "locations",
+          "topics",
+          "website"
+        ],
+        "note": "Mexican community for Rust programming knowledge exchange; Meetup group lists Mexico City. Current event cadence unverified."
+      },
+      {
+        "source_id": "s-rustmx-meetup",
+        "fields": [
+          "locations",
+          "description"
+        ],
+        "note": "Community's Meetup group identifies Mexico City and knowledge exchange."
       }
     ]
   },
@@ -15637,6 +15703,158 @@
           "end_date"
         ],
         "note": "Organizer publishes retrospective of January conference in Cancún."
+      }
+    ]
+  },
+  {
+    "id": "cinvestav",
+    "name": "Centro de Investigación y de Estudios Avanzados del IPN (Cinvestav)",
+    "kind": "research_institution",
+    "description": "Research institution identified on CCE conference site.",
+    "topics": [
+      "electronics",
+      "computing",
+      "automatic control"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://cce.cinvestav.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-cce-2026-home",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Research institution identified on CCE conference site."
+      }
+    ]
+  },
+  {
+    "id": "cce-cinvestav",
+    "name": "International Conference on Electrical Engineering, Computing Science and Automatic Control (CCE)",
+    "kind": "conference_series",
+    "description": "Recurring electrical engineering, computing and control conference; 23rd edition in 2026.",
+    "topics": [
+      "electronics",
+      "computing",
+      "automatic control"
+    ],
+    "scope": "international",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://cce.cinvestav.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-cce-2026-home",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Recurring electrical engineering, computing and control conference; 23rd edition in 2026."
+      }
+    ]
+  },
+  {
+    "id": "cce-cinvestav-2026",
+    "name": "23rd CCE 2026",
+    "kind": "event_edition",
+    "description": "Official technical program includes September 9 session; full edition dates and occurrence not established.",
+    "topics": [
+      "electronics",
+      "computing",
+      "automatic control"
+    ],
+    "scope": "international",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://cce.cinvestav.mx/index.php/technical-program/cce-2026/schedule-cce-2026-html.html",
+    "last_reviewed": "2026-12-12",
+    "event_status": "announced",
+    "evidence": [
+      {
+        "source_id": "s-cce-2026-schedule",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status"
+        ],
+        "note": "Official technical program includes September 9 session; full edition dates and occurrence not established."
+      }
+    ]
+  },
+  {
+    "id": "ieee-eds-cinvestav-zacatenco",
+    "name": "IEEE EDS Cinvestav Zacatenco Student Chapter",
+    "kind": "community",
+    "description": "Student chapter issuing semiconductor seminar invitations.",
+    "topics": [
+      "semiconductors",
+      "electronics"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://events.vtools.ieee.org/m/559054",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-ieee-eds-cinvestav-seminars",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Student chapter issuing semiconductor seminar invitations."
+      }
+    ]
+  },
+  {
+    "id": "ieee-eds-cinvestav-seminar-cycle",
+    "name": "Ciclo de Seminarios IEEE EDS Cinvestav",
+    "kind": "workshop_series",
+    "description": "Recurring technical seminar cycle; third and fourth 2026 cycles documented.",
+    "topics": [
+      "semiconductors",
+      "electronics"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://events.vtools.ieee.org/m/559054",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-ieee-eds-cinvestav-seminars",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Recurring technical seminar cycle; third and fourth 2026 cycles documented."
+      },
+      {
+        "source_id": "s-ieee-eds-cinvestav-fourth",
+        "fields": [
+          "description"
+        ],
+        "note": "Fourth cycle invitation."
       }
     ]
   }
