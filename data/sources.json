@@ -3715,5 +3715,68 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-12",
     "note": "Official indexed institutional page supports the stated organizational function; service terms not independently verified."
+  },
+  {
+    "id": "s-ipn-institutional",
+    "url": "https://www.ipn.mx/dsett/conocenos/mision-y-vision.html",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Official indexed institutional content; service access not tested."
+  },
+  {
+    "id": "s-ipn-diet-institutional",
+    "url": "https://www.ipn.mx/diet/incubacion.html",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Official indexed institutional content; service access not tested."
+  },
+  {
+    "id": "s-ipn-vitrina-tecnologica-institutional",
+    "url": "https://www.ipn.mx/dsett/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Official indexed institutional content; service access not tested."
+  },
+  {
+    "id": "s-tec-monterrey-institutional",
+    "url": "https://tecscience.tec.mx/es/negocios-innovacion/direccion-de-transferencia-de-tecnologia/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Official indexed institutional content; service access not tested."
+  },
+  {
+    "id": "s-distrito-innovacion-monterrey-institutional",
+    "url": "https://distritoinnovacionmonterrey.tec.mx/es/hub-innovacion-emprendimiento",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Official indexed institutional content; service access not tested."
+  },
+  {
+    "id": "s-uanl-institutional",
+    "url": "https://www.uanl.mx/dependencias/direccion-de-transferencia-de-conocimiento/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Official indexed institutional content; service access not tested."
+  },
+  {
+    "id": "s-uanl-ciett-institutional",
+    "url": "https://www.uanl.mx/dependencias/centro-de-incubacion-de-empresas-y-transferencia-de-tecnologia/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Official indexed institutional content; service access not tested."
+  },
+  {
+    "id": "s-uanl-incubadora-aceleradora-institutional",
+    "url": "https://propiedadindustrial.uanl.mx/incubadora-y-aceleradora-de-empresas/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Official indexed institutional content; service access not tested."
+  },
+  {
+    "id": "s-uanl-dede-institutional",
+    "url": "https://www.uanl.mx/dependencias/direccion-de-emprendimiento-y-desarrollo-empresarial/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Official indexed institutional content; service access not tested."
   }
 ]
