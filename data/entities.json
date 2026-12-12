@@ -14511,5 +14511,613 @@
         "note": "University identified as physical venue of joint GNOME Latam and CCOSS event."
       }
     ]
+  },
+  {
+    "id": "amrob",
+    "name": "Asociación Mexicana de Robótica e Industria A.C. (AMRob)",
+    "kind": "professional_society",
+    "description": "Research community promoting robotics education, research and industry collaboration.",
+    "topics": [
+      "robotics",
+      "automation",
+      "technical education"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://mecatronica.ibero.mx/comrob2026/en/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-comrob-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Research community promoting robotics education, research and industry collaboration."
+      }
+    ]
+  },
+  {
+    "id": "fmr",
+    "name": "Federación Mexicana de Robótica A.C. (FMR)",
+    "kind": "coalition",
+    "description": "Federation organizing national academic robotics competitions and conferences.",
+    "topics": [
+      "robotics",
+      "automation",
+      "technical education"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://femexrobotica.org/tmr2027/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-tmr-2027",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Federation organizing national academic robotics competitions and conferences."
+      }
+    ]
+  },
+  {
+    "id": "ibero-cdmx",
+    "name": "Universidad Iberoamericana Ciudad de México",
+    "kind": "academic_unit",
+    "description": "University listed as COMRob 2026 organizer and venue.",
+    "topics": [
+      "robotics",
+      "automation",
+      "technical education"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Ciudad de México",
+        "city": "Ciudad de México",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://mecatronica.ibero.mx/comrob2026/en/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-comrob-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "University listed as COMRob 2026 organizer and venue."
+      }
+    ]
+  },
+  {
+    "id": "utbis-puebla",
+    "name": "Universidad Tecnológica Bilingüe Internacional y Sustentable de Puebla",
+    "kind": "academic_unit",
+    "description": "University named as collaborating organizer of TMR 2026.",
+    "topics": [
+      "robotics",
+      "automation",
+      "technical education"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Puebla",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://femexrobotica.org/tmr2026/index.php/tmr-2026/historia/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-tmr-2026-history",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "University named as collaborating organizer of TMR 2026."
+      }
+    ]
+  },
+  {
+    "id": "comrob",
+    "name": "Congreso Mexicano de Robótica (COMRob)",
+    "kind": "conference_series",
+    "description": "Annual academic congress of AMRob.",
+    "topics": [
+      "robotics",
+      "automation",
+      "technical education"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://mecatronica.ibero.mx/comrob2026/en/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-comrob-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Annual academic congress of AMRob."
+      }
+    ]
+  },
+  {
+    "id": "comrob-2026",
+    "name": "XXVIII Congreso Mexicano de Robótica",
+    "kind": "event_edition",
+    "description": "Organizer thanks attendees and identifies post-congress publication opportunity.",
+    "topics": [
+      "robotics",
+      "automation",
+      "technical education"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Ciudad de México",
+        "city": "Ciudad de México",
+        "venue": "Universidad Iberoamericana",
+        "precision": "venue",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://mecatronica.ibero.mx/comrob2026/en/",
+    "last_reviewed": "2026-12-12",
+    "event_status": "completed",
+    "start_date": "2026-10-26",
+    "end_date": "2026-10-28",
+    "evidence": [
+      {
+        "source_id": "s-comrob-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Organizer thanks attendees and identifies post-congress publication opportunity."
+      }
+    ]
+  },
+  {
+    "id": "tmr",
+    "name": "Torneo Mexicano de Robótica",
+    "kind": "conference_series",
+    "description": "Annual national academic robotics competition organized since 2008.",
+    "topics": [
+      "robotics",
+      "automation",
+      "technical education"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://femexrobotica.org/tmr2027/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-tmr-2027",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Annual national academic robotics competition organized since 2008."
+      }
+    ]
+  },
+  {
+    "id": "tmr-2026",
+    "name": "Torneo Mexicano de Robótica 2026",
+    "kind": "event_edition",
+    "description": "Organizer history announces April dates and collaborating university; actual occurrence not established here.",
+    "topics": [
+      "robotics",
+      "automation",
+      "technical education"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Puebla",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://femexrobotica.org/tmr2026/index.php/tmr-2026/historia/",
+    "last_reviewed": "2026-12-12",
+    "event_status": "announced",
+    "start_date": "2026-04-16",
+    "end_date": "2026-04-18",
+    "evidence": [
+      {
+        "source_id": "s-tmr-2026-history",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Organizer history announces April dates and collaborating university; actual occurrence not established here."
+      }
+    ]
+  },
+  {
+    "id": "tmr-2027",
+    "name": "Torneo Mexicano de Robótica 2027",
+    "kind": "event_edition",
+    "description": "Official site announces March 2027 in Zacatecas; exact dates and registration pending.",
+    "topics": [
+      "robotics",
+      "automation",
+      "technical education"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Zacatecas",
+        "city": "Zacatecas",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://femexrobotica.org/tmr2027/",
+    "last_reviewed": "2026-12-12",
+    "event_status": "announced",
+    "evidence": [
+      {
+        "source_id": "s-tmr-2027",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status"
+        ],
+        "note": "Official site announces March 2027 in Zacatecas; exact dates and registration pending."
+      }
+    ]
+  },
+  {
+    "id": "mexcir",
+    "name": "Mexican Conference on Intelligent Robots (MEXCIR)",
+    "kind": "conference_series",
+    "description": "Robotics research conference with tutorials and peer-reviewed contributions.",
+    "topics": [
+      "robotics",
+      "automation",
+      "technical education"
+    ],
+    "scope": "international",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://femexrobotica.org/mexcir2026/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-mexcir-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Robotics research conference with tutorials and peer-reviewed contributions."
+      }
+    ]
+  },
+  {
+    "id": "mexcir-2025",
+    "name": "First Mexican Conference on Intelligent Robots",
+    "kind": "event_edition",
+    "description": "Federation archive lists historical conference; occurrence not separately established.",
+    "topics": [
+      "robotics",
+      "automation",
+      "technical education"
+    ],
+    "scope": "international",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Ciudad de México",
+        "city": "Ciudad de México",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://femexrobotica.org/fmr/eventos/",
+    "last_reviewed": "2026-12-12",
+    "event_status": "announced",
+    "start_date": "2025-06-25",
+    "end_date": "2025-06-27",
+    "evidence": [
+      {
+        "source_id": "s-fmr-event-history",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Federation archive lists historical conference; occurrence not separately established."
+      }
+    ]
+  },
+  {
+    "id": "mexcir-2026",
+    "name": "Second Mexican Conference on Intelligent Robots",
+    "kind": "event_edition",
+    "description": "Organizer program announces hybrid conference in Zacatecas, with tutorials and panels.",
+    "topics": [
+      "robotics",
+      "automation",
+      "technical education"
+    ],
+    "scope": "international",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Zacatecas",
+        "city": "Zacatecas",
+        "venue": "COZCyT",
+        "precision": "venue",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://femexrobotica.org/mexcir2026/",
+    "last_reviewed": "2026-12-12",
+    "event_status": "announced",
+    "start_date": "2026-06-17",
+    "end_date": "2026-06-19",
+    "evidence": [
+      {
+        "source_id": "s-mexcir-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Organizer program announces hybrid conference in Zacatecas, with tutorials and panels."
+      }
+    ]
+  },
+  {
+    "id": "fmr-winter-school",
+    "name": "Winter School of Robotics",
+    "kind": "workshop_series",
+    "description": "Federation identifies winter school among its robotics initiatives; edition details unverified.",
+    "topics": [
+      "robotics",
+      "automation",
+      "technical education"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://femexrobotica.org/mexcir2026/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-mexcir-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Federation identifies winter school among its robotics initiatives; edition details unverified."
+      }
+    ]
+  },
+  {
+    "id": "ropec",
+    "name": "IEEE Autumn Meeting on Power, Electronics and Computing (ROPEC)",
+    "kind": "conference_series",
+    "description": "Recurring international engineering conference; 2026 is 28th edition.",
+    "topics": [
+      "power engineering",
+      "electronics",
+      "computing"
+    ],
+    "scope": "international",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://2026.ropec.org/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-ropec-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Recurring international engineering conference; 2026 is 28th edition."
+      }
+    ]
+  },
+  {
+    "id": "ropec-2026",
+    "name": "ROPEC 2026",
+    "kind": "event_edition",
+    "description": "IEEE call announces November conference in Morelia; occurrence not verified.",
+    "topics": [
+      "power engineering",
+      "electronics",
+      "computing"
+    ],
+    "scope": "international",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Michoacán",
+        "city": "Morelia",
+        "venue": "Centro Cultural Universitario",
+        "precision": "venue",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://enotice.vtools.ieee.org/public/202998",
+    "last_reviewed": "2026-12-12",
+    "event_status": "announced",
+    "start_date": "2026-11-09",
+    "end_date": "2026-11-11",
+    "evidence": [
+      {
+        "source_id": "s-ropec-2026-ieee",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "event_status",
+          "start_date",
+          "end_date"
+        ],
+        "note": "IEEE call announces November conference in Morelia; occurrence not verified."
+      }
+    ]
+  },
+  {
+    "id": "umsnh",
+    "name": "Universidad Michoacana de San Nicolás de Hidalgo",
+    "kind": "academic_unit",
+    "description": "Institution named in ROPEC 2026 organizing group.",
+    "topics": [
+      "power engineering",
+      "electronics",
+      "computing"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Michoacán",
+        "city": "Morelia",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://2026.ropec.org/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-ropec-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Institution named in ROPEC 2026 organizing group."
+      }
+    ]
+  },
+  {
+    "id": "tecnm-morelia",
+    "name": "Instituto Tecnológico de Morelia",
+    "kind": "academic_unit",
+    "description": "Institution named in ROPEC 2026 organizing group.",
+    "topics": [
+      "power engineering",
+      "electronics",
+      "computing"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Michoacán",
+        "city": "Morelia",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://2026.ropec.org/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-ropec-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Institution named in ROPEC 2026 organizing group."
+      }
+    ]
   }
 ]
