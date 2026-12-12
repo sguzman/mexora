@@ -3064,5 +3064,68 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-12",
     "note": "Organizer date block December 18–20 2026; prose says a day; verify before attendance."
+  },
+  {
+    "id": "s-jsconf-mx-2027",
+    "url": "https://www.jsconf.mx/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Organizer announces November 18–19, 2027 in Guadalajara; talks and workshops."
+  },
+  {
+    "id": "s-jsconf-mx-archive",
+    "url": "https://www.jsconf.mx/past-editions",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Organizer retrospectively reports 2023–2026 editions and exact dates."
+  },
+  {
+    "id": "s-bsides-cdmx-history",
+    "url": "https://bsidescdmx.org/es/acerca/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Organizer history reports 2018, 2019, 2023–2025 editions and cancellations in 2020–2022."
+  },
+  {
+    "id": "s-bsides-cdmx-2027",
+    "url": "https://bsidescdmx.org/es/evento/2027/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Sixth edition announced July 16, 2027; venue not yet confirmed."
+  },
+  {
+    "id": "s-flisol-mexico-2026",
+    "url": "https://flisol.info/FLISOL2026/Mexico",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "National organizer index lists 19 sites; general date April 25; local dates may differ."
+  },
+  {
+    "id": "s-flisol-acayucan-2026",
+    "url": "https://flisol.info/FLISOL2026/Mexico/Acayucan",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Local organizer announces May 9 at Instituto Tecnológico Superior de Acayucan."
+  },
+  {
+    "id": "s-flisol-tecamac-2026",
+    "url": "https://flisol.info/FLISOL2026/Mexico/EdoMex/Tec%C3%A1mac/UTTEC",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Local university program schedules March 13; conferences, workshops and software installation."
+  },
+  {
+    "id": "s-utm-simposio-2026",
+    "url": "https://simposio.utm.mx/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "University site announces eleventh symposium October 15–16, 2026 and links tenth edition in 2024."
+  },
+  {
+    "id": "s-utm-simposio-talleres-2026",
+    "url": "https://simposio.utm.mx/talleres.html",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Workshop program dates October 15–16, 2026."
   }
 ]
