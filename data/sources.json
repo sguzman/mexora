@@ -3127,5 +3127,68 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-12",
     "note": "Workshop program dates October 15–16, 2026."
+  },
+  {
+    "id": "s-flisol-lapaz-bcs-2026",
+    "url": "https://flisol.info/FLISOL2026/Mexico/Baja%20California%20Sur,%20La%20Paz",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Seventh hosted edition announced; installation, talks and hackathon."
+  },
+  {
+    "id": "s-flisol-el-rule-2026",
+    "url": "https://flisol.info/FLISOL2026/Mexico/CDMX/ElRule",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Program lists Linux, containers, virtualization and homelab talks; local date not stated."
+  },
+  {
+    "id": "s-flisol-unam-2026",
+    "url": "https://flisol.info/FLISOL2026/Mexico/CDMX/UNAM",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Lab invitation lists free installation, talks and workshops."
+  },
+  {
+    "id": "s-flisol-tesoem-2026",
+    "url": "https://flisol.info/FLISOL2026/Mexico/EdoMex/La%20Paz/Tesoem",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Local academic program lists talks and workshops; exact date not established."
+  },
+  {
+    "id": "s-flisol-toluca-2026",
+    "url": "https://flisol.info/FLISOL2026/Mexico/EdoMex/Toluca",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Sixteenth hosted edition announced, with workshops and Hackatec; venue in Metepec."
+  },
+  {
+    "id": "s-flisol-ecatepec-2026",
+    "url": "https://flisol.info/FLISOL2026/Mexico/FLISOL2026/Mexico/EdoMex/Ecatepec",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Local lab organizes free-software program; stale page heading conflicts with explicit 2026 date."
+  },
+  {
+    "id": "s-flisol-boca-del-rio-2026",
+    "url": "https://flisol.info/FLISOL2026/Mexico/FLISOL2026/Mexico/Veracruz/Boca%20del%20Rio",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Student invitation announces week of workshops and competitions."
+  },
+  {
+    "id": "s-flisol-chalco-2026",
+    "url": "https://flisol.info/FLISOL2026/Mexico/FLISOL2026/M%C3%A9xico/EdoMex/Chalco/TESCHA",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Academic program announces talks and workshops."
+  },
+  {
+    "id": "s-flisol-linuxcabal-2026",
+    "url": "https://flisol.info/FLISOL2026/Mexico/Guadalajara/LinuxCabal",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Organizer announces installation festival, workshops and community networking."
   }
 ]
