@@ -2986,5 +2986,59 @@
         "note": "Cluster self-identifies membership in CANIETI."
       }
     ]
+  },
+  {
+    "id": "cluster-automotriz-slp-member_of-redcam",
+    "from_id": "cluster-automotriz-slp",
+    "to_id": "redcam",
+    "kind": "member_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-redcam-slp",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed national network member."
+      }
+    ]
+  },
+  {
+    "id": "nodo-innovacion-sinaloa-associated_with-confie",
+    "from_id": "nodo-innovacion-sinaloa",
+    "to_id": "confie",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-confie",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "State report identifies CONFÍE promotion of Nodo."
+      }
+    ]
+  },
+  {
+    "id": "red-ecos-qroo-associated_with-coqhcyt",
+    "from_id": "red-ecos-qroo",
+    "to_id": "coqhcyt",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-red-ecos-qroo",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Council represented in installation announcement; governance not inferred."
+      }
+    ]
   }
 ]

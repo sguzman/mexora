@@ -9510,5 +9510,449 @@
         "note": "Geographic, statistical and economic information initiative replicated in Puebla through state collaboration with INEGI."
       }
     ]
+  },
+  {
+    "id": "concyteq",
+    "name": "Consejo de Ciencia y Tecnología del Estado de Querétaro (CONCYTEQ)",
+    "kind": "other",
+    "description": "State science and technology council listed in municipal entrepreneurship directory.",
+    "topics": [
+      "science policy",
+      "innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Querétaro",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or reported city, not exact facility"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-concyteq",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations"
+        ],
+        "note": "State science and technology council listed in municipal entrepreneurship directory."
+      }
+    ]
+  },
+  {
+    "id": "aerocluster-queretaro",
+    "name": "Aeroclúster de Querétaro A.C.",
+    "kind": "industry_cluster",
+    "description": "Aerospace cluster; state directory reports more than 60 members including education and research institutions.",
+    "topics": [
+      "aerospace",
+      "industrial collaboration"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Querétaro",
+        "city": "Colón",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or reported city, not exact facility"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-aerocluster-queretaro",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations"
+        ],
+        "note": "Aerospace cluster; state directory reports more than 60 members including education and research institutions."
+      },
+      {
+        "source_id": "s-aerocluster-colon",
+        "fields": [
+          "locations"
+        ],
+        "note": "Municipal directory locates aerospace cluster at Colón."
+      }
+    ]
+  },
+  {
+    "id": "gdg-queretaro",
+    "name": "GDG Querétaro",
+    "kind": "community",
+    "description": "Developer community organizing software technology events.",
+    "topics": [
+      "software",
+      "training"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Querétaro",
+        "city": "Santiago de Querétaro",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or reported city, not exact facility"
+      }
+    ],
+    "website": "https://gdg.community.dev/gdg-queretaro/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-gdg-queretaro",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Developer community organizing software technology events."
+      }
+    ]
+  },
+  {
+    "id": "coqhcyt",
+    "name": "Consejo Quintanarroense de Humanidades, Ciencias y Tecnologías (COQHCYT)",
+    "kind": "other",
+    "description": "State science and technology council named in state announcement of Red ECOS installation.",
+    "topics": [
+      "science policy",
+      "innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Quintana Roo",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or reported city, not exact facility"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-coqhcyt",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations"
+        ],
+        "note": "State science and technology council named in state announcement of Red ECOS installation."
+      }
+    ]
+  },
+  {
+    "id": "red-ecos-qroo",
+    "name": "Red ECOS Quintana Roo",
+    "kind": "network",
+    "description": "State institutional collaboration network installed in Cancún; distinct from Mexico City network.",
+    "topics": [
+      "research collaboration",
+      "innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Quintana Roo",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or reported city, not exact facility"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-red-ecos-qroo",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations"
+        ],
+        "note": "State institutional collaboration network installed in Cancún; distinct from Mexico City network."
+      }
+    ]
+  },
+  {
+    "id": "gdg-cancun",
+    "name": "GDG Cancún",
+    "kind": "community",
+    "description": "Developer community with published DevFest and Flutter event announcements.",
+    "topics": [
+      "software",
+      "training"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Quintana Roo",
+        "city": "Cancún",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or reported city, not exact facility"
+      }
+    ],
+    "website": "https://gdg.community.dev/gdg-cancun/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-gdg-cancun",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Developer community with published DevFest and Flutter event announcements."
+      }
+    ]
+  },
+  {
+    "id": "distrito-financiero-tecnologico-cancun",
+    "name": "Distrito Financiero y Tecnológico de Cancún",
+    "kind": "public_program",
+    "description": "Formally designated economic development pole focused on financial and technology services; operational maturity unconfirmed.",
+    "topics": [
+      "financial technology",
+      "economic development"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Quintana Roo",
+        "city": "Cancún",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or reported city, not exact facility"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-distrito-financiero-tecnologico-cancun",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations"
+        ],
+        "note": "Formally designated economic development pole focused on financial and technology services; operational maturity unconfirmed."
+      }
+    ]
+  },
+  {
+    "id": "copocyt",
+    "name": "Consejo Potosino de Ciencia y Tecnología (COPOCYT)",
+    "kind": "other",
+    "description": "Decentralized state council coordinating scientific research, innovation and industry collaboration.",
+    "topics": [
+      "science policy",
+      "innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "San Luis Potosí",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or reported city, not exact facility"
+      }
+    ],
+    "website": "https://sedeco.slp.gob.mx/copocyt/copo/quienes-somos/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-copocyt",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Decentralized state council coordinating scientific research, innovation and industry collaboration."
+      }
+    ]
+  },
+  {
+    "id": "cluster-automotriz-slp",
+    "name": "Clúster Automotriz de San Luis Potosí A.C.",
+    "kind": "industry_cluster",
+    "description": "Regional automotive industry association focused on industrial collaboration and competitiveness.",
+    "topics": [
+      "automotive",
+      "manufacturing"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "San Luis Potosí",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or reported city, not exact facility"
+      }
+    ],
+    "website": "https://www.clusterautomotrizslp.com/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cluster-automotriz-slp",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Regional automotive industry association focused on industrial collaboration and competitiveness."
+      }
+    ]
+  },
+  {
+    "id": "confie",
+    "name": "Coordinación General para el Fomento a la Investigación Científica y la Innovación del Estado de Sinaloa (CONFÍE)",
+    "kind": "other",
+    "description": "State research and innovation body supporting scientific events and strategic institutional collaboration.",
+    "topics": [
+      "science policy",
+      "innovation"
+    ],
+    "scope": "regional",
+    "status": "active",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Sinaloa",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or reported city, not exact facility"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-confie",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations"
+        ],
+        "note": "State research and innovation body supporting scientific events and strategic institutional collaboration."
+      },
+      {
+        "source_id": "s-confie-2026",
+        "fields": [
+          "status"
+        ],
+        "note": "Recent 2026 government report documents ongoing programs and institutional board representation."
+      },
+      {
+        "source_id": "s-confie-name",
+        "fields": [
+          "name"
+        ],
+        "note": "July 2026 state announcement confirms full institutional name."
+      }
+    ]
+  },
+  {
+    "id": "nodo-innovacion-sinaloa",
+    "name": "Nodo de Innovación Sinaloa",
+    "kind": "public_program",
+    "description": "State online information and evaluation system cataloging research, innovation and technological development.",
+    "topics": [
+      "research directory",
+      "scientific infrastructure"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Sinaloa",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Institutional territory or reported city, not exact facility"
+      }
+    ],
+    "website": "https://nodo.confie.gob.mx/About",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-nodo-innovacion-sinaloa",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "State online information and evaluation system cataloging research, innovation and technological development."
+      }
+    ]
   }
 ]

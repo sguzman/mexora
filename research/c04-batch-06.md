@@ -1,0 +1,15 @@
+# C04 batch 06 — 2026-12-11
+
+- Consejo de Ciencia y Tecnología del Estado de Querétaro (CONCYTEQ) — State science and technology council listed in municipal entrepreneurship directory. [Source](https://emprende.municipiodequeretaro.gob.mx/directorio/entidades).
+- Aeroclúster de Querétaro A.C. — Aerospace cluster; state directory reports more than 60 members including education and research institutions. [Source](https://queretaro.gob.mx/web/sedesu/cluster).
+- GDG Querétaro — Developer community organizing software technology events. [Source](https://gdg.community.dev/gdg-queretaro/).
+- Consejo Quintanarroense de Humanidades, Ciencias y Tecnologías (COQHCYT) — State science and technology council named in state announcement of Red ECOS installation. [Source](https://cgc.qroo.gob.mx/quintana-roo-se-suma-a-la-politica-nacional-para-hacer-de-mexico-una-potencia-cientifica-y-tecnologica-mara-lezama/).
+- Red ECOS Quintana Roo — State institutional collaboration network installed in Cancún; distinct from Mexico City network. [Source](https://cgc.qroo.gob.mx/quintana-roo-se-suma-a-la-politica-nacional-para-hacer-de-mexico-una-potencia-cientifica-y-tecnologica-mara-lezama/).
+- GDG Cancún — Developer community with published DevFest and Flutter event announcements. [Source](https://gdg.community.dev/gdg-cancun/).
+- Distrito Financiero y Tecnológico de Cancún — Formally designated economic development pole focused on financial and technology services; operational maturity unconfirmed. [Source](https://sidof.segob.gob.mx/notas/docFuente/5795731).
+- Consejo Potosino de Ciencia y Tecnología (COPOCYT) — Decentralized state council coordinating scientific research, innovation and industry collaboration. [Source](https://sedeco.slp.gob.mx/copocyt/copo/quienes-somos/).
+- Clúster Automotriz de San Luis Potosí A.C. — Regional automotive industry association focused on industrial collaboration and competitiveness. [Source](https://www.clusterautomotrizslp.com/).
+- Coordinación General para el Fomento a la Investigación Científica y la Innovación del Estado de Sinaloa (CONFÍE) — State research and innovation body supporting scientific events and strategic institutional collaboration. [Source](https://sinaloa.gob.mx/contribuye-confie-al-progreso-de-sinaloa-a-traves-de-la-ciencia-y-la-innovacion/).
+- Nodo de Innovación Sinaloa — State online information and evaluation system cataloging research, innovation and technological development. [Source](https://nodo.confie.gob.mx/About).
+
+Four bounded initial surveys completed. Official state, municipal, chapter and industry directories searched. Independent GDG searches for SLP and Culiacán inconclusive. No exact coordinates, personal profiles, or operational claim for the Cancún district. Follow-up: Querétaro industrial roster, SJR meetup identity, Cancún DevFest dates, Sinaloa laboratory directory, COPOCYT events. Next: Sonora, Tabasco, Tamaulipas, Tlaxcala.

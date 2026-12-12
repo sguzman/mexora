@@ -154,23 +154,31 @@
   },
   {
     "state": "Querétaro",
-    "status": "not_started",
-    "notes": []
+    "status": "reviewed",
+    "notes": [
+      "2026-12-11: bounded initial institutional and community searches. CONCYTEQ, aerospace cluster, GDG; state industrial and municipal entrepreneur directories; San Juan del Río meetup lead."
+    ]
   },
   {
     "state": "Quintana Roo",
-    "status": "not_started",
-    "notes": []
+    "status": "reviewed",
+    "notes": [
+      "2026-12-11: bounded initial institutional and community searches. COQHCYT, Red ECOS, GDG Cancún, designated financial/technology district; independent cluster and secondary municipalities remain gaps."
+    ]
   },
   {
     "state": "San Luis Potosí",
-    "status": "not_started",
-    "notes": []
+    "status": "reviewed",
+    "notes": [
+      "2026-12-11: bounded initial institutional and community searches. COPOCYT and automotive cluster; independent developer search inconclusive; industrial and event inventory incomplete."
+    ]
   },
   {
     "state": "Sinaloa",
-    "status": "not_started",
-    "notes": []
+    "status": "reviewed",
+    "notes": [
+      "2026-12-11: bounded initial institutional and community searches. CONFÍE and Nodo innovation directory; independent developer search inconclusive; industrial and secondary-city inventory incomplete."
+    ]
   },
   {
     "state": "Sonora",

@@ -2560,5 +2560,145 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-11",
     "note": "Regional directory identifies additional collective leads, including CLUSTEC Tlaxcala."
+  },
+  {
+    "id": "s-concyteq",
+    "url": "https://emprende.municipiodequeretaro.gob.mx/directorio/entidades",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State science and technology council listed in municipal entrepreneurship directory."
+  },
+  {
+    "id": "s-aerocluster-queretaro",
+    "url": "https://queretaro.gob.mx/web/sedesu/cluster",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Aerospace cluster; state directory reports more than 60 members including education and research institutions."
+  },
+  {
+    "id": "s-gdg-queretaro",
+    "url": "https://gdg.community.dev/gdg-queretaro/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Developer community organizing software technology events."
+  },
+  {
+    "id": "s-coqhcyt",
+    "url": "https://cgc.qroo.gob.mx/quintana-roo-se-suma-a-la-politica-nacional-para-hacer-de-mexico-una-potencia-cientifica-y-tecnologica-mara-lezama/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State science and technology council named in state announcement of Red ECOS installation."
+  },
+  {
+    "id": "s-red-ecos-qroo",
+    "url": "https://cgc.qroo.gob.mx/quintana-roo-se-suma-a-la-politica-nacional-para-hacer-de-mexico-una-potencia-cientifica-y-tecnologica-mara-lezama/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State institutional collaboration network installed in Cancún; distinct from Mexico City network."
+  },
+  {
+    "id": "s-gdg-cancun",
+    "url": "https://gdg.community.dev/gdg-cancun/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Developer community with published DevFest and Flutter event announcements."
+  },
+  {
+    "id": "s-distrito-financiero-tecnologico-cancun",
+    "url": "https://sidof.segob.gob.mx/notas/docFuente/5795731",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Formally designated economic development pole focused on financial and technology services; operational maturity unconfirmed."
+  },
+  {
+    "id": "s-copocyt",
+    "url": "https://sedeco.slp.gob.mx/copocyt/copo/quienes-somos/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Decentralized state council coordinating scientific research, innovation and industry collaboration."
+  },
+  {
+    "id": "s-cluster-automotriz-slp",
+    "url": "https://www.clusterautomotrizslp.com/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Regional automotive industry association focused on industrial collaboration and competitiveness."
+  },
+  {
+    "id": "s-confie",
+    "url": "https://sinaloa.gob.mx/contribuye-confie-al-progreso-de-sinaloa-a-traves-de-la-ciencia-y-la-innovacion/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State research and innovation body supporting scientific events and strategic institutional collaboration."
+  },
+  {
+    "id": "s-nodo-innovacion-sinaloa",
+    "url": "https://nodo.confie.gob.mx/About",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State online information and evaluation system cataloging research, innovation and technological development."
+  },
+  {
+    "id": "s-aerocluster-colon",
+    "url": "https://emprende.municipiodequeretaro.gob.mx/directorio/entidades/?tipo=2",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Municipal directory locates aerospace cluster at Colón."
+  },
+  {
+    "id": "s-gdg-qro-sjr",
+    "url": "https://gdg.community.dev/events/details/google-gdg-queretaro-presents-sjr-devs-meetup/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Chapter announces meetup in San Juan del Río; independent group identity not inferred."
+  },
+  {
+    "id": "s-gdg-cancun-devfest-2026",
+    "url": "https://gdg.community.dev/events/details/google-gdg-cancun-presents-devfest-cancun-2026/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Organizer advertises 2026 DevFest; actual occurrence not independently established."
+  },
+  {
+    "id": "s-qroo-distrito-state",
+    "url": "https://qroo.gob.mx/declaratoria-de-polo-de-desarrollo-para-el-bienestar-fortalece-al-distrito-financiero-y-tecnologico-de-cancun-para-generar-mas-empleo-y-bienestar-mara-lezama/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State announcement corroborates district designation."
+  },
+  {
+    "id": "s-redcam-slp",
+    "url": "https://www.redcam.org.mx/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "National automotive network lists San Luis Potosí cluster."
+  },
+  {
+    "id": "s-copocyt-events",
+    "url": "https://sedeco.slp.gob.mx/copocyt/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Council lists science week and 2026 science outreach fair."
+  },
+  {
+    "id": "s-confie-2026",
+    "url": "https://sinaloa.gob.mx/fortalecen-programas-de-confie-el-acceso-de-sinaloenses-a-la-ciencia-y-el-conocimiento/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Recent 2026 government report documents ongoing programs and institutional board representation."
+  },
+  {
+    "id": "s-nodo-sinaloa-infrastructure",
+    "url": "https://nodo.confie.gob.mx/Infraestructuras",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Infrastructure directory lists laboratories and entrepreneurship park; no personal profiles extracted."
+  },
+  {
+    "id": "s-confie-name",
+    "url": "https://sinaloa.gob.mx/la-gobernadora-yeraldine-realiza-nombramientos-en-confie-conalep-y-desarrollo-urbano-tres-rios/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "July 2026 state announcement confirms full institutional name."
   }
 ]
