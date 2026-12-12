@@ -1335,8 +1335,8 @@
     "id": "redi-jalisco-associated-with-sicyt-jalisco",
     "from_id": "redi-jalisco",
     "to_id": "sicyt-jalisco",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "has_listed_contact",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-redi-jalisco",
@@ -1389,8 +1389,8 @@
     "id": "mind-mexico-associated-with-ccij",
     "from_id": "mind-mexico",
     "to_id": "ccij",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "profiled_by",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-mind-ccij",
@@ -1443,8 +1443,8 @@
     "id": "innovatio-jalisco-associated-with-sicyt-jalisco",
     "from_id": "innovatio-jalisco",
     "to_id": "sicyt-jalisco",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "created_by",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-innovatio-jalisco",
@@ -1461,8 +1461,8 @@
     "id": "innovatio-jalisco-associated-with-coecytjal",
     "from_id": "innovatio-jalisco",
     "to_id": "coecytjal",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "supported_by",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-innovatio-jalisco",
@@ -1569,8 +1569,8 @@
     "id": "redi-impulsa-associated-with-sicyt-jalisco",
     "from_id": "redi-impulsa",
     "to_id": "sicyt-jalisco",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "funded_by",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-redi-impulsa-2026",
@@ -1587,8 +1587,8 @@
     "id": "industrial-cluster-40-associated-with-jalisco-digital-hub",
     "from_id": "industrial-cluster-40",
     "to_id": "jalisco-digital-hub",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_in_innovation_model",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-jalisco-digital-hub",
@@ -1605,8 +1605,8 @@
     "id": "ciiot-jalisco-associated-with-jalisco-digital-hub",
     "from_id": "ciiot-jalisco",
     "to_id": "jalisco-digital-hub",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_in_innovation_model",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-jalisco-digital-hub",
@@ -1731,8 +1731,8 @@
     "id": "cuvalles-foro-ciencia-associated-with-coecytjal",
     "from_id": "cuvalles-foro-ciencia",
     "to_id": "coecytjal",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "supported_by",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-cuvalles-foro-b",
@@ -1785,8 +1785,8 @@
     "id": "cbta-19-sayula-associated-with-ceidtam-jalisco",
     "from_id": "cbta-19-sayula",
     "to_id": "ceidtam-jalisco",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_by",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-ceidtam-jalisco",
@@ -1821,8 +1821,8 @@
     "id": "ieee-mexico-section-associated-with-ieee-mexico-council",
     "from_id": "ieee-mexico-section",
     "to_id": "ieee-mexico-council",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_council_section",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-ieee-council-sections",
@@ -1839,8 +1839,8 @@
     "id": "ieee-guadalajara-section-associated-with-ieee-mexico-council",
     "from_id": "ieee-guadalajara-section",
     "to_id": "ieee-mexico-council",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_council_section",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-ieee-council-sections",
@@ -2451,8 +2451,8 @@
     "id": "foro-semiconductores-mx-us-associated-with-canieti",
     "from_id": "foro-semiconductores-mx-us",
     "to_id": "canieti",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "event_collaboration",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-semiconductor-forum-arizona",
@@ -2487,8 +2487,8 @@
     "id": "ieee-aguascalientes-section-associated-with-ieee-mexico-council",
     "from_id": "ieee-aguascalientes-section",
     "to_id": "ieee-mexico-council",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_council_section",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-ieee-r9-councils-2026",
@@ -2505,8 +2505,8 @@
     "id": "ieee-centro-occidente-section-associated-with-ieee-mexico-council",
     "from_id": "ieee-centro-occidente-section",
     "to_id": "ieee-mexico-council",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_council_section",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-ieee-r9-councils-2026",
@@ -2523,8 +2523,8 @@
     "id": "ieee-guanajuato-section-associated-with-ieee-mexico-council",
     "from_id": "ieee-guanajuato-section",
     "to_id": "ieee-mexico-council",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_council_section",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-ieee-r9-councils-2026",
@@ -2541,8 +2541,8 @@
     "id": "ieee-monterrey-section-associated-with-ieee-mexico-council",
     "from_id": "ieee-monterrey-section",
     "to_id": "ieee-mexico-council",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_council_section",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-ieee-r9-councils-2026",
@@ -2559,8 +2559,8 @@
     "id": "ieee-morelos-section-associated-with-ieee-mexico-council",
     "from_id": "ieee-morelos-section",
     "to_id": "ieee-mexico-council",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_council_section",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-ieee-r9-councils-2026",
@@ -2577,8 +2577,8 @@
     "id": "ieee-puebla-section-associated-with-ieee-mexico-council",
     "from_id": "ieee-puebla-section",
     "to_id": "ieee-mexico-council",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_council_section",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-ieee-r9-councils-2026",
@@ -2595,8 +2595,8 @@
     "id": "ieee-queretaro-section-associated-with-ieee-mexico-council",
     "from_id": "ieee-queretaro-section",
     "to_id": "ieee-mexico-council",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_council_section",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-ieee-r9-councils-2026",
@@ -2613,8 +2613,8 @@
     "id": "ieee-veracruz-section-associated-with-ieee-mexico-council",
     "from_id": "ieee-veracruz-section",
     "to_id": "ieee-mexico-council",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_council_section",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-ieee-r9-councils-2026",
@@ -2685,8 +2685,8 @@
     "id": "cdit-vallejo-associated-with-red-ecos",
     "from_id": "cdit-vallejo",
     "to_id": "red-ecos",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "project_context",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-ecos-smart-city",
@@ -2739,8 +2739,8 @@
     "id": "redes-edomex-associated-with-comecyt",
     "from_id": "redes-edomex",
     "to_id": "comecyt",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "published_by",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-redes-edomex",
@@ -2775,8 +2775,8 @@
     "id": "valle-mentefactura-associated-with-idea-gto",
     "from_id": "valle-mentefactura",
     "to_id": "idea-gto",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "implemented_by",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-valle-mentefactura",
@@ -2829,8 +2829,8 @@
     "id": "pcyth-associated-with-citnova",
     "from_id": "pcyth",
     "to_id": "citnova",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "responsible_agency",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-pcyth",
@@ -2847,8 +2847,8 @@
     "id": "centro-emprendimiento-citnova-associated-with-citnova",
     "from_id": "centro-emprendimiento-citnova",
     "to_id": "citnova",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "responsible_agency",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-centro-emprendimiento-citnova",
@@ -2865,8 +2865,8 @@
     "id": "clustertim-associated-with-icti-michoacan",
     "from_id": "clustertim",
     "to_id": "icti-michoacan",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "lists",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-clustertim-members",
@@ -2919,8 +2919,8 @@
     "id": "cumbre-innovacion-morelos-2026-associated-with-ccytem",
     "from_id": "cumbre-innovacion-morelos-2026",
     "to_id": "ccytem",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "coordinated_by",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-cumbre-innovacion-morelos-2026",
@@ -2937,8 +2937,8 @@
     "id": "piit-nl-associated-with-i2t2-nl",
     "from_id": "piit-nl",
     "to_id": "i2t2-nl",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_service",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-i2t2-nl",
@@ -3009,8 +3009,8 @@
     "id": "nodo-innovacion-sinaloa-associated-with-confie",
     "from_id": "nodo-innovacion-sinaloa",
     "to_id": "confie",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "promoted_by",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-confie",
@@ -3045,8 +3045,8 @@
     "id": "seiis-sonora-associated-with-coecyt-sonora",
     "from_id": "seiis-sonora",
     "to_id": "coecyt-sonora",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "published_by",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-seiis-sonora",
@@ -3063,8 +3063,8 @@
     "id": "seicyt-tabasco-associated-with-ccytet",
     "from_id": "seicyt-tabasco",
     "to_id": "ccytet",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "information_page_operated_by",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-seicyt-tabasco",
@@ -3081,8 +3081,8 @@
     "id": "reicti-tabasco-associated-with-ccytet",
     "from_id": "reicti-tabasco",
     "to_id": "ccytet",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "co_presented_by",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-reicti-tabasco",
@@ -3135,8 +3135,8 @@
     "id": "clustec-tlaxcala-associated-with-amiti",
     "from_id": "clustec-tlaxcala",
     "to_id": "amiti",
-    "kind": "associated_with",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_as_regional_contact_by",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-clustec-tlaxcala",
@@ -3171,7 +3171,7 @@
     "id": "red-votcyt-associated-with-coveicydet",
     "from_id": "red-votcyt",
     "to_id": "coveicydet",
-    "kind": "associated_with",
+    "kind": "historical_presidency",
     "last_reviewed": "2026-12-12",
     "evidence": [
       {
@@ -3207,7 +3207,7 @@
     "id": "naatil-associated-with-secihti-yucatan",
     "from_id": "naatil",
     "to_id": "secihti-yucatan",
-    "kind": "associated_with",
+    "kind": "launched_by",
     "last_reviewed": "2026-12-12",
     "evidence": [
       {
@@ -3261,7 +3261,7 @@
     "id": "quantum-zacatecas-associated-with-cozcyt",
     "from_id": "quantum-zacatecas",
     "to_id": "cozcyt",
-    "kind": "associated_with",
+    "kind": "administrative_participation_by",
     "last_reviewed": "2026-12-12",
     "evidence": [
       {
@@ -3567,7 +3567,7 @@
     "id": "aniei-programacion-2026-associated-with-icpc-mexico",
     "from_id": "aniei-programacion-2026",
     "to_id": "icpc-mexico",
-    "kind": "associated_with",
+    "kind": "listed_ally",
     "last_reviewed": "2026-12-12",
     "evidence": [
       {

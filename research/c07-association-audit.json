@@ -1,0 +1,676 @@
+{
+  "date": "2026-12-12",
+  "basis": "Stored evidence notes only; original URLs not reopened. Stable IDs, endpoints and evidence retained. Scope qualifiers in evidence remain authoritative; no inference of legal governance or present validity.",
+  "counts": {
+    "has_listed_contact": 1,
+    "profiled_by": 1,
+    "created_by": 1,
+    "supported_by": 2,
+    "funded_by": 1,
+    "listed_in_innovation_model": 2,
+    "listed_by": 1,
+    "listed_council_section": 10,
+    "associated_with": 3,
+    "event_collaboration": 1,
+    "project_context": 1,
+    "published_by": 2,
+    "implemented_by": 1,
+    "responsible_agency": 2,
+    "lists": 1,
+    "coordinated_by": 1,
+    "listed_service": 1,
+    "promoted_by": 1,
+    "information_page_operated_by": 1,
+    "co_presented_by": 1,
+    "listed_as_regional_contact_by": 1,
+    "historical_presidency": 1,
+    "launched_by": 1,
+    "administrative_participation_by": 1,
+    "listed_ally": 1
+  },
+  "changes": [
+    {
+      "id": "redi-jalisco-associated-with-sicyt-jalisco",
+      "previous_kind": "associated_with",
+      "new_kind": "has_listed_contact",
+      "evidence": [
+        {
+          "source_id": "s-redi-jalisco",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Official site identifies SICyT as network contact; legal governance not inferred."
+        }
+      ]
+    },
+    {
+      "id": "mind-mexico-associated-with-ccij",
+      "previous_kind": "associated_with",
+      "new_kind": "profiled_by",
+      "evidence": [
+        {
+          "source_id": "s-mind-ccij",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Council provides institutional profile; formal membership not inferred."
+        }
+      ]
+    },
+    {
+      "id": "innovatio-jalisco-associated-with-sicyt-jalisco",
+      "previous_kind": "associated_with",
+      "new_kind": "created_by",
+      "evidence": [
+        {
+          "source_id": "s-innovatio-jalisco",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Organizer credits SICyT with creation of the business meeting."
+        }
+      ]
+    },
+    {
+      "id": "innovatio-jalisco-associated-with-coecytjal",
+      "previous_kind": "associated_with",
+      "new_kind": "supported_by",
+      "evidence": [
+        {
+          "source_id": "s-innovatio-jalisco",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Organizer credits support from council."
+        }
+      ]
+    },
+    {
+      "id": "redi-impulsa-associated-with-sicyt-jalisco",
+      "previous_kind": "associated_with",
+      "new_kind": "funded_by",
+      "evidence": [
+        {
+          "source_id": "s-redi-impulsa-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Program funded by state ministry, according to implementer."
+        }
+      ]
+    },
+    {
+      "id": "industrial-cluster-40-associated-with-jalisco-digital-hub",
+      "previous_kind": "associated_with",
+      "new_kind": "listed_in_innovation_model",
+      "evidence": [
+        {
+          "source_id": "s-jalisco-digital-hub",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Identified in published agroindustrial innovation model; no formal membership inferred."
+        }
+      ]
+    },
+    {
+      "id": "ciiot-jalisco-associated-with-jalisco-digital-hub",
+      "previous_kind": "associated_with",
+      "new_kind": "listed_in_innovation_model",
+      "evidence": [
+        {
+          "source_id": "s-jalisco-digital-hub",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Identified in published agroindustrial innovation model; no formal membership inferred."
+        }
+      ]
+    },
+    {
+      "id": "cuvalles-foro-ciencia-associated-with-coecytjal",
+      "previous_kind": "associated_with",
+      "new_kind": "supported_by",
+      "evidence": [
+        {
+          "source_id": "s-cuvalles-foro-b",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Financial/program support credited for 2026B edition only."
+        }
+      ]
+    },
+    {
+      "id": "cbta-19-sayula-associated-with-ceidtam-jalisco",
+      "previous_kind": "associated_with",
+      "new_kind": "listed_by",
+      "evidence": [
+        {
+          "source_id": "s-ceidtam-jalisco",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Committee directory lists institution; no legal membership inference."
+        }
+      ]
+    },
+    {
+      "id": "ieee-mexico-section-associated-with-ieee-mexico-council",
+      "previous_kind": "associated_with",
+      "new_kind": "listed_council_section",
+      "evidence": [
+        {
+          "source_id": "s-ieee-council-sections",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Council lists section; not a claim of legal ownership."
+        }
+      ]
+    },
+    {
+      "id": "ieee-guadalajara-section-associated-with-ieee-mexico-council",
+      "previous_kind": "associated_with",
+      "new_kind": "listed_council_section",
+      "evidence": [
+        {
+          "source_id": "s-ieee-council-sections",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Council lists section; not a claim of legal ownership."
+        }
+      ]
+    },
+    {
+      "id": "anfei-associated-with-umai",
+      "previous_kind": "associated_with",
+      "new_kind": "associated_with",
+      "evidence": [
+        {
+          "source_id": "s-anfei-umai",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "ANFEI reports participation; formal membership not inferred."
+        }
+      ],
+      "rationale": "Participation reported but role and direction are underspecified; retain weak association."
+    },
+    {
+      "id": "foro-semiconductores-mx-us-associated-with-canieti",
+      "previous_kind": "associated_with",
+      "new_kind": "event_collaboration",
+      "evidence": [
+        {
+          "source_id": "s-semiconductor-forum-arizona",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "CANIETI listed among joint organizers of Arizona forum; not exclusive organizer of every edition."
+        }
+      ]
+    },
+    {
+      "id": "ieee-aguascalientes-section-associated-with-ieee-mexico-council",
+      "previous_kind": "associated_with",
+      "new_kind": "listed_council_section",
+      "evidence": [
+        {
+          "source_id": "s-ieee-r9-councils-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed in Region 9 directory; sections retain organizational autonomy."
+        }
+      ]
+    },
+    {
+      "id": "ieee-centro-occidente-section-associated-with-ieee-mexico-council",
+      "previous_kind": "associated_with",
+      "new_kind": "listed_council_section",
+      "evidence": [
+        {
+          "source_id": "s-ieee-r9-councils-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed in Region 9 directory; sections retain organizational autonomy."
+        }
+      ]
+    },
+    {
+      "id": "ieee-guanajuato-section-associated-with-ieee-mexico-council",
+      "previous_kind": "associated_with",
+      "new_kind": "listed_council_section",
+      "evidence": [
+        {
+          "source_id": "s-ieee-r9-councils-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed in Region 9 directory; sections retain organizational autonomy."
+        }
+      ]
+    },
+    {
+      "id": "ieee-monterrey-section-associated-with-ieee-mexico-council",
+      "previous_kind": "associated_with",
+      "new_kind": "listed_council_section",
+      "evidence": [
+        {
+          "source_id": "s-ieee-r9-councils-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed in Region 9 directory; sections retain organizational autonomy."
+        }
+      ]
+    },
+    {
+      "id": "ieee-morelos-section-associated-with-ieee-mexico-council",
+      "previous_kind": "associated_with",
+      "new_kind": "listed_council_section",
+      "evidence": [
+        {
+          "source_id": "s-ieee-r9-councils-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed in Region 9 directory; sections retain organizational autonomy."
+        }
+      ]
+    },
+    {
+      "id": "ieee-puebla-section-associated-with-ieee-mexico-council",
+      "previous_kind": "associated_with",
+      "new_kind": "listed_council_section",
+      "evidence": [
+        {
+          "source_id": "s-ieee-r9-councils-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed in Region 9 directory; sections retain organizational autonomy."
+        }
+      ]
+    },
+    {
+      "id": "ieee-queretaro-section-associated-with-ieee-mexico-council",
+      "previous_kind": "associated_with",
+      "new_kind": "listed_council_section",
+      "evidence": [
+        {
+          "source_id": "s-ieee-r9-councils-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed in Region 9 directory; sections retain organizational autonomy."
+        }
+      ]
+    },
+    {
+      "id": "ieee-veracruz-section-associated-with-ieee-mexico-council",
+      "previous_kind": "associated_with",
+      "new_kind": "listed_council_section",
+      "evidence": [
+        {
+          "source_id": "s-ieee-r9-councils-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed in Region 9 directory; sections retain organizational autonomy."
+        }
+      ]
+    },
+    {
+      "id": "red-ecos-associated-with-sectei-cdmx",
+      "previous_kind": "associated_with",
+      "new_kind": "associated_with",
+      "evidence": [
+        {
+          "source_id": "s-ecos-industrial",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Official ministry working group site."
+        }
+      ],
+      "rationale": "Ministry website alone does not establish governance, publication authorship or operational responsibility."
+    },
+    {
+      "id": "cdit-vallejo-associated-with-red-ecos",
+      "previous_kind": "associated_with",
+      "new_kind": "project_context",
+      "evidence": [
+        {
+          "source_id": "s-ecos-smart-city",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Working group documents projects at Vallejo-i; no governance inference."
+        }
+      ]
+    },
+    {
+      "id": "redes-edomex-associated-with-comecyt",
+      "previous_kind": "associated_with",
+      "new_kind": "published_by",
+      "evidence": [
+        {
+          "source_id": "s-redes-edomex",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Council publishes collaboration strategy."
+        }
+      ]
+    },
+    {
+      "id": "valle-mentefactura-associated-with-idea-gto",
+      "previous_kind": "associated_with",
+      "new_kind": "implemented_by",
+      "evidence": [
+        {
+          "source_id": "s-valle-mentefactura",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Historical program implementation attributed to IDEA GTO."
+        }
+      ]
+    },
+    {
+      "id": "pcyth-associated-with-citnova",
+      "previous_kind": "associated_with",
+      "new_kind": "responsible_agency",
+      "evidence": [
+        {
+          "source_id": "s-pcyth",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Council identified as responsible agency in state facilities service."
+        }
+      ]
+    },
+    {
+      "id": "centro-emprendimiento-citnova-associated-with-citnova",
+      "previous_kind": "associated_with",
+      "new_kind": "responsible_agency",
+      "evidence": [
+        {
+          "source_id": "s-centro-emprendimiento-citnova",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Council identified as responsible agency."
+        }
+      ]
+    },
+    {
+      "id": "clustertim-associated-with-icti-michoacan",
+      "previous_kind": "associated_with",
+      "new_kind": "lists",
+      "evidence": [
+        {
+          "source_id": "s-clustertim-members",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Cluster lists institute; no legal membership inference."
+        }
+      ]
+    },
+    {
+      "id": "cumbre-innovacion-morelos-2026-associated-with-ccytem",
+      "previous_kind": "associated_with",
+      "new_kind": "coordinated_by",
+      "evidence": [
+        {
+          "source_id": "s-cumbre-innovacion-morelos-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Council coordinated event."
+        }
+      ]
+    },
+    {
+      "id": "piit-nl-associated-with-i2t2-nl",
+      "previous_kind": "associated_with",
+      "new_kind": "listed_service",
+      "evidence": [
+        {
+          "source_id": "s-i2t2-nl",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "State institute lists park in services; no legal ownership inferred."
+        }
+      ]
+    },
+    {
+      "id": "nodo-innovacion-sinaloa-associated-with-confie",
+      "previous_kind": "associated_with",
+      "new_kind": "promoted_by",
+      "evidence": [
+        {
+          "source_id": "s-confie",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "State report identifies CONFÍE promotion of Nodo."
+        }
+      ]
+    },
+    {
+      "id": "red-ecos-qroo-associated-with-coqhcyt",
+      "previous_kind": "associated_with",
+      "new_kind": "associated_with",
+      "evidence": [
+        {
+          "source_id": "s-red-ecos-qroo",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Council represented in installation announcement; governance not inferred."
+        }
+      ],
+      "rationale": "Representation at installation does not establish a durable institutional role."
+    },
+    {
+      "id": "seiis-sonora-associated-with-coecyt-sonora",
+      "previous_kind": "associated_with",
+      "new_kind": "published_by",
+      "evidence": [
+        {
+          "source_id": "s-seiis-sonora",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Council publishes system."
+        }
+      ]
+    },
+    {
+      "id": "seicyt-tabasco-associated-with-ccytet",
+      "previous_kind": "associated_with",
+      "new_kind": "information_page_operated_by",
+      "evidence": [
+        {
+          "source_id": "s-seicyt-tabasco",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Council operates information page."
+        }
+      ]
+    },
+    {
+      "id": "reicti-tabasco-associated-with-ccytet",
+      "previous_kind": "associated_with",
+      "new_kind": "co_presented_by",
+      "evidence": [
+        {
+          "source_id": "s-reicti-tabasco",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Council co-presented registry."
+        }
+      ]
+    },
+    {
+      "id": "clustec-tlaxcala-associated-with-amiti",
+      "previous_kind": "associated_with",
+      "new_kind": "listed_as_regional_contact_by",
+      "evidence": [
+        {
+          "source_id": "s-clustec-tlaxcala",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed regional contact in AMITI directory; no membership inference."
+        }
+      ]
+    },
+    {
+      "id": "red-votcyt-associated-with-coveicydet",
+      "previous_kind": "associated_with",
+      "new_kind": "historical_presidency",
+      "evidence": [
+        {
+          "source_id": "s-votcyt-2022-roster",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Council elected network president in 2022; current governance not inferred."
+        }
+      ]
+    },
+    {
+      "id": "naatil-associated-with-secihti-yucatan",
+      "previous_kind": "associated_with",
+      "new_kind": "launched_by",
+      "evidence": [
+        {
+          "source_id": "s-naatil-launch",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Ministry launched platform."
+        }
+      ]
+    },
+    {
+      "id": "quantum-zacatecas-associated-with-cozcyt",
+      "previous_kind": "associated_with",
+      "new_kind": "administrative_participation_by",
+      "evidence": [
+        {
+          "source_id": "s-quantum-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Council participates in park administration."
+        }
+      ]
+    },
+    {
+      "id": "aniei-programacion-2026-associated-with-icpc-mexico",
+      "previous_kind": "associated_with",
+      "new_kind": "listed_ally",
+      "evidence": [
+        {
+          "source_id": "s-aniei-2026-programming",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Call identifies alliance."
+        }
+      ]
+    }
+  ]
+}
