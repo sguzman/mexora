@@ -56,6 +56,10 @@ def main():
                 require(type(lat) in (int,float) and type(lon) in (int,float) and -90<=lat<=90 and -180<=lon<=180, "bad coordinates")
                 require(location["precision"] in ("venue","city","region"), "unmappable precision")
                 require(any(any(f.startswith("locations") for f in e["fields"]) for e in row["evidence"]), "coordinate evidence missing")
+        if row["kind"] == "event_edition" or "event_status" in row:
+            require(row["kind"] in ("event_edition", "hackathon"), "event status on non-edition")
+            require(row.get("event_status") in ("announced", "completed", "cancelled", "postponed", "unknown"), "bad event status")
+            require(any("event_status" in ev["fields"] for ev in row["evidence"]), "event status evidence missing")
         for key in ("start_date","end_date"):
             if row.get(key):
                 day(row[key])

@@ -1,0 +1,3 @@
+# Event schema audit — 2026-12-12
+
+Classified existing editions using recorded evidence, not fresh source retrieval. Counts: {"announced":11,"completed":13,"unknown":1}. Mandatory status for event_edition, optional for individual hackathon; explicit evidence required. No dates inferred. Existing series unchanged. Validator code updated but Python execution not yet verified. Next: execute validator via CI or local checkout, then expand conferences and workshops.

@@ -38,8 +38,16 @@
           "end_date"
         ],
         "note": "Organizer page advertises date, venue and software conference focus; actual occurrence not independently confirmed."
+      },
+      {
+        "source_id": "s-posadev-2026",
+        "fields": [
+          "event_status"
+        ],
+        "note": "Classification from previously recorded source evidence: Organizer page advertises date, venue and software conference focus; actual occurrence not independently confirmed."
       }
-    ]
+    ],
+    "event_status": "announced"
   },
   {
     "id": "linuxeros-zapopan",
@@ -4107,10 +4115,18 @@
           "end_date"
         ],
         "note": "Host announcement establishes planned dates and organizer Deska; actual occurrence not confirmed."
+      },
+      {
+        "source_id": "s-deskathon-2026",
+        "fields": [
+          "event_status"
+        ],
+        "note": "Classification from previously recorded source evidence: Host announcement establishes planned dates and organizer Deska; actual occurrence not confirmed."
       }
     ],
     "start_date": "2026-12-10",
-    "end_date": "2026-12-12"
+    "end_date": "2026-12-12",
+    "event_status": "announced"
   },
   {
     "id": "cei-cunorte",
@@ -4421,9 +4437,17 @@
           "end_date"
         ],
         "note": "Campus competition concluded April 21 2026 with five teams selected for national phase."
+      },
+      {
+        "source_id": "s-cuvalles-hackathon-2026",
+        "fields": [
+          "event_status"
+        ],
+        "note": "Classification from previously recorded source evidence: Campus competition concluded April 21 2026 with five teams selected for national phase."
       }
     ],
-    "end_date": "2026-04-21"
+    "end_date": "2026-04-21",
+    "event_status": "completed"
   },
   {
     "id": "cuvalles-foro-ciencia",
@@ -4508,8 +4532,16 @@
           "website"
         ],
         "note": "Campus competition joining students, regional businesses and institutions to solve applied data challenges; awards reported May 27 2026."
+      },
+      {
+        "source_id": "s-cunorte-hackathon-excel",
+        "fields": [
+          "event_status"
+        ],
+        "note": "Classification from previously recorded source evidence: Campus competition joining students, regional businesses and institutions to solve applied data challenges; awards reported May 27 2026."
       }
-    ]
+    ],
+    "event_status": "completed"
   },
   {
     "id": "aniei-hackathon-2026",
@@ -7355,10 +7387,18 @@
           "end_date"
         ],
         "note": "University technology and art event advertised for December 1–4, 2026, with public workshops, talks and contests; occurrence not independently established."
+      },
+      {
+        "source_id": "s-xmedia-fest-2026",
+        "fields": [
+          "event_status"
+        ],
+        "note": "Classification from previously recorded source evidence: University technology and art event advertised for December 1–4, 2026, with public workshops, talks and contests; occurrence not independently established."
       }
     ],
     "start_date": "2026-12-01",
-    "end_date": "2026-12-04"
+    "end_date": "2026-12-04",
+    "event_status": "announced"
   },
   {
     "id": "hack-for-humanity-carmen",
@@ -7396,8 +7436,16 @@
           "website"
         ],
         "note": "University report documents October 15 AI hackathon with eleven teams working on local social challenges; year not asserted in registry."
+      },
+      {
+        "source_id": "s-hack-for-humanity-carmen",
+        "fields": [
+          "event_status"
+        ],
+        "note": "Classification from previously recorded source evidence: University report documents October 15 AI hackathon with eleven teams working on local social challenges; year not asserted in registry."
       }
-    ]
+    ],
+    "event_status": "completed"
   },
   {
     "id": "aditech-chiapas",
@@ -8989,8 +9037,16 @@
           "locations"
         ],
         "note": "Government reports completed 2026 summit linking technology firms to investors and international partners."
+      },
+      {
+        "source_id": "s-cumbre-innovacion-morelos-2026",
+        "fields": [
+          "event_status"
+        ],
+        "note": "Classification from previously recorded source evidence: Government reports completed 2026 summit linking technology firms to investors and international partners."
       }
-    ]
+    ],
+    "event_status": "completed"
   },
   {
     "id": "cocyten",
@@ -9144,8 +9200,16 @@
           "locations"
         ],
         "note": "State education department announced student hackathon focused on educational technology; occurrence not independently confirmed."
+      },
+      {
+        "source_id": "s-hackaton-nayarit-2025",
+        "fields": [
+          "event_status"
+        ],
+        "note": "Classification from previously recorded source evidence: State education department announced student hackathon focused on educational technology; occurrence not independently confirmed."
       }
-    ]
+    ],
+    "event_status": "announced"
   },
   {
     "id": "i2t2-nl",
@@ -10324,8 +10388,16 @@
           "locations"
         ],
         "note": "Council event program focused on innovation ecosystems and technology transfer; occurrence not independently verified."
+      },
+      {
+        "source_id": "s-congreso-vinculacion-tabasco-2026",
+        "fields": [
+          "event_status"
+        ],
+        "note": "Classification from previously recorded source evidence: Council event program focused on innovation ecosystems and technology transfer; occurrence not independently verified."
       }
-    ]
+    ],
+    "event_status": "announced"
   },
   {
     "id": "cotacyt",
@@ -10479,8 +10551,16 @@
           "locations"
         ],
         "note": "Reported student science and technology competition featuring robotics and AI projects."
+      },
+      {
+        "source_id": "s-concurso-exploradores-tlaxcala-2026",
+        "fields": [
+          "event_status"
+        ],
+        "note": "Classification from previously recorded source evidence: Reported student science and technology competition featuring robotics and AI projects."
       }
-    ]
+    ],
+    "event_status": "completed"
   },
   {
     "id": "coveicydet",
@@ -10917,8 +10997,16 @@
           "locations"
         ],
         "note": "Completed congress reported August 28 2026 at Quantum."
+      },
+      {
+        "source_id": "s-congreso-ciencia-zacatecas-2026",
+        "fields": [
+          "event_status"
+        ],
+        "note": "Classification from previously recorded source evidence: Completed congress reported August 28 2026 at Quantum."
       }
-    ]
+    ],
+    "event_status": "completed"
   },
   {
     "id": "encuentro-quantum-2026",
@@ -10954,8 +11042,16 @@
           "locations"
         ],
         "note": "Fourth research center meeting reported August 28 2026 at Quantum."
+      },
+      {
+        "source_id": "s-encuentro-quantum-2026",
+        "fields": [
+          "event_status"
+        ],
+        "note": "Classification from previously recorded source evidence: Fourth research center meeting reported August 28 2026 at Quantum."
       }
-    ]
+    ],
+    "event_status": "completed"
   },
   {
     "id": "micai",
