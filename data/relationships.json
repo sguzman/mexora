@@ -5578,5 +5578,59 @@
         "note": "Explicitly listed among endorsers."
       }
     ]
+  },
+  {
+    "id": "cce-cinvestav-2026-part-of-cce-cinvestav",
+    "from_id": "cce-cinvestav-2026",
+    "to_id": "cce-cinvestav",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-cce-2026-home",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official edition title."
+      }
+    ]
+  },
+  {
+    "id": "ieee-eds-cinvestav-seminar-cycle-organized-by-ieee-eds-cinvestav-zacatenco",
+    "from_id": "ieee-eds-cinvestav-seminar-cycle",
+    "to_id": "ieee-eds-cinvestav-zacatenco",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-ieee-eds-cinvestav-seminars",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Chapter issues invitation."
+      }
+    ]
+  },
+  {
+    "id": "ieee-eds-cinvestav-zacatenco-participates-in-cce-cinvestav-2026",
+    "from_id": "ieee-eds-cinvestav-zacatenco",
+    "to_id": "cce-cinvestav-2026",
+    "kind": "participates_in",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-cce-2026-schedule",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Technical program identifies student branch participation."
+      }
+    ]
   }
 ]
