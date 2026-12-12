@@ -210,17 +210,23 @@
   },
   {
     "state": "Veracruz",
-    "status": "not_started",
-    "notes": []
+    "status": "reviewed",
+    "notes": [
+      "2026-12-12: bounded initial search. COVEICYDET, Red VOTCyT and OTT UV; historical network roster names Orizaba, Misantla, Álamo Temapache and other municipalities; independent developer and cluster search inconclusive."
+    ]
   },
   {
     "state": "Yucatán",
-    "status": "not_started",
-    "notes": []
+    "status": "reviewed",
+    "notes": [
+      "2026-12-12: bounded initial search. SECIHTI, Na’atil, PCTY, Área 71; Mérida institutional search; secondary-city and independent developer coverage gaps."
+    ]
   },
   {
     "state": "Zacatecas",
-    "status": "not_started",
-    "notes": []
+    "status": "reviewed",
+    "notes": [
+      "2026-12-12: bounded initial search. COZCYT, Quantum, Labsol, two 2026 events; Jerez outreach documented; independent developer and cluster search inconclusive."
+    ]
   }
 ]

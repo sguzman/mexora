@@ -1,5 +1,5 @@
-# Project state — 2026-12-11
+# Project state — 2026-12-12
 
-C00–C03 complete; C04 active. Batch 07 added 13 entities. Totals: 265 entities, 406 sources, 176 relationships. 29 of 32 federal entities have bounded initial coverage. Kutsari projected presence only; Tabasco registry overlap and Tlaxcala science council operations unresolved. No coordinates or personal profiles. Standalone Python validator unexecuted; prior source audit pending C11.
+C00–C04 complete (C04 bounded initial audit); C05 active. Totals: 277 entities, 425 sources, 185 relationships. All 32 federal entities reviewed at initial survey level; secondary-city depth uneven and gaps documented. No coordinates or personal profiles. Standalone Python validator unexecuted; earlier source audit pending C11.
 
-Next: Veracruz, Yucatán, Zacatecas and C04 closeout. See research/c04-batch-07.md. No frontend/deployment.
+Next C05: inventory existing event entities and organizer calendars; investigate DevFest, MICAI, ANIEI and regional workshops; distinguish recurring series from dated editions and announcement from confirmed occurrence. See research/c04-closeout.md. No frontend/deployment.

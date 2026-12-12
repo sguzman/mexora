@@ -2840,5 +2840,138 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-11",
     "note": "February 2026 proposed new legal framework referred to committees; enactment not established."
+  },
+  {
+    "id": "s-coveicydet",
+    "url": "https://ciencia.covecyt.gob.mx/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "State council supporting scientific research and technology development."
+  },
+  {
+    "id": "s-red-votcyt",
+    "url": "https://ciencia.covecyt.gob.mx/opcion-1/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "State technology transfer network connecting higher education and research institutions."
+  },
+  {
+    "id": "s-ott-uv",
+    "url": "https://www.uv.mx/ott/directorio/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "University technology transfer office; elected network secretary in 2022."
+  },
+  {
+    "id": "s-secihti-yucatan",
+    "url": "https://www.yucatan.gob.mx/gobierno/ver_dependencia.php?id=73",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "State ministry coordinating science, humanities, technology and innovation policy."
+  },
+  {
+    "id": "s-naatil",
+    "url": "https://ciencia.yucatan.gob.mx/sistemainformacion/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Public scientific information platform launched August 2025."
+  },
+  {
+    "id": "s-pcty",
+    "url": "https://www.yucatan.gob.mx/gobierno/ver_dependencia.php?id=90",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "State science park supporting research, innovation and academic-industry collaboration."
+  },
+  {
+    "id": "s-area-71",
+    "url": "https://ciencia.yucatan.gob.mx/noticias/renacimiento-maya-conecta-talento-tecnologia-y-negocios-para-impulsar-la-innovacion-en-yucatan/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Innovation club named in a 2026 state collaboration agreement with CANIETI Sureste."
+  },
+  {
+    "id": "s-cozcyt",
+    "url": "https://www.zacatecas.gob.mx/da-gobierno-de-zacatecas-bienvenida-a-generacion-quantum/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "State science and innovation council conducting training and research infrastructure initiatives."
+  },
+  {
+    "id": "s-quantum-zacatecas",
+    "url": "https://www.zacatecas.gob.mx/reconoce-ipn-a-quantum-como-modelo-exitoso-de-parque-de-ciencia-y-tecnologia-con-beneficios-para-la-sociedad/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Science and technology park hosting technological development centers."
+  },
+  {
+    "id": "s-labsol-network",
+    "url": "https://www.zacatecas.gob.mx/gobernador-david-monreal-impulsa-nueva-etapa-de-laboratorio-de-software-libre-evoluciona-a-un-labsol-network/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "COZCYT software laboratory evolved into Labsol Network in 2023; practical software development and training."
+  },
+  {
+    "id": "s-congreso-ciencia-zacatecas-2026",
+    "url": "https://www.zacatecas.gob.mx/realiza-cozcyt-primer-congreso-estatal-de-ciencia-tecnologia-e-innovacion-y-4to-encuentro-de-centros-de-investigacion-quantum/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Completed congress reported August 28 2026 at Quantum."
+  },
+  {
+    "id": "s-encuentro-quantum-2026",
+    "url": "https://www.zacatecas.gob.mx/realiza-cozcyt-primer-congreso-estatal-de-ciencia-tecnologia-e-innovacion-y-4to-encuentro-de-centros-de-investigacion-quantum/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Fourth research center meeting reported August 28 2026 at Quantum."
+  },
+  {
+    "id": "s-votcyt-2022-roster",
+    "url": "https://www.uv.mx/ott/2022/10/18/ott-uv-se-integra-a-la-mesa-directiva-de-la-red-veracruzana-de-oficinas-de-transferencia-de-conocimiento-y-tecnologia/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "2022 network meeting names 14 participating institutions and elected officers at institutional level; roster not assumed current."
+  },
+  {
+    "id": "s-naatil-launch",
+    "url": "https://www.yucatan.gob.mx/saladeprensa/ver_nota.php?id=9387",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "State launch announcement August 26 2025."
+  },
+  {
+    "id": "s-naatil-directory",
+    "url": "https://ciencia.yucatan.gob.mx/sistemainformacion/directorio.php",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Institutional directory discovery lead; individual entries excluded."
+  },
+  {
+    "id": "s-labsol-2026",
+    "url": "https://www.zacatecas.gob.mx/fortalece-gobernador-david-monreal-talento-juvenil-con-proyectos-tecnologicos-de-impacto-real/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "May 2026 report documents practical software projects."
+  },
+  {
+    "id": "s-labsol-ai-2026",
+    "url": "https://www.zacatecas.gob.mx/unen-esfuerzos-zacatecas-y-alemania-para-formar-talento-joven-en-agentes-de-inteligencia-artificial/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "September 2026 AI agent training announcement with German SES; completion not inferred."
+  },
+  {
+    "id": "s-quantum-2026",
+    "url": "https://www.zacatecas.gob.mx/politica-de-austeridad-del-gobernador-david-monreal-avila-permite-destinar-13-mdp-a-quantum-ciudad-del-conocimiento/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "August 2026 park operating budget and governance report."
+  },
+  {
+    "id": "s-quantum-jerez-outreach",
+    "url": "https://www.zacatecas.gob.mx/crece-impulso-del-gobierno-de-zacatecas-a-las-vocaciones-cientificas-entre-estudiantes/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "October 2026 outreach involving schools in Jerez."
   }
 ]

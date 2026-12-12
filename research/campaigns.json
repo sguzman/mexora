@@ -27,13 +27,13 @@
     "id": "C04",
     "name": "Regional coverage",
     "acceptance": "Audit all 32 federal entities; search capitals and secondary cities; document gaps",
-    "status": "active"
+    "status": "complete"
   },
   {
     "id": "C05",
     "name": "Events and learning",
     "acceptance": "Recurring conferences, workshops, hackathons, meetup series and calendars; distinguish editions",
-    "status": "queued"
+    "status": "active"
   },
   {
     "id": "C06",

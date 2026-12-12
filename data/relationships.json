@@ -3166,5 +3166,167 @@
         "note": "Historical signed agreement."
       }
     ]
+  },
+  {
+    "id": "red-votcyt-associated_with-coveicydet",
+    "from_id": "red-votcyt",
+    "to_id": "coveicydet",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-votcyt-2022-roster",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Council elected network president in 2022; current governance not inferred."
+      }
+    ]
+  },
+  {
+    "id": "ott-uv-member_of-red-votcyt",
+    "from_id": "ott-uv",
+    "to_id": "red-votcyt",
+    "kind": "member_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-votcyt-2022-roster",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "2022 participation and election as secretary; present membership unverified."
+      }
+    ]
+  },
+  {
+    "id": "naatil-associated_with-secihti-yucatan",
+    "from_id": "naatil",
+    "to_id": "secihti-yucatan",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-naatil-launch",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Ministry launched platform."
+      }
+    ]
+  },
+  {
+    "id": "area-71-partnered_with-secihti-yucatan",
+    "from_id": "area-71",
+    "to_id": "secihti-yucatan",
+    "kind": "partnered_with",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-area-71",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "2026 signed agreement."
+      }
+    ]
+  },
+  {
+    "id": "area-71-partnered_with-canieti-sede-sureste",
+    "from_id": "area-71",
+    "to_id": "canieti-sede-sureste",
+    "kind": "partnered_with",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-area-71",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Joint collaboration agreement, not formal membership."
+      }
+    ]
+  },
+  {
+    "id": "quantum-zacatecas-associated_with-cozcyt",
+    "from_id": "quantum-zacatecas",
+    "to_id": "cozcyt",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-quantum-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Council participates in park administration."
+      }
+    ]
+  },
+  {
+    "id": "labsol-network-part_of-cozcyt",
+    "from_id": "labsol-network",
+    "to_id": "cozcyt",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-labsol-network",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Council laboratory."
+      }
+    ]
+  },
+  {
+    "id": "congreso-ciencia-zacatecas-2026-organized_by-cozcyt",
+    "from_id": "congreso-ciencia-zacatecas-2026",
+    "to_id": "cozcyt",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-congreso-ciencia-zacatecas-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Government reports council organized event."
+      }
+    ]
+  },
+  {
+    "id": "encuentro-quantum-2026-organized_by-cozcyt",
+    "from_id": "encuentro-quantum-2026",
+    "to_id": "cozcyt",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-encuentro-quantum-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Government reports council organized event."
+      }
+    ]
   }
 ]
