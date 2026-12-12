@@ -3190,5 +3190,40 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-12",
     "note": "Organizer announces installation festival, workshops and community networking."
+  },
+  {
+    "id": "s-flisol-tizayuca-2026",
+    "url": "https://flisol.info/FLISOL2026/Mexico/Hidalgo/Tizayuca",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Program includes computer vision, IoT and open-source tools. Heading ends April 28 but prose ends April 27; end date withheld."
+  },
+  {
+    "id": "s-flisol-patzcuaro-2026",
+    "url": "https://flisol.info/FLISOL2026/Mexico/Michoacan/Patzcuaro/ITSPA",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Institutional invitation lists Linux web servers, Godot, virtualization and programming workshops."
+  },
+  {
+    "id": "s-flisol-san-andres-tuxtla-2026",
+    "url": "https://flisol.info/FLISOL2026/Mexico/Veracruz/San%20Andr%C3%A9s%20Tuxtla",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Program lists its LabSol coordinator and informatics faculty, with security, Godot and LaTeX workshops."
+  },
+  {
+    "id": "s-flisol-xalapa-2026",
+    "url": "https://flisol.info/FLISOL2026/Mexico/Veracruz/Xalapa",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Student-organized invitation lists free software installation and CTF; April 17 is explicitly dated for the CTF within the festival."
+  },
+  {
+    "id": "s-cybersivxs-flisol-2026",
+    "url": "https://cybersivxs.org/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Hacklab publishes call for contributions to FLISoL Chiapas on April 25."
   }
 ]
