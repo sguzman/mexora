@@ -3848,5 +3848,40 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-12",
     "note": "Institutional listing identifies Guadalajara entrepreneurship directorate as organizer of 2026 call."
+  },
+  {
+    "id": "s-tsj-units",
+    "url": "https://www.tecmm.edu.mx/unidadesAcademicas",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Official indexed campus directory lists Tamazula; direct open has no readable lines."
+  },
+  {
+    "id": "s-tsj-about",
+    "url": "https://www.tecmm.edu.mx/quienes-somos",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Official indexed institutional history identifies consolidation of technological institutes."
+  },
+  {
+    "id": "s-cunorte-hackathon-gaceta",
+    "url": "https://www.gaceta.udg.mx/innovacion-estudiantil-en-hackathon-de-excel/4/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "University newspaper reports Colotlán municipal government supplied challenges."
+  },
+  {
+    "id": "s-solacyt-home",
+    "url": "https://solacyt.org/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Institutional home describes scientific competitions and training and Zapopan office."
+  },
+  {
+    "id": "s-solacyt-hackathon-page",
+    "url": "https://solacyt.org/hackathon/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Institutional event page lists hackathon; publishing role only."
   }
 ]
