@@ -219,7 +219,7 @@
     "id": "mdc-collaborated-with-gdg-gdl-2026",
     "from_id": "mobile-developer-community",
     "to_id": "gdg-guadalajara",
-    "kind": "partnered_with",
+    "kind": "event_collaboration",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -363,7 +363,7 @@
     "id": "chidas-tech-cloud-native-cdmx-posada-404",
     "from_id": "chidas-tech",
     "to_id": "cloud-native-cdmx",
-    "kind": "partnered_with",
+    "kind": "event_collaboration",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -525,7 +525,7 @@
     "id": "nexis-collaborates-oaxaca-ciberseguro",
     "from_id": "nexis-oaxaca",
     "to_id": "oaxaca-ciberseguro",
-    "kind": "partnered_with",
+    "kind": "listed_ally",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -543,7 +543,7 @@
     "id": "nexis-collaborates-linuxeros",
     "from_id": "nexis-oaxaca",
     "to_id": "linuxeros-zapopan",
-    "kind": "partnered_with",
+    "kind": "listed_ally",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -723,7 +723,7 @@
     "id": "python-cdmx-pytalavera-alliance",
     "from_id": "python-cdmx",
     "to_id": "pytalavera",
-    "kind": "partnered_with",
+    "kind": "listed_ally",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -741,7 +741,7 @@
     "id": "python-cdmx-sudo-alliance",
     "from_id": "python-cdmx",
     "to_id": "sudo-fciencias",
-    "kind": "partnered_with",
+    "kind": "listed_ally",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -759,7 +759,7 @@
     "id": "python-cdmx-fedora-alliance",
     "from_id": "python-cdmx",
     "to_id": "fedora-mexico",
-    "kind": "partnered_with",
+    "kind": "listed_ally",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -777,7 +777,7 @@
     "id": "playas-guayaba-anniversary",
     "from_id": "playas-on-tech",
     "to_id": "guayaba-devs",
-    "kind": "partnered_with",
+    "kind": "event_collaboration",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -795,7 +795,7 @@
     "id": "playas-proyecto-ada-anniversary",
     "from_id": "playas-on-tech",
     "to_id": "proyecto-ada",
-    "kind": "partnered_with",
+    "kind": "event_collaboration",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -939,7 +939,7 @@
     "id": "j4g-jug-joint-meetup",
     "from_id": "j4guanatos",
     "to_id": "jug-gdl",
-    "kind": "partnered_with",
+    "kind": "event_collaboration",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -957,7 +957,7 @@
     "id": "canieti-occidente-collab-ijalti",
     "from_id": "canieti-occidente",
     "to_id": "ijalti",
-    "kind": "partnered_with",
+    "kind": "project_collaboration",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -975,7 +975,7 @@
     "id": "canieti-occidente-collab-coecytjal",
     "from_id": "canieti-occidente",
     "to_id": "coecytjal",
-    "kind": "partnered_with",
+    "kind": "project_support",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -993,7 +993,7 @@
     "id": "canieti-occidente-collab-cadelec",
     "from_id": "canieti-occidente",
     "to_id": "cadelec",
-    "kind": "partnered_with",
+    "kind": "project_collaboration",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -1011,7 +1011,7 @@
     "id": "cadelec-collab-tooling-cluster-jalisco",
     "from_id": "cadelec",
     "to_id": "tooling-cluster-jalisco",
-    "kind": "partnered_with",
+    "kind": "project_collaboration",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -1029,7 +1029,7 @@
     "id": "redi-jalisco-collab-plai",
     "from_id": "redi-jalisco",
     "to_id": "plai",
-    "kind": "partnered_with",
+    "kind": "listed_service",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -1299,7 +1299,7 @@
     "id": "sedeco-jalisco-partnered-with-claut-jalisco",
     "from_id": "sedeco-jalisco",
     "to_id": "claut-jalisco",
-    "kind": "partnered_with",
+    "kind": "project_collaboration",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -1317,7 +1317,7 @@
     "id": "claut-jalisco-partnered-with-canieti-occidente",
     "from_id": "claut-jalisco",
     "to_id": "canieti-occidente",
-    "kind": "partnered_with",
+    "kind": "project_collaboration",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -1857,7 +1857,7 @@
     "id": "amiti-partnered-with-alianza-mexico-ciberseguro",
     "from_id": "amiti",
     "to_id": "alianza-mexico-ciberseguro",
-    "kind": "partnered_with",
+    "kind": "listed_ally",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -1875,7 +1875,7 @@
     "id": "canieti-partnered-with-alianza-mexico-ciberseguro",
     "from_id": "canieti",
     "to_id": "alianza-mexico-ciberseguro",
-    "kind": "partnered_with",
+    "kind": "listed_ally",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -2199,7 +2199,7 @@
     "id": "alapsi-partnered-with-alianza-mexico-ciberseguro",
     "from_id": "alapsi",
     "to_id": "alianza-mexico-ciberseguro",
-    "kind": "partnered_with",
+    "kind": "listed_ally",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -2217,7 +2217,7 @@
     "id": "ciapem-partnered-with-alianza-mexico-ciberseguro",
     "from_id": "ciapem",
     "to_id": "alianza-mexico-ciberseguro",
-    "kind": "partnered_with",
+    "kind": "listed_ally",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -2235,7 +2235,7 @@
     "id": "centro-mexico-digital-partnered-with-alianza-mexico-ciberseguro",
     "from_id": "centro-mexico-digital",
     "to_id": "alianza-mexico-ciberseguro",
-    "kind": "partnered_with",
+    "kind": "listed_ally",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -2253,7 +2253,7 @@
     "id": "consejosi-partnered-with-alianza-mexico-ciberseguro",
     "from_id": "consejosi",
     "to_id": "alianza-mexico-ciberseguro",
-    "kind": "partnered_with",
+    "kind": "listed_ally",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -2271,7 +2271,7 @@
     "id": "fiadi-partnered-with-alianza-mexico-ciberseguro",
     "from_id": "fiadi",
     "to_id": "alianza-mexico-ciberseguro",
-    "kind": "partnered_with",
+    "kind": "listed_ally",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -2289,7 +2289,7 @@
     "id": "fintech-mexico-partnered-with-alianza-mexico-ciberseguro",
     "from_id": "fintech-mexico",
     "to_id": "alianza-mexico-ciberseguro",
-    "kind": "partnered_with",
+    "kind": "listed_ally",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -2307,7 +2307,7 @@
     "id": "ciapem-partnered-with-centro-mexico-digital",
     "from_id": "ciapem",
     "to_id": "centro-mexico-digital",
-    "kind": "partnered_with",
+    "kind": "event_collaboration",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -2325,7 +2325,7 @@
     "id": "consejosi-partnered-with-amiti",
     "from_id": "consejosi",
     "to_id": "amiti",
-    "kind": "partnered_with",
+    "kind": "documented_agreement",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -2379,7 +2379,7 @@
     "id": "amcid-partnered-with-alianza-mexico-ciberseguro",
     "from_id": "amcid",
     "to_id": "alianza-mexico-ciberseguro",
-    "kind": "partnered_with",
+    "kind": "listed_ally",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -2415,7 +2415,7 @@
     "id": "comea-partnered-with-femia",
     "from_id": "comea",
     "to_id": "femia",
-    "kind": "partnered_with",
+    "kind": "documented_agreement",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -2649,7 +2649,7 @@
     "id": "aditech-chiapas-partnered-with-cluster-ti-chiapas",
     "from_id": "aditech-chiapas",
     "to_id": "cluster-ti-chiapas",
-    "kind": "partnered_with",
+    "kind": "documented_agreement",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -3153,7 +3153,7 @@
     "id": "clustec-tlaxcala-partnered-with-csoftmty",
     "from_id": "clustec-tlaxcala",
     "to_id": "csoftmty",
-    "kind": "partnered_with",
+    "kind": "documented_agreement",
     "last_reviewed": "2026-12-11",
     "evidence": [
       {
@@ -3225,7 +3225,7 @@
     "id": "area-71-partnered-with-secihti-yucatan",
     "from_id": "area-71",
     "to_id": "secihti-yucatan",
-    "kind": "partnered_with",
+    "kind": "documented_agreement",
     "last_reviewed": "2026-12-12",
     "evidence": [
       {
@@ -3243,7 +3243,7 @@
     "id": "area-71-partnered-with-canieti-sede-sureste",
     "from_id": "area-71",
     "to_id": "canieti-sede-sureste",
-    "kind": "partnered_with",
+    "kind": "documented_agreement",
     "last_reviewed": "2026-12-12",
     "evidence": [
       {
