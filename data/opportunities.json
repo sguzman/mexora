@@ -1,0 +1,298 @@
+[
+  {
+    "id": "linuxeros-join",
+    "entity_id": "linuxeros-zapopan",
+    "kind": "membership",
+    "title": "Join the Linux community",
+    "availability": "route_listed",
+    "deadline": null,
+    "cost": null,
+    "eligibility": "Linux and open-source enthusiasts",
+    "url": "https://linuxeroszapopan.org/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-linuxeros-zapopan",
+        "fields": [
+          "title",
+          "kind",
+          "availability",
+          "url",
+          "eligibility"
+        ],
+        "note": "Directly inspected homepage invites newcomers to Telegram and GitHub; no enrollment or fee confirmation."
+      }
+    ]
+  },
+  {
+    "id": "linuxeros-workshops",
+    "entity_id": "linuxeros-zapopan",
+    "kind": "training",
+    "title": "Technical workshops and learning materials",
+    "availability": "route_listed",
+    "deadline": null,
+    "cost": null,
+    "eligibility": null,
+    "url": "https://linuxeroszapopan.org/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-linuxeros-zapopan",
+        "fields": [
+          "title",
+          "kind",
+          "availability",
+          "url"
+        ],
+        "note": "Homepage describes hands-on Linux and DevOps workshops and links video resources; no future session date established."
+      }
+    ]
+  },
+  {
+    "id": "linuxeros-contribute",
+    "entity_id": "linuxeros-zapopan",
+    "kind": "collaboration",
+    "title": "Contribute to open-source projects",
+    "availability": "route_listed",
+    "deadline": null,
+    "cost": null,
+    "eligibility": null,
+    "url": "https://linuxeroszapopan.org/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-linuxeros-zapopan",
+        "fields": [
+          "title",
+          "kind",
+          "availability",
+          "url"
+        ],
+        "note": "Homepage describes contribution guidance and links organizational GitHub; no specific open issue verified."
+      }
+    ]
+  },
+  {
+    "id": "gdg-gdl-join",
+    "entity_id": "gdg-guadalajara",
+    "kind": "membership",
+    "title": "Join GDG Guadalajara",
+    "availability": "route_listed",
+    "deadline": null,
+    "cost": null,
+    "eligibility": null,
+    "url": "https://gdg.community.dev/gdg-guadalajara/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-gdg-guadalajara",
+        "fields": [
+          "title",
+          "kind",
+          "availability",
+          "url"
+        ],
+        "note": "Directly inspected chapter page provides Join us and describes open developer community; no upcoming events listed at retrieval."
+      }
+    ]
+  },
+  {
+    "id": "smta-gdl-mailing-list",
+    "entity_id": "smta-guadalajara",
+    "kind": "membership",
+    "title": "Chapter mailing list",
+    "availability": "route_listed",
+    "deadline": null,
+    "cost": null,
+    "eligibility": null,
+    "url": "https://smta.org/group/mexico-guadalajara",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-smta-gdl-chapter",
+        "fields": [
+          "title",
+          "kind",
+          "availability",
+          "url"
+        ],
+        "note": "Indexed official chapter page invites mailing-list signup; this is not paid association membership."
+      }
+    ]
+  },
+  {
+    "id": "smta-individual-membership",
+    "entity_id": "smta",
+    "kind": "membership",
+    "title": "Individual association membership",
+    "availability": "route_listed",
+    "deadline": null,
+    "cost": null,
+    "eligibility": null,
+    "url": "https://smta.org/page/membership-step2-ind",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-op-smta-individual-membership",
+        "fields": [
+          "title",
+          "kind",
+          "availability",
+          "url"
+        ],
+        "note": "Indexed official individual membership registration page; eligibility and price not checked."
+      }
+    ]
+  },
+  {
+    "id": "canieti-occidente-affiliation",
+    "entity_id": "canieti-occidente",
+    "kind": "membership",
+    "title": "Business affiliation inquiry",
+    "availability": "route_listed",
+    "deadline": null,
+    "cost": null,
+    "eligibility": "Technology-sector businesses; confirm requirements.",
+    "url": "https://www.canietisedeoccidente.org/informacion-prospesctos",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-op-canieti-occidente-affiliation",
+        "fields": [
+          "title",
+          "kind",
+          "availability",
+          "url",
+          "eligibility"
+        ],
+        "note": "Indexed official regional prospect page invites companies to affiliate; fees and approval requirements not verified."
+      }
+    ]
+  },
+  {
+    "id": "canieti-affiliation",
+    "entity_id": "canieti",
+    "kind": "membership",
+    "title": "National affiliation process",
+    "availability": "route_listed",
+    "deadline": null,
+    "cost": null,
+    "eligibility": "Confirm organization eligibility and required documentation.",
+    "url": "https://canieti.org/pasos-para-afiliarte",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-op-canieti-affiliation",
+        "fields": [
+          "title",
+          "kind",
+          "availability",
+          "url",
+          "eligibility"
+        ],
+        "note": "Indexed official instructions describe account registration and affiliation form; no eligibility approval inferred."
+      }
+    ]
+  },
+  {
+    "id": "jsconf-2027-tickets",
+    "entity_id": "jsconf-mexico-2027",
+    "kind": "event",
+    "title": "JSConf México 2027 ticket route",
+    "availability": "route_listed",
+    "deadline": null,
+    "cost": "MXN 1,300 advertised early-bird; verify before purchase",
+    "eligibility": null,
+    "url": "https://www.jsconf.mx/en",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-op-jsconf-2027-tickets",
+        "fields": [
+          "title",
+          "kind",
+          "availability",
+          "url",
+          "cost"
+        ],
+        "note": "Directly inspected organizer page advertises Nov 18–19 2027, Guadalajara, early-bird MXN 1300 and ticket link; checkout inventory not checked."
+      }
+    ]
+  },
+  {
+    "id": "jsconf-2027-community",
+    "entity_id": "jsconf-mexico-2027",
+    "kind": "collaboration",
+    "title": "Community participation inquiry",
+    "availability": "route_listed",
+    "deadline": null,
+    "cost": null,
+    "eligibility": "Technical communities",
+    "url": "https://www.jsconf.mx/en",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-op-jsconf-2027-tickets",
+        "fields": [
+          "title",
+          "kind",
+          "availability",
+          "url",
+          "eligibility"
+        ],
+        "note": "Organizer invites communities to contact them about participating; acceptance and deadline unspecified."
+      }
+    ]
+  },
+  {
+    "id": "coecytjal-ies-ci-2026-2027",
+    "entity_id": "coecytjal",
+    "kind": "funding",
+    "title": "Fortalecimiento de Invenciones y Transferencia de Tecnología 2026–2027",
+    "availability": "listed_open",
+    "deadline": "2027-03-03",
+    "cost": null,
+    "eligibility": "Higher education institutions or research centers; consult detailed rules.",
+    "url": "https://l.coecytjal.org.mx/convocatorias",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-op-coecytjal-ies-ci-2026-2027",
+        "fields": [
+          "title",
+          "kind",
+          "availability",
+          "url",
+          "eligibility",
+          "deadline"
+        ],
+        "note": "Directly inspected official open-calls listing identifies program for higher education institutions/research centers, closing March 3 2027; detailed rules and submission eligibility not independently inspected."
+      }
+    ]
+  },
+  {
+    "id": "ciatej-vinculacion",
+    "entity_id": "ciatej",
+    "kind": "collaboration",
+    "title": "Technology transfer and industry collaboration",
+    "availability": "route_listed",
+    "deadline": null,
+    "cost": null,
+    "eligibility": "Businesses seeking technology development; confirm scope and terms.",
+    "url": "https://www.ciatej.mx/server.php/vinculacion",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-op-ciatej-vinculacion",
+        "fields": [
+          "title",
+          "kind",
+          "availability",
+          "url",
+          "eligibility"
+        ],
+        "note": "Indexed official page describes technology projects and collaboration with productive-sector firms of varying sizes; no specific agreement or funding guaranteed."
+      }
+    ]
+  }
+]

@@ -3925,5 +3925,47 @@
     "kind": "primary_institutional_site",
     "accessed_on": "2026-12-12",
     "note": "Directly inspected official project report dated August 18 2025: InnovaBienestar and state government signed framework agreement for implementation; does not prove operational facility."
+  },
+  {
+    "id": "s-op-smta-individual-membership",
+    "url": "https://smta.org/page/membership-step2-ind",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-12",
+    "note": "Indexed official individual membership registration page; eligibility and price not checked."
+  },
+  {
+    "id": "s-op-canieti-occidente-affiliation",
+    "url": "https://www.canietisedeoccidente.org/informacion-prospesctos",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-12",
+    "note": "Indexed official regional prospect page invites companies to affiliate; fees and approval requirements not verified."
+  },
+  {
+    "id": "s-op-canieti-affiliation",
+    "url": "https://canieti.org/pasos-para-afiliarte",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-12",
+    "note": "Indexed official instructions describe account registration and affiliation form; no eligibility approval inferred."
+  },
+  {
+    "id": "s-op-jsconf-2027-tickets",
+    "url": "https://www.jsconf.mx/en",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-12",
+    "note": "Directly inspected organizer page advertises Nov 18–19 2027, Guadalajara, early-bird MXN 1300 and ticket link; checkout inventory not checked."
+  },
+  {
+    "id": "s-op-coecytjal-ies-ci-2026-2027",
+    "url": "https://l.coecytjal.org.mx/convocatorias",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-12",
+    "note": "Directly inspected official open-calls listing identifies program for higher education institutions/research centers, closing March 3 2027; detailed rules and submission eligibility not independently inspected."
+  },
+  {
+    "id": "s-op-ciatej-vinculacion",
+    "url": "https://www.ciatej.mx/server.php/vinculacion",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-12",
+    "note": "Indexed official page describes technology projects and collaboration with productive-sector firms of varying sizes; no specific agreement or funding guaranteed."
   }
 ]

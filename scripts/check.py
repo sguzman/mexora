@@ -79,6 +79,19 @@ def main():
         require(bool(row["kind"]), "missing edge type")
         evidence(row["evidence"], sources)
         day(row["last_reviewed"])
+    opportunities = index(read("opportunities"))
+    for row in opportunities.values():
+        require(row["entity_id"] in entities, "unknown opportunity entity")
+        require(row["kind"] in ("membership","event","training","funding","collaboration"), "bad opportunity kind")
+        require(row["availability"] in ("route_listed","listed_open","listed_closed","unknown"), "bad opportunity availability")
+        require(bool(row["title"]), "missing opportunity title")
+        u = urlparse(row["url"])
+        require(u.scheme in ("http","https") and bool(u.netloc), "bad opportunity URL")
+        day(row["last_reviewed"])
+        if row["deadline"] is not None:
+            day(row["deadline"])
+        evidence(row["evidence"], sources)
+        require(any("availability" in ev["fields"] for ev in row["evidence"]), "missing opportunity availability evidence")
     print(f"PASS: {len(sources)} sources, {len(entities)} entities, {len(leads)} leads, {len(edges)} edges, {len(states)} states")
 if __name__ == "__main__":
     main()
