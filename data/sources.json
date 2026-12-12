@@ -3596,5 +3596,47 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-12",
     "note": "Indexed ninth workshop announcement establishes historical recurrence."
+  },
+  {
+    "id": "s-lancad-processing",
+    "url": "https://www.lancad.mx/?page_id=236",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Directly inspected service page describes user accounts, CPU-hour allocations and applications; licenses not included."
+  },
+  {
+    "id": "s-lancad-organization",
+    "url": "https://www.lancad.mx/?page_id=21",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Directly inspected governance page names Cinvestav, UAM and UNAM as constituent institutions."
+  },
+  {
+    "id": "s-lns-academic-services",
+    "url": "https://lns.buap.mx/?q=content%2Fservicios-acad%C3%A9micos",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Indexed academic service page describes academic and research HPC and physical location at BUAP; direct open failed."
+  },
+  {
+    "id": "s-lns-consortium",
+    "url": "https://lns.buap.mx/?q=content%2Fintroducci%C3%B3n",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Indexed institutional introduction names BUAP, INAOE and UNACH as consortium members."
+  },
+  {
+    "id": "s-cicese-linkage",
+    "url": "https://www.cicese.edu.mx/cicese2/welcome/vinculacion/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Indexed institution page describes industrial, educational and government collaboration and knowledge transfer; direct open failed."
+  },
+  {
+    "id": "s-ciatej-usam",
+    "url": "https://www.ciatej.mx/server.php/servicios-industria/usam",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Indexed institution service page describes analytical and metrological services for agroindustry."
   }
 ]
