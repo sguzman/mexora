@@ -8,8 +8,8 @@ The data registry is authoritative; map, graph, reports, directory and calendar 
 - **C03 — National umbrella organizations** (complete): Trade bodies, engineering societies, alliances, industry clusters and national professional networks.
 - **C04 — Regional coverage** (complete): Audit all 32 federal entities; search capitals and secondary cities; document gaps.
 - **C05 — Events and learning** (complete): Recurring conferences, workshops, hackathons, meetup series and calendars; distinguish editions.
-- **C06 — Research and industry interfaces** (active): Labs, universities, tech parks, accelerators and public programs with ecosystem-facing activities.
-- **C07 — Relationships** (queued): Evidence-backed membership, chapter, organizing, venue, sponsor and partnership edges.
+- **C06 — Research and industry interfaces** (complete): Labs, universities, tech parks, accelerators and public programs with ecosystem-facing activities.
+- **C07 — Relationships** (active): Evidence-backed membership, chapter, organizing, venue, sponsor and partnership edges.
 - **C08 — Directory and analysis** (queued): Searchable profiles, filters, coverage dashboard, sector and regional summaries, exports.
 - **C09 — Map and graph** (queued): Geographic precision-aware map and organization relationship graph.
 - **C10 — Participation and opportunities** (queued): Public calls, memberships, workshops, grants and collaboration routes; no outreach without approval.
