@@ -6442,5 +6442,203 @@
         "note": "Institutional page identifies the organizational connection."
       }
     ]
+  },
+  {
+    "id": "ipn-dsett-part-of-ipn",
+    "from_id": "ipn-dsett",
+    "to_id": "ipn",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-ipn-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional page supports organizational relationship."
+      }
+    ]
+  },
+  {
+    "id": "ipn-diet-part-of-ipn",
+    "from_id": "ipn-diet",
+    "to_id": "ipn",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-ipn-diet-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional page supports organizational relationship."
+      }
+    ]
+  },
+  {
+    "id": "ipn-vitrina-tecnologica-part-of-ipn-dsett",
+    "from_id": "ipn-vitrina-tecnologica",
+    "to_id": "ipn-dsett",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-ipn-vitrina-tecnologica-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional page supports organizational relationship."
+      }
+    ]
+  },
+  {
+    "id": "tec-dtt-part-of-tec-monterrey",
+    "from_id": "tec-dtt",
+    "to_id": "tec-monterrey",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-tec-monterrey-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional page supports organizational relationship."
+      }
+    ]
+  },
+  {
+    "id": "tec-ieegl-part-of-tec-monterrey",
+    "from_id": "tec-ieegl",
+    "to_id": "tec-monterrey",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-tec-monterrey-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional page supports organizational relationship."
+      }
+    ]
+  },
+  {
+    "id": "tec-hub-eduardo-garza-part-of-distrito-innovacion-monterrey",
+    "from_id": "tec-hub-eduardo-garza",
+    "to_id": "distrito-innovacion-monterrey",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-distrito-innovacion-monterrey-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional page supports organizational relationship."
+      }
+    ]
+  },
+  {
+    "id": "uanl-dtc-part-of-uanl",
+    "from_id": "uanl-dtc",
+    "to_id": "uanl",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-uanl-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional page supports organizational relationship."
+      }
+    ]
+  },
+  {
+    "id": "uanl-ciett-part-of-uanl",
+    "from_id": "uanl-ciett",
+    "to_id": "uanl",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-uanl-ciett-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional page supports organizational relationship."
+      }
+    ]
+  },
+  {
+    "id": "uanl-incubadora-aceleradora-part-of-uanl-dtc",
+    "from_id": "uanl-incubadora-aceleradora",
+    "to_id": "uanl-dtc",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-uanl-incubadora-aceleradora-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional page supports organizational relationship."
+      }
+    ]
+  },
+  {
+    "id": "uanl-dede-part-of-uanl",
+    "from_id": "uanl-dede",
+    "to_id": "uanl",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-uanl-dede-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional page supports organizational relationship."
+      }
+    ]
+  },
+  {
+    "id": "tec-dtt-collaborates-with-tec-ieegl",
+    "from_id": "tec-dtt",
+    "to_id": "tec-ieegl",
+    "kind": "collaborates_with",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-tec-monterrey-institutional",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional article identifies collaboration on spin-offs and market validation."
+      }
+    ]
   }
 ]
