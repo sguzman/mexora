@@ -16105,5 +16105,543 @@
         "note": "Official indexed description; direct page inaccessible."
       }
     ]
+  },
+  {
+    "id": "centrogeo",
+    "name": "Centro de Investigación en Ciencias de Información Geoespacial A.C.",
+    "kind": "research_institution",
+    "description": "Public research center listed in SECIHTI's institutional directory; detailed external service review pending.",
+    "topics": [
+      "geospatial science"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://www.centrogeo.org.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-public-centers",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "Public research center listed in SECIHTI's institutional directory; detailed external service review pending."
+      }
+    ]
+  },
+  {
+    "id": "ciatec",
+    "name": "Centro de Innovación Aplicada en Tecnologías Competitivas A.C.",
+    "kind": "research_institution",
+    "description": "Public research center listed in SECIHTI's institutional directory; detailed external service review pending.",
+    "topics": [
+      "applied technology"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Guanajuato",
+        "city": "León",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://www.ciatec.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-public-centers",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "Public research center listed in SECIHTI's institutional directory; detailed external service review pending."
+      }
+    ]
+  },
+  {
+    "id": "ciatej",
+    "name": "Centro de Investigación y Asistencia en Tecnología y Diseño",
+    "kind": "research_institution",
+    "description": "Public research center listed in SECIHTI's institutional directory; detailed external service review pending.",
+    "topics": [
+      "applied technology"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://ciatej.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-public-centers",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "Public research center listed in SECIHTI's institutional directory; detailed external service review pending."
+      }
+    ]
+  },
+  {
+    "id": "ciateq",
+    "name": "Centro de Tecnología Avanzada A.C.",
+    "kind": "research_institution",
+    "description": "Public research center listed in SECIHTI's institutional directory; detailed external service review pending.",
+    "topics": [
+      "advanced technology"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Querétaro",
+        "city": "Santiago de Querétaro",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://www.ciateq.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-public-centers",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "Public research center listed in SECIHTI's institutional directory; detailed external service review pending."
+      }
+    ]
+  },
+  {
+    "id": "cicese",
+    "name": "Centro de Investigación Científica y de Educación Superior de Ensenada, Baja California",
+    "kind": "research_institution",
+    "description": "Public research center listed in SECIHTI's institutional directory; detailed external service review pending.",
+    "topics": [
+      "scientific research"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Baja California",
+        "city": "Ensenada",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://www.cicese.edu.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-public-centers",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "Public research center listed in SECIHTI's institutional directory; detailed external service review pending."
+      }
+    ]
+  },
+  {
+    "id": "cicy",
+    "name": "Centro de Investigación Científica de Yucatán A.C.",
+    "kind": "research_institution",
+    "description": "Public research center listed in SECIHTI's institutional directory; detailed external service review pending.",
+    "topics": [
+      "scientific research"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Yucatán",
+        "city": "Mérida",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://www.cicy.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-public-centers",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "Public research center listed in SECIHTI's institutional directory; detailed external service review pending."
+      }
+    ]
+  },
+  {
+    "id": "cidesi",
+    "name": "Centro de Ingeniería y Desarrollo Industrial",
+    "kind": "research_institution",
+    "description": "Public research center listed in SECIHTI's institutional directory; detailed external service review pending.",
+    "topics": [
+      "industrial engineering"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Querétaro",
+        "city": "Santiago de Querétaro",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://www.cidesi.com/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-public-centers",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "Public research center listed in SECIHTI's institutional directory; detailed external service review pending."
+      }
+    ]
+  },
+  {
+    "id": "cideteq",
+    "name": "Centro de Investigación y Desarrollo Tecnológico en Electroquímica S.C.",
+    "kind": "research_institution",
+    "description": "Public research center listed in SECIHTI's institutional directory; detailed external service review pending.",
+    "topics": [
+      "electrochemistry"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Querétaro",
+        "city": "Pedro Escobedo",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://www.cideteq.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-public-centers",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "Public research center listed in SECIHTI's institutional directory; detailed external service review pending."
+      }
+    ]
+  },
+  {
+    "id": "cimat",
+    "name": "Centro de Investigación en Matemáticas A.C.",
+    "kind": "research_institution",
+    "description": "Public research center listed in SECIHTI's institutional directory; detailed external service review pending.",
+    "topics": [
+      "mathematics"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Guanajuato",
+        "city": "Guanajuato",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://www.cimat.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-public-centers",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "Public research center listed in SECIHTI's institutional directory; detailed external service review pending."
+      }
+    ]
+  },
+  {
+    "id": "cio",
+    "name": "Centro de Investigaciones en Óptica A.C.",
+    "kind": "research_institution",
+    "description": "Public research center listed in SECIHTI's institutional directory; detailed external service review pending.",
+    "topics": [
+      "optics"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Guanajuato",
+        "city": "León",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://cio.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-public-centers",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "Public research center listed in SECIHTI's institutional directory; detailed external service review pending."
+      }
+    ]
+  },
+  {
+    "id": "ciqa",
+    "name": "Centro de Investigación en Química Aplicada",
+    "kind": "research_institution",
+    "description": "Public research center listed in SECIHTI's institutional directory; detailed external service review pending.",
+    "topics": [
+      "applied chemistry"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Coahuila",
+        "city": "Saltillo",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://www.ciqa.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-public-centers",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "Public research center listed in SECIHTI's institutional directory; detailed external service review pending."
+      }
+    ]
+  },
+  {
+    "id": "ipicyt",
+    "name": "Instituto Potosino de Investigación Científica y Tecnológica A.C.",
+    "kind": "research_institution",
+    "description": "Public research center listed in SECIHTI's institutional directory; detailed external service review pending.",
+    "topics": [
+      "scientific research"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "San Luis Potosí",
+        "city": "San Luis Potosí",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://ipicyt.edu.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-public-centers",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "Public research center listed in SECIHTI's institutional directory; detailed external service review pending."
+      }
+    ]
+  },
+  {
+    "id": "cidesi-nuevo-leon",
+    "name": "CIDESI — Sede Nuevo León",
+    "kind": "research_institution",
+    "description": "Regional engineering facility providing industrial design, numerical simulation, prototyping, manufacturing, calibration and technical courses.",
+    "topics": [
+      "industrial engineering",
+      "simulation",
+      "manufacturing",
+      "metrology"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Nuevo León",
+        "city": "Apodaca",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://cidesi.com/desarrollo/sede-nuevo-leon/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-cidesi-nl-services",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "Regional engineering facility providing industrial design, numerical simulation, prototyping, manufacturing, calibration and technical courses."
+      }
+    ]
+  },
+  {
+    "id": "bajio-trust-hub",
+    "name": "Bajío TRUST Hub",
+    "kind": "public_program",
+    "description": "Semiconductor skills and institutional collaboration initiative offering access to ASU training and complementary technical activities.",
+    "topics": [
+      "semiconductors",
+      "technical education",
+      "metrology"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://trusthub.cidesi.com/skills-accelerator-portal/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-cidesi-trust-skills",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "Semiconductor skills and institutional collaboration initiative offering access to ASU training and complementary technical activities."
+      }
+    ]
+  },
+  {
+    "id": "infotec",
+    "name": "INFOTEC Centro de Investigación e Innovación en Tecnologías de la Información y Comunicación",
+    "kind": "research_institution",
+    "description": "ICT research and training institution offering professional placements, cloud education and consulting according to institutional indexed pages.",
+    "topics": [
+      "computing",
+      "cloud computing",
+      "technical education"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://www.infotec.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-infotec-placements",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "ICT research and training institution offering professional placements, cloud education and consulting according to institutional indexed pages."
+      },
+      {
+        "source_id": "s-infotec-consulting",
+        "fields": [
+          "description"
+        ],
+        "note": "Indexed consulting page; direct access failed."
+      },
+      {
+        "source_id": "s-infotec-cloud",
+        "fields": [
+          "description",
+          "topics"
+        ],
+        "note": "Indexed cloud training admission page."
+      }
+    ]
   }
 ]
