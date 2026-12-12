@@ -3323,5 +3323,61 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-12",
     "note": "IEEE call announces November 9–11 2026 at Centro Cultural Universitario, Morelia."
+  },
+  {
+    "id": "s-smta-gdl-chapter",
+    "url": "https://smta.org/group/mexico-guadalajara",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Official Guadalajara chapter listing."
+  },
+  {
+    "id": "s-smta-juarez-chapter",
+    "url": "https://smta.org/members/group.aspx?id=225201",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Official Juárez chapter listing."
+  },
+  {
+    "id": "s-smta-gdl-expo-2026",
+    "url": "https://www.smtagdl.org/es",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Organizer identifies SMTA as presenter, October 7–8 2026 schedule, and 2025 recap."
+  },
+  {
+    "id": "s-smta-gdl-student-2026",
+    "url": "https://smta.org/events/EventDetails.aspx?group=&id=2091115",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Chapter student forum announced November 6, 2026 at Universidad Cuauhtémoc."
+  },
+  {
+    "id": "s-sea-inaoe-2026",
+    "url": "https://www-elec.inaoep.mx/~SEA/2026/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Sixteenth seminar scheduled September 9–11; INAOE electronics coordination organizes with IEEE support."
+  },
+  {
+    "id": "s-sea-inaoe-2026-program",
+    "url": "https://www-elec.inaoep.mx/~SEA/2026/programa.html",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Program covers FPGA, VLSI, MEMS and semiconductor devices; identifies SSCS Mexico Chapter."
+  },
+  {
+    "id": "s-sea-inaoe-2025",
+    "url": "https://www.inaoep.mx/noticias/?anio=2025&noticia=1412",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Institution reports fifteenth seminar began September 24 with over 350 attendees."
+  },
+  {
+    "id": "s-sii-2026",
+    "url": "https://sii2026.sice-si.org/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Organizer lists January 11–14 Cancun venue and endorsers; November retrospective establishes occurrence."
   }
 ]
