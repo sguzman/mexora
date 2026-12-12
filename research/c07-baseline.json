@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-12",
+  "baseline_commit": "1a4f5b8053b87d7375c702c2fbdc02dbd84f676a",
+  "ci_run": 49015888079,
+  "entities": 500,
+  "sources": 547,
+  "relationships": 380,
+  "relationship_kinds": {
+    "supported_promotion_of": 40,
+    "partnered_with": 34,
+    "hosted_at": 4,
+    "edition_of": 1,
+    "organized_by": 58,
+    "part_of": 132,
+    "member_of": 17,
+    "associated_with": 40,
+    "hosted_by": 2,
+    "promotes": 2,
+    "lists_as_friendly_community": 11,
+    "held_at": 1,
+    "chapter_of": 2,
+    "supports": 1,
+    "endorses": 2,
+    "participates_in": 1,
+    "located_at": 1,
+    "represented_by": 19,
+    "has_constituent": 3,
+    "has_consortium_member": 3,
+    "coordinated_by": 1,
+    "collaborates_with": 1,
+    "lists": 4
+  },
+  "isolated_entities": [
+    {
+      "id": "kug-gdl",
+      "kind": "community",
+      "verification": "source_supported"
+    },
+    {
+      "id": "ixda-guadalajara",
+      "kind": "community",
+      "verification": "source_supported"
+    },
+    {
+      "id": "jalisco-tech-hub-act",
+      "kind": "public_program",
+      "verification": "source_supported"
+    },
+    {
+      "id": "circuito-14",
+      "kind": "public_program",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "reto-zapopan",
+      "kind": "accelerator",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "creativa-gdl",
+      "kind": "incubator",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "innovation-fest-jalisco",
+      "kind": "other",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "deskathon-2026",
+      "kind": "event_edition",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "cei-cunorte",
+      "kind": "other",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "cei-el-grullo",
+      "kind": "other",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "ceicsur",
+      "kind": "other",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "ciio-cualtos",
+      "kind": "research_institution",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "cide-cucosta",
+      "kind": "other",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "cunorte-hackathon-excel",
+      "kind": "event_edition",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "tecnologico-tamazula",
+      "kind": "academic_unit",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "hackathon-jalisco-internacional",
+      "kind": "hackathon",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "amexcomp",
+      "kind": "professional_society",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "smcca",
+      "kind": "professional_society",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "ania-coalition",
+      "kind": "coalition",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "ania-legal",
+      "kind": "professional_society",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "amias",
+      "kind": "coalition",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "asomia",
+      "kind": "professional_society",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "aim",
+      "kind": "professional_society",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "clutig",
+      "kind": "industry_cluster",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "iaap-mexico",
+      "kind": "professional_society",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "cluster-nacional-hpc-ia",
+      "kind": "coalition",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "incytea",
+      "kind": "other",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "giraa",
+      "kind": "industry_cluster",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "cittaa",
+      "kind": "research_institution",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "red-ci-baja",
+      "kind": "network",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "baja-aerospace",
+      "kind": "industry_cluster",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "ceabc",
+      "kind": "industry_cluster",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "ciia-baja",
+      "kind": "research_institution",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "coshcyti",
+      "kind": "other",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "coesicydet",
+      "kind": "other",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "cittecam",
+      "kind": "research_institution",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "xmedia-fest-2026",
+      "kind": "event_edition",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "hack-for-humanity-carmen",
+      "kind": "hackathon",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "gdg-tapachula",
+      "kind": "community",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "i2c-chihuahua",
+      "kind": "other",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "chihuahua-it-cluster",
+      "kind": "industry_cluster",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "ciia-chihuahua",
+      "kind": "research_institution",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "coder-juarez",
+      "kind": "coalition",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "cluster-automotriz-laguna",
+      "kind": "industry_cluster",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "cecytcol",
+      "kind": "other",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "tecnoparque-clq",
+      "kind": "technology_park",
+      "verification": "source_supported"
+    },
+    {
+      "id": "cocyted",
+      "kind": "other",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "xixim",
+      "kind": "industry_cluster",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "cimad",
+      "kind": "industry_cluster",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "gdg-acapulco",
+      "kind": "community",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "congreso-ciencia-michoacan",
+      "kind": "conference_series",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "cocyten",
+      "kind": "other",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "cenitt",
+      "kind": "research_institution",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "hackaton-nayarit-2025",
+      "kind": "hackathon",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "cocitei",
+      "kind": "other",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "cluster-ti-oaxaca",
+      "kind": "industry_cluster",
+      "verification": "source_supported"
+    },
+    {
+      "id": "secihti-puebla",
+      "kind": "other",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "clauz",
+      "kind": "industry_cluster",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "i-cluster-puebla",
+      "kind": "public_program",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "concyteq",
+      "kind": "other",
+      "verification": "source_supported"
+    },
+    {
+      "id": "aerocluster-queretaro",
+      "kind": "industry_cluster",
+      "verification": "source_supported"
+    },
+    {
+      "id": "gdg-queretaro",
+      "kind": "community",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "distrito-financiero-tecnologico-cancun",
+      "kind": "public_program",
+      "verification": "source_supported"
+    },
+    {
+      "id": "copocyt",
+      "kind": "other",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "gdg-hermosillo",
+      "kind": "community",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "kutsari",
+      "kind": "research_institution",
+      "verification": "source_supported"
+    },
+    {
+      "id": "gdg-villahermosa",
+      "kind": "community",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "concurso-exploradores-tlaxcala-2026",
+      "kind": "event_edition",
+      "verification": "source_supported"
+    },
+    {
+      "id": "pcty",
+      "kind": "technology_park",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "ieee-sscs-mexico",
+      "kind": "professional_society",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "fism-2026",
+      "kind": "event_edition",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "centrogeo",
+      "kind": "research_institution",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "ciatec",
+      "kind": "research_institution",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "ciateq",
+      "kind": "research_institution",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "cicy",
+      "kind": "research_institution",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "bajio-trust-hub",
+      "kind": "public_program",
+      "verification": "primary_verified"
+    },
+    {
+      "id": "infotec",
+      "kind": "research_institution",
+      "verification": "source_supported"
+    },
+    {
+      "id": "cimat-industrial-problem-workshop",
+      "kind": "workshop_series",
+      "verification": "source_supported"
+    },
+    {
+      "id": "parque-innovacion-lasalle",
+      "kind": "technology_park",
+      "verification": "source_supported"
+    },
+    {
+      "id": "impulsora-innovacion-mexico",
+      "kind": "public_program",
+      "verification": "source_supported"
+    }
+  ],
+  "acceptance": {
+    "C06": "Bounded initial survey covers labs, universities, technology parks, accelerators, incubators and public programs; not exhaustive.",
+    "C07": "Audit semantics and direction of existing edges; verify membership, chapters, organizing, venue, sponsor and partnership claims from institutional evidence; document unresolved cases; avoid inferred connections."
+  },
+  "deferred": [
+    "National laboratory recognition and current access terms",
+    "Directory-only facilities and historical events",
+    "University transfer office administrative overlap",
+    "Program eligibility and current intake"
+  ]
+}
