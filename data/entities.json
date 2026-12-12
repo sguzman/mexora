@@ -4534,7 +4534,7 @@
       }
     ],
     "website": "https://www.aniei.org.mx/eventos-aniei/congreso-nacional-e-internacional/12-hackaton-aniei-2026/",
-    "last_reviewed": "2026-12-11",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-aniei-hackathon-2026",
@@ -4549,10 +4549,18 @@
           "end_date"
         ],
         "note": "Virtual hackathon advertised within national and international computing congress at CUCosta October 28–29 2026; occurrence not established."
+      },
+      {
+        "source_id": "s-aniei-hackathon-2026",
+        "fields": [
+          "event_status"
+        ],
+        "note": "Published schedule; actual occurrence unverified."
       }
     ],
     "start_date": "2026-10-28",
-    "end_date": "2026-10-29"
+    "end_date": "2026-10-29",
+    "event_status": "announced"
   },
   {
     "id": "line-culagos",
@@ -11023,10 +11031,18 @@
           "description"
         ],
         "note": "Participant report corroborates occurrence."
+      },
+      {
+        "source_id": "s-micai-2026-up-report",
+        "fields": [
+          "event_status"
+        ],
+        "note": "Occurrence corroborated by report."
       }
     ],
     "start_date": "2026-11-02",
-    "end_date": "2026-11-06"
+    "end_date": "2026-11-06",
+    "event_status": "completed"
   },
   {
     "id": "congreso-aniei",
@@ -11102,10 +11118,18 @@
           "description"
         ],
         "note": "Government report corroborates participation."
+      },
+      {
+        "source_id": "s-aniei-2026-participation",
+        "fields": [
+          "event_status"
+        ],
+        "note": "Occurrence corroborated by report."
       }
     ],
     "start_date": "2026-10-28",
-    "end_date": "2026-10-30"
+    "end_date": "2026-10-30",
+    "event_status": "completed"
   },
   {
     "id": "devfest",
@@ -11174,10 +11198,18 @@
           "end_date"
         ],
         "note": "Organizer advertised AI, cloud and web development conference at CUGDL; occurrence not independently confirmed."
+      },
+      {
+        "source_id": "s-devfest-guadalajara-2026",
+        "fields": [
+          "event_status"
+        ],
+        "note": "Published schedule; actual occurrence unverified."
       }
     ],
     "start_date": "2026-11-21",
-    "end_date": "2026-11-21"
+    "end_date": "2026-11-21",
+    "event_status": "announced"
   },
   {
     "id": "devfest-campeche-2026",
@@ -11217,9 +11249,428 @@
           "end_date"
         ],
         "note": "Organizer advertised talks and AI/cloud workshops at Campeche XXI convention center; occurrence not independently confirmed."
+      },
+      {
+        "source_id": "s-devfest-campeche-2026",
+        "fields": [
+          "event_status"
+        ],
+        "note": "Published schedule; actual occurrence unverified."
       }
     ],
     "start_date": "2026-11-14",
-    "end_date": "2026-11-14"
+    "end_date": "2026-11-14",
+    "event_status": "announced"
+  },
+  {
+    "id": "icpc-mexico",
+    "name": "ICPC México",
+    "kind": "network",
+    "description": "National collegiate competitive programming coordination and contest platform.",
+    "topics": [
+      "computing",
+      "technical education"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://www.icpcmexico.org/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-icpc-mexico",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "National collegiate competitive programming coordination and contest platform."
+      }
+    ]
+  },
+  {
+    "id": "gran-premio-mexico",
+    "name": "Gran Premio de México",
+    "kind": "conference_series",
+    "description": "Recurring university programming competition cycle.",
+    "topics": [
+      "computing",
+      "technical education"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://www.icpcmexico.org/contests/gpmx-2026/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-icpc-gpmx-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Recurring university programming competition cycle."
+      }
+    ]
+  },
+  {
+    "id": "gran-premio-mexico-2026",
+    "name": "Gran Premio de México 2026",
+    "kind": "event_edition",
+    "description": "2026 competition cycle; exact full-cycle dates not recorded.",
+    "topics": [
+      "computing",
+      "technical education"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://www.icpcmexico.org/contests/gpmx-2026/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-icpc-gpmx-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "event_status"
+        ],
+        "note": "2026 competition cycle; exact full-cycle dates not recorded."
+      }
+    ],
+    "event_status": "unknown"
+  },
+  {
+    "id": "aniei-programacion-2026",
+    "name": "XXI Concurso Nacional de Programación ANIEI 2026",
+    "kind": "event_edition",
+    "description": "ICPC directory reports completed hybrid contest and 80 teams.",
+    "topics": [
+      "computing",
+      "technical education"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Puerto Vallarta",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported event or organizer city"
+      }
+    ],
+    "website": "https://www.icpcmexico.org/contests/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-icpc-mexico-contests",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "start_date",
+          "end_date",
+          "event_status"
+        ],
+        "note": "ICPC directory reports completed hybrid contest and 80 teams."
+      }
+    ],
+    "start_date": "2026-10-29",
+    "end_date": "2026-10-29",
+    "event_status": "completed"
+  },
+  {
+    "id": "icpc-masters-mexico-2026",
+    "name": "ICPC Masters México 2026",
+    "kind": "event_edition",
+    "description": "Directory reports completed contest at ITESO with 27 teams.",
+    "topics": [
+      "computing",
+      "technical education"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported event or organizer city"
+      }
+    ],
+    "website": "https://www.icpcmexico.org/contests/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-icpc-mexico-contests",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "start_date",
+          "end_date",
+          "event_status"
+        ],
+        "note": "Directory reports completed contest at ITESO with 27 teams."
+      }
+    ],
+    "start_date": "2026-08-08",
+    "end_date": "2026-08-08",
+    "event_status": "completed"
+  },
+  {
+    "id": "codefem-2026",
+    "name": "CODEFEM 2026",
+    "kind": "event_edition",
+    "description": "Directory reports completed distributed and online contest with 85 teams.",
+    "topics": [
+      "computing",
+      "technical education"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://www.icpcmexico.org/contests/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-icpc-mexico-contests",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "start_date",
+          "end_date",
+          "event_status"
+        ],
+        "note": "Directory reports completed distributed and online contest with 85 teams."
+      }
+    ],
+    "start_date": "2026-09-19",
+    "end_date": "2026-09-19",
+    "event_status": "completed"
+  },
+  {
+    "id": "code-rush-puebla-2026",
+    "name": "Code Rush 2026",
+    "kind": "event_edition",
+    "description": "Directory reports completed contest organized by Club de Algoritmia de Puebla.",
+    "topics": [
+      "computing",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Puebla",
+        "city": "Puebla",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported event or organizer city"
+      }
+    ],
+    "website": "https://www.icpcmexico.org/contests/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-icpc-mexico-contests",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "start_date",
+          "end_date",
+          "event_status"
+        ],
+        "note": "Directory reports completed contest organized by Club de Algoritmia de Puebla."
+      }
+    ],
+    "start_date": "2026-08-22",
+    "end_date": "2026-08-22",
+    "event_status": "completed"
+  },
+  {
+    "id": "club-algoritmia-puebla",
+    "name": "Club de Algoritmia de Puebla",
+    "kind": "community",
+    "description": "Organizer identified in ICPC directory; independent website and continuing activity unverified.",
+    "topics": [
+      "computing",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Puebla",
+        "city": "Puebla",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported event or organizer city"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-icpc-mexico-contests",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Organizer identified in ICPC directory; independent website and continuing activity unverified."
+      }
+    ]
+  },
+  {
+    "id": "devfest-cancun-2026",
+    "name": "DevFest Cancún 2026",
+    "kind": "event_edition",
+    "description": "Published two-day agenda at Universidad del Caribe; occurrence not independently confirmed.",
+    "topics": [
+      "computing",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Quintana Roo",
+        "city": "Cancún",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported event or organizer city"
+      }
+    ],
+    "website": "https://gdg.community.dev/events/details/google-gdg-cancun-presents-devfest-cancun-2026/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-gdg-cancun-devfest-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "start_date",
+          "end_date",
+          "event_status"
+        ],
+        "note": "Published two-day agenda at Universidad del Caribe; occurrence not independently confirmed."
+      }
+    ],
+    "start_date": "2026-11-20",
+    "end_date": "2026-11-21",
+    "event_status": "announced"
+  },
+  {
+    "id": "hack-maya-2026",
+    "name": "Hack Maya 2026",
+    "kind": "event_edition",
+    "description": "Hackathon scheduled within DevFest Cancún; occurrence not independently confirmed.",
+    "topics": [
+      "computing",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Quintana Roo",
+        "city": "Cancún",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported event or organizer city"
+      }
+    ],
+    "website": "https://gdg.community.dev/events/details/google-gdg-cancun-presents-devfest-cancun-2026/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-gdg-cancun-devfest-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "start_date",
+          "end_date",
+          "event_status"
+        ],
+        "note": "Hackathon scheduled within DevFest Cancún; occurrence not independently confirmed."
+      }
+    ],
+    "start_date": "2026-11-20",
+    "end_date": "2026-11-21",
+    "event_status": "announced"
+  },
+  {
+    "id": "devfest-tepic-2026",
+    "name": "Dev Fest 2026: Collaborative Innovation",
+    "kind": "event_edition",
+    "description": "Upcoming organizer listing at interactive science museum; date block spans three days although description says one day.",
+    "topics": [
+      "computing",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Nayarit",
+        "city": "Tepic",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported event or organizer city"
+      }
+    ],
+    "website": "https://gdg.community.dev/events/details/google-gdg-tepic-presents-dev-fest-2026-collaborative-innovation/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-devfest-tepic-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "start_date",
+          "end_date",
+          "event_status"
+        ],
+        "note": "Upcoming organizer listing at interactive science museum; date block spans three days although description says one day."
+      }
+    ],
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "event_status": "announced"
   }
 ]

@@ -3490,5 +3490,257 @@
         "note": "Local chapter organizer."
       }
     ]
+  },
+  {
+    "id": "gran-premio-mexico-organized_by-icpc-mexico",
+    "from_id": "gran-premio-mexico",
+    "to_id": "icpc-mexico",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-icpc-gpmx-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "National coordination."
+      }
+    ]
+  },
+  {
+    "id": "gran-premio-mexico-2026-part_of-gran-premio-mexico",
+    "from_id": "gran-premio-mexico-2026",
+    "to_id": "gran-premio-mexico",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-icpc-gpmx-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "2026 cycle."
+      }
+    ]
+  },
+  {
+    "id": "aniei-programacion-2026-part_of-congreso-aniei-2026",
+    "from_id": "aniei-programacion-2026",
+    "to_id": "congreso-aniei-2026",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-aniei-2026-programming",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Congress contest."
+      }
+    ]
+  },
+  {
+    "id": "aniei-programacion-2026-organized_by-aniei",
+    "from_id": "aniei-programacion-2026",
+    "to_id": "aniei",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-aniei-2026-programming",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Call issued by ANIEI."
+      }
+    ]
+  },
+  {
+    "id": "aniei-programacion-2026-associated_with-icpc-mexico",
+    "from_id": "aniei-programacion-2026",
+    "to_id": "icpc-mexico",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-aniei-2026-programming",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Call identifies alliance."
+      }
+    ]
+  },
+  {
+    "id": "aniei-hackathon-2026-part_of-congreso-aniei-2026",
+    "from_id": "aniei-hackathon-2026",
+    "to_id": "congreso-aniei-2026",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-aniei-hackathon-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Call identifies congress."
+      }
+    ]
+  },
+  {
+    "id": "icpc-masters-mexico-2026-organized_by-icpc-mexico",
+    "from_id": "icpc-masters-mexico-2026",
+    "to_id": "icpc-mexico",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-icpc-mexico-contests",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Directory organizer."
+      }
+    ]
+  },
+  {
+    "id": "codefem-2026-organized_by-icpc-mexico",
+    "from_id": "codefem-2026",
+    "to_id": "icpc-mexico",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-icpc-mexico-contests",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Directory organizer."
+      }
+    ]
+  },
+  {
+    "id": "code-rush-puebla-2026-organized_by-club-algoritmia-puebla",
+    "from_id": "code-rush-puebla-2026",
+    "to_id": "club-algoritmia-puebla",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-icpc-mexico-contests",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Directory organizer."
+      }
+    ]
+  },
+  {
+    "id": "devfest-cancun-2026-part_of-devfest",
+    "from_id": "devfest-cancun-2026",
+    "to_id": "devfest",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-gdg-cancun-devfest-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Local edition."
+      }
+    ]
+  },
+  {
+    "id": "devfest-cancun-2026-organized_by-gdg-cancun",
+    "from_id": "devfest-cancun-2026",
+    "to_id": "gdg-cancun",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-gdg-cancun-devfest-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Chapter organizer."
+      }
+    ]
+  },
+  {
+    "id": "hack-maya-2026-part_of-devfest-cancun-2026",
+    "from_id": "hack-maya-2026",
+    "to_id": "devfest-cancun-2026",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-gdg-cancun-devfest-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Published agenda."
+      }
+    ]
+  },
+  {
+    "id": "devfest-tepic-2026-part_of-devfest",
+    "from_id": "devfest-tepic-2026",
+    "to_id": "devfest",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-devfest-tepic-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Local edition."
+      }
+    ]
+  },
+  {
+    "id": "devfest-tepic-2026-organized_by-gdg-tepic",
+    "from_id": "devfest-tepic-2026",
+    "to_id": "gdg-tepic",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-devfest-tepic-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Chapter organizer."
+      }
+    ]
   }
 ]

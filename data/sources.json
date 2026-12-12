@@ -3036,5 +3036,33 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-12",
     "note": "ANIEI and ICPC México programming contest call; follow-up event candidate."
+  },
+  {
+    "id": "s-icpc-mexico",
+    "url": "https://www.icpcmexico.org/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "National competition platform."
+  },
+  {
+    "id": "s-icpc-mexico-contests",
+    "url": "https://www.icpcmexico.org/contests/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Organizer directory lists dates, completed status and team counts."
+  },
+  {
+    "id": "s-icpc-gpmx-2026",
+    "url": "https://www.icpcmexico.org/contests/gpmx-2026/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Annual university competition cycle."
+  },
+  {
+    "id": "s-devfest-tepic-2026",
+    "url": "https://gdg.community.dev/events/details/google-gdg-tepic-presents-dev-fest-2026-collaborative-innovation/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Organizer date block December 18–20 2026; prose says a day; verify before attendance."
   }
 ]
