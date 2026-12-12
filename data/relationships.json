@@ -6082,5 +6082,149 @@
         "note": "Academic page identifies CST as CIMAT transfer unit."
       }
     ]
+  },
+  {
+    "id": "lancad-has-constituent-unam",
+    "from_id": "lancad",
+    "to_id": "unam",
+    "kind": "has_constituent",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-lancad-organization",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Governance directory identifies this institution as one of three constituent organizations."
+      }
+    ]
+  },
+  {
+    "id": "lancad-has-constituent-uam",
+    "from_id": "lancad",
+    "to_id": "uam",
+    "kind": "has_constituent",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-lancad-organization",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Governance directory identifies this institution as one of three constituent organizations."
+      }
+    ]
+  },
+  {
+    "id": "lancad-has-constituent-cinvestav",
+    "from_id": "lancad",
+    "to_id": "cinvestav",
+    "kind": "has_constituent",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-lancad-organization",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Governance directory identifies this institution as one of three constituent organizations."
+      }
+    ]
+  },
+  {
+    "id": "lns-has-consortium-member-buap",
+    "from_id": "lns",
+    "to_id": "buap",
+    "kind": "has_consortium_member",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-lns-consortium",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Indexed introduction names consortium member."
+      }
+    ]
+  },
+  {
+    "id": "lns-has-consortium-member-inaoe",
+    "from_id": "lns",
+    "to_id": "inaoe",
+    "kind": "has_consortium_member",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-lns-consortium",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Indexed introduction names consortium member."
+      }
+    ]
+  },
+  {
+    "id": "lns-has-consortium-member-unach",
+    "from_id": "lns",
+    "to_id": "unach",
+    "kind": "has_consortium_member",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-lns-consortium",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Indexed introduction names consortium member."
+      }
+    ]
+  },
+  {
+    "id": "cicese-diid-part-of-cicese",
+    "from_id": "cicese-diid",
+    "to_id": "cicese",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-cicese-linkage",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional linkage page identifies office."
+      }
+    ]
+  },
+  {
+    "id": "ciatej-usam-part-of-ciatej",
+    "from_id": "ciatej-usam",
+    "to_id": "ciatej",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-ciatej-usam",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional service catalog identifies unit."
+      }
+    ]
   }
 ]
