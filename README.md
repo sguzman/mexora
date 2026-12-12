@@ -15,3 +15,6 @@ Run `python3 scripts/check.py` from the repository root to validate registry int
 
 ## Initial scope
 Mexico nationwide, including local and national groups, regional chapters and online groups with a documented Mexican connection. Ordinary companies and individuals are not the default unit of research.
+
+## Directory preview
+Run `python3 -m http.server 8000` from the repository root and open <http://localhost:8000/>. See [directory implementation](docs/DIRECTORY.md).

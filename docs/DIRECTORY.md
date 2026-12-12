@@ -1,0 +1,5 @@
+# Directory implementation (C08)
+
+Initial static application at repository root. Serve the repository using `python3 -m http.server 8000` and open `http://localhost:8000/`. Do not open index.html via file:// (fetch needs HTTP). No npm, packages, build step, backend, external fonts or paid APIs. Canonical data stays in data/. Browser uses ES modules and native dialog. All record text is inserted as textContent; external links restricted to HTTP(S). English UI with original institutional names and accent-insensitive Spanish search. State membership is based solely on documented locations; no headquarters or operational status inference. Search ANDs words and filters; unknown state is explicit. Profiles display evidence, source links, event occurrence and directed relationship roles. Pagination 36 records. Node built-in assertions check model logic; CI runs tests and JS syntax check. Browser visual/interaction QA remains pending.
+
+Next: regional/sector and coverage views, filtered CSV/JSON exports (GeoJSON only when coordinates are sourced), browser smoke QA and accessible responsive refinement. No deployment authorized.
