@@ -20,7 +20,7 @@
           "url",
           "eligibility"
         ],
-        "note": "Directly inspected homepage invites newcomers to Telegram and GitHub; no enrollment or fee confirmation."
+        "note": "Directly inspected homepage invites newcomers to Telegram and GitHub; no enrollment or fee confirmation. Official page retrieved again 2026-12-12; no submission or checkout performed."
       }
     ]
   },
@@ -44,7 +44,7 @@
           "availability",
           "url"
         ],
-        "note": "Homepage describes hands-on Linux and DevOps workshops and links video resources; no future session date established."
+        "note": "Homepage describes hands-on Linux and DevOps workshops and links video resources; no future session date established. Official page retrieved again 2026-12-12; no submission or checkout performed."
       }
     ]
   },
@@ -68,7 +68,7 @@
           "availability",
           "url"
         ],
-        "note": "Homepage describes contribution guidance and links organizational GitHub; no specific open issue verified."
+        "note": "Homepage describes contribution guidance and links organizational GitHub; no specific open issue verified. Official page retrieved again 2026-12-12; no submission or checkout performed."
       }
     ]
   },
@@ -92,7 +92,7 @@
           "availability",
           "url"
         ],
-        "note": "Directly inspected chapter page provides Join us and describes open developer community; no upcoming events listed at retrieval."
+        "note": "Directly inspected chapter page provides Join us and describes open developer community; no upcoming events listed at retrieval. Official page retrieved again 2026-12-12; no submission or checkout performed."
       }
     ]
   },
@@ -116,7 +116,7 @@
           "availability",
           "url"
         ],
-        "note": "Indexed official chapter page invites mailing-list signup; this is not paid association membership."
+        "note": "Indexed official chapter page invites mailing-list signup; this is not paid association membership. Recheck 2026-12-12: direct retrieval unavailable; official search index supports route, not form availability."
       }
     ]
   },
@@ -140,7 +140,7 @@
           "availability",
           "url"
         ],
-        "note": "Indexed official individual membership registration page; eligibility and price not checked."
+        "note": "Indexed official individual membership registration page; eligibility and price not checked. Recheck 2026-12-12: direct retrieval unavailable; official search index supports route, not form availability."
       }
     ]
   },
@@ -165,7 +165,7 @@
           "url",
           "eligibility"
         ],
-        "note": "Indexed official regional prospect page invites companies to affiliate; fees and approval requirements not verified."
+        "note": "Indexed official regional prospect page invites companies to affiliate; fees and approval requirements not verified. Official page retrieved again 2026-12-12; no submission or checkout performed."
       }
     ]
   },
@@ -190,7 +190,7 @@
           "url",
           "eligibility"
         ],
-        "note": "Indexed official instructions describe account registration and affiliation form; no eligibility approval inferred."
+        "note": "Indexed official instructions describe account registration and affiliation form; no eligibility approval inferred. Official page retrieved again 2026-12-12; no submission or checkout performed."
       }
     ]
   },
@@ -215,7 +215,7 @@
           "url",
           "cost"
         ],
-        "note": "Directly inspected organizer page advertises Nov 18–19 2027, Guadalajara, early-bird MXN 1300 and ticket link; checkout inventory not checked."
+        "note": "Directly inspected organizer page advertises Nov 18–19 2027, Guadalajara, early-bird MXN 1300 and ticket link; checkout inventory not checked. Official page retrieved again 2026-12-12; no submission or checkout performed."
       }
     ]
   },
@@ -240,7 +240,7 @@
           "url",
           "eligibility"
         ],
-        "note": "Organizer invites communities to contact them about participating; acceptance and deadline unspecified."
+        "note": "Organizer invites communities to contact them about participating; acceptance and deadline unspecified. Official page retrieved again 2026-12-12; no submission or checkout performed."
       }
     ]
   },
@@ -266,7 +266,7 @@
           "eligibility",
           "deadline"
         ],
-        "note": "Directly inspected official open-calls listing identifies program for higher education institutions/research centers, closing March 3 2027; detailed rules and submission eligibility not independently inspected."
+        "note": "Directly inspected official open-calls listing identifies program for higher education institutions/research centers, closing March 3 2027; detailed rules and submission eligibility not independently inspected. Official page retrieved again 2026-12-12; no submission or checkout performed."
       }
     ]
   },
@@ -279,11 +279,11 @@
     "deadline": null,
     "cost": null,
     "eligibility": "Businesses seeking technology development; confirm scope and terms.",
-    "url": "https://www.ciatej.mx/server.php/vinculacion",
+    "url": "https://ciatej.mx/public/index.php/vinculacion",
     "last_reviewed": "2026-12-12",
     "evidence": [
       {
-        "source_id": "s-op-ciatej-vinculacion",
+        "source_id": "s-ciatej-transfer",
         "fields": [
           "title",
           "kind",
@@ -291,7 +291,7 @@
           "url",
           "eligibility"
         ],
-        "note": "Indexed official page describes technology projects and collaboration with productive-sector firms of varying sizes; no specific agreement or funding guaranteed."
+        "note": "Indexed official page describes technology projects and collaboration with productive-sector firms of varying sizes; no specific agreement or funding guaranteed. Recheck 2026-12-12: direct retrieval unavailable; official search index supports route, not form availability."
       }
     ]
   },
@@ -317,7 +317,7 @@
           "eligibility",
           "deadline"
         ],
-        "note": "Direct organizer page states opening November 6 2026, submissions close April 17 2027; proposal link published. Actual form acceptance not tested."
+        "note": "Direct organizer page states opening November 6 2026, submissions close April 17 2027; proposal link published. Actual form acceptance not tested. Official page retrieved again 2026-12-12; no submission or checkout performed."
       }
     ]
   },
@@ -341,7 +341,7 @@
           "availability",
           "url"
         ],
-        "note": "Direct contribution guide invites technical talks and case studies."
+        "note": "Direct contribution guide invites technical talks and case studies. Official page retrieved again 2026-12-12; no submission or checkout performed."
       }
     ]
   },
@@ -365,7 +365,7 @@
           "availability",
           "url"
         ],
-        "note": "Direct contribution guide describes event organization, communications and website support."
+        "note": "Direct contribution guide describes event organization, communications and website support. Official page retrieved again 2026-12-12; no submission or checkout performed."
       }
     ]
   },
@@ -389,7 +389,7 @@
           "availability",
           "url"
         ],
-        "note": "Direct guide invites maintenance of website, tools and automations; no specific task availability verified."
+        "note": "Direct guide invites maintenance of website, tools and automations; no specific task availability verified. Official page retrieved again 2026-12-12; no submission or checkout performed."
       }
     ]
   },
@@ -415,7 +415,7 @@
           "eligibility",
           "cost"
         ],
-        "note": "Direct requirements page describes institutional application, curricular records, fee and unanimous assembly approval."
+        "note": "Direct requirements page describes institutional application, curricular records, fee and unanimous assembly approval. Official page retrieved again 2026-12-12; no submission or checkout performed."
       }
     ]
   },
@@ -440,7 +440,7 @@
           "url",
           "eligibility"
         ],
-        "note": "Direct chapter page describes student membership and invites proposals for regional chapters."
+        "note": "Direct chapter page describes student membership and invites proposals for regional chapters. Official page retrieved again 2026-12-12; no submission or checkout performed."
       }
     ]
   },
@@ -464,7 +464,7 @@
           "availability",
           "url"
         ],
-        "note": "Direct page states platform is being prepared, official call and enrollment calendar forthcoming; March 2027 announced."
+        "note": "Direct page states platform is being prepared, official call and enrollment calendar forthcoming; March 2027 announced. Official page retrieved again 2026-12-12; no submission or checkout performed."
       }
     ]
   },
@@ -488,7 +488,7 @@
           "availability",
           "url"
         ],
-        "note": "Indexed official community page describes sharing projects, questions and collaboration; current acceptance not verified."
+        "note": "Official community page retrieved directly 2026-12-12: Discord is advertised as active, WhatsApp forthcoming; invites knowledge sharing and collaboration. No enrollment attempted."
       }
     ]
   }

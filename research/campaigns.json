@@ -63,12 +63,12 @@
     "id": "C10",
     "name": "Participation and opportunities",
     "acceptance": "Public calls, memberships, workshops, grants and collaboration routes; no outreach without approval",
-    "status": "active"
+    "status": "complete"
   },
   {
     "id": "C11",
     "name": "Quality and refresh",
     "acceptance": "Deduplication, stale records, event lifecycle and coverage audits",
-    "status": "queued"
+    "status": "active"
   }
 ]
