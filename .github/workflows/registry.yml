@@ -22,6 +22,7 @@ jobs:
           node --check web/atlas.mjs
           node --check web/opportunities.mjs
           python3 scripts/check-geography.py
+          python3 scripts/audit.py --as-of 2026-12-12 > /tmp/mexora-audit.json
           node scripts/check-directory.mjs
 
   browser:

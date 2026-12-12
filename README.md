@@ -23,3 +23,6 @@ Run `python3 -m http.server 8000` from the repository root and open <http://loca
 [Mexora on GitHub Pages](https://sguzman.github.io/mexora/)
 
 The owner enabled GitHub Pages; the application uses relative asset paths and requires no backend.
+
+## Maintenance
+See [maintenance guide](docs/MAINTENANCE.md). Run `python3 scripts/audit.py` for a read-only review queue.
