@@ -3547,5 +3547,54 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-12",
     "note": "Indexed institutional admission page describes cloud computing technical training."
+  },
+  {
+    "id": "s-secihti-national-labs-2026",
+    "url": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Official table of national laboratories recognized or undergoing renewal; directory download dated 2026-12-03. Representative institution is not necessarily sole host. Individual recognition, locations and access terms require separate verification."
+  },
+  {
+    "id": "s-cimat-cst-services",
+    "url": "https://www.cimat.mx/cst-servicios-tecnologicos/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Indexed institutional CST description identifies optimization and data science."
+  },
+  {
+    "id": "s-cimat-hpc-services",
+    "url": "https://www.cimat.mx/servicios-tecnologicos/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Indexed official service description lists HPC, specialized training, technology transfer and student placements; direct open inaccessible."
+  },
+  {
+    "id": "s-cimat-applied-linkage",
+    "url": "https://pma.cimat.mx/Vinculacion_PMA",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Indexed academic page identifies CST as transfer unit and projects in industrial mathematics, value chain optimization and data science."
+  },
+  {
+    "id": "s-ciatej-transfer",
+    "url": "https://ciatej.mx/public/index.php/vinculacion",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Indexed official technology transfer page identifies industrial R&D, licensing and entrepreneurship; direct open inaccessible."
+  },
+  {
+    "id": "s-cimat-industrial-workshop-2019",
+    "url": "https://spiacademico2019.eventos.cimat.mx/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Indexed historical workshop page describes industrial projects and student participation; present availability not established."
+  },
+  {
+    "id": "s-cimat-industrial-workshop-2016",
+    "url": "https://spiacademico2016.eventos.cimat.mx/index.html",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Indexed ninth workshop announcement establishes historical recurrence."
   }
 ]
