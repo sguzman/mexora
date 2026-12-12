@@ -182,23 +182,31 @@
   },
   {
     "state": "Sonora",
-    "status": "not_started",
-    "notes": []
+    "status": "reviewed",
+    "notes": [
+      "2026-12-11: bounded initial institutional and community searches. COECYT, SEIIS, GDG Hermosillo and Kutsari projected presence; secondary cities and industry clusters remain gaps."
+    ]
   },
   {
     "state": "Tabasco",
-    "status": "not_started",
-    "notes": []
+    "status": "reviewed",
+    "notes": [
+      "2026-12-11: bounded initial institutional and community searches. CCYTET, SEICYT, REICTI, GDG Villahermosa and congress; overlap between registry and information system unresolved."
+    ]
   },
   {
     "state": "Tamaulipas",
-    "status": "not_started",
-    "notes": []
+    "status": "reviewed",
+    "notes": [
+      "2026-12-11: bounded initial institutional and community searches. COTACYT, incubation and semiconductor project lead; independent clusters and developer chapters not established."
+    ]
   },
   {
     "state": "Tlaxcala",
-    "status": "not_started",
-    "notes": []
+    "status": "reviewed",
+    "notes": [
+      "2026-12-11: bounded initial institutional and community searches. CLUSTEC, student competition and legislative proposal; operating state science council not independently confirmed; existing CLAUZ cross-state remit retained."
+    ]
   },
   {
     "state": "Veracruz",

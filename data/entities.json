@@ -9954,5 +9954,524 @@
         "note": "State online information and evaluation system cataloging research, innovation and technological development."
       }
     ]
+  },
+  {
+    "id": "coecyt-sonora",
+    "name": "Consejo Estatal de Ciencia y Tecnología de Sonora (COECYT)",
+    "kind": "other",
+    "description": "State science council supporting research, innovation and specialist training.",
+    "topics": [
+      "science policy",
+      "innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Sonora",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported city or service territory"
+      }
+    ],
+    "website": "https://coecyt.sonora.gob.mx/contenidos/acerca-de",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-coecyt-sonora",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "State science council supporting research, innovation and specialist training."
+      }
+    ]
+  },
+  {
+    "id": "seiis-sonora",
+    "name": "Sistema Estatal de Innovación e Información de Sonora (SEIIS)",
+    "kind": "public_program",
+    "description": "State innovation information and recognition system; 2025 registration documented.",
+    "topics": [
+      "innovation",
+      "research directory"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Sonora",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported city or service territory"
+      }
+    ],
+    "website": "https://coecyt.sonora.gob.mx/seiis",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-seiis-sonora",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "State innovation information and recognition system; 2025 registration documented."
+      }
+    ]
+  },
+  {
+    "id": "gdg-hermosillo",
+    "name": "GDG Hermosillo",
+    "kind": "community",
+    "description": "Local developer community listed on GDG platform.",
+    "topics": [
+      "software",
+      "developer community"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Sonora",
+        "city": "Hermosillo",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported city or service territory"
+      }
+    ],
+    "website": "https://gdg.community.dev/gdg-hermosillo/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-gdg-hermosillo",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Local developer community listed on GDG platform."
+      }
+    ]
+  },
+  {
+    "id": "kutsari",
+    "name": "Centro Nacional de Diseño de Semiconductores Kutsari",
+    "kind": "research_institution",
+    "description": "National semiconductor design initiative with first centers projected in three states; operational status and individual facilities not established.",
+    "topics": [
+      "semiconductors",
+      "research"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Sonora",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Projected regional presence, not verified operating facility"
+      },
+      {
+        "state": "Puebla",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Projected regional presence, not verified operating facility"
+      },
+      {
+        "state": "Jalisco",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Projected regional presence, not verified operating facility"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-kutsari",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations"
+        ],
+        "note": "National semiconductor design initiative with first centers projected in three states; operational status and individual facilities not established."
+      }
+    ]
+  },
+  {
+    "id": "ccytet",
+    "name": "Consejo de Ciencia y Tecnología del Estado de Tabasco (CCYTET)",
+    "kind": "other",
+    "description": "State council supporting science, innovation and institutional collaboration.",
+    "topics": [
+      "science policy",
+      "innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Tabasco",
+        "city": "Villahermosa",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported city or service territory"
+      }
+    ],
+    "website": "https://ccytet.tabasco.gob.mx/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-ccytet",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "State council supporting science, innovation and institutional collaboration."
+      }
+    ]
+  },
+  {
+    "id": "seicyt-tabasco",
+    "name": "Sistema Estatal de Información Científica y Tecnológica de Tabasco (SEICYT)",
+    "kind": "public_program",
+    "description": "Information system cataloging research capabilities and services.",
+    "topics": [
+      "research directory",
+      "scientific infrastructure"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Tabasco",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported city or service territory"
+      }
+    ],
+    "website": "https://ccytet.tabasco.gob.mx/SEICYTP.html",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-seicyt-tabasco",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Information system cataloging research capabilities and services."
+      }
+    ]
+  },
+  {
+    "id": "reicti-tabasco",
+    "name": "Registro Estatal de Instituciones y Capacidades de Ciencia, Tecnología e Innovación (REICTI)",
+    "kind": "public_program",
+    "description": "Registry presented by state agencies to centralize infrastructure and institutional capabilities; relationship to SEICYT requires clarification.",
+    "topics": [
+      "research directory",
+      "technology transfer"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Tabasco",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported city or service territory"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-reicti-tabasco",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations"
+        ],
+        "note": "Registry presented by state agencies to centralize infrastructure and institutional capabilities; relationship to SEICYT requires clarification."
+      }
+    ]
+  },
+  {
+    "id": "gdg-villahermosa",
+    "name": "GDG Villahermosa",
+    "kind": "community",
+    "description": "Independent local developer group founded in 2014.",
+    "topics": [
+      "software",
+      "developer community"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Tabasco",
+        "city": "Villahermosa",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported city or service territory"
+      }
+    ],
+    "website": "https://gdg.community.dev/gdg-villahermosa/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-gdg-villahermosa",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Independent local developer group founded in 2014."
+      }
+    ]
+  },
+  {
+    "id": "congreso-vinculacion-tabasco-2026",
+    "name": "Congreso de Vinculación 2026",
+    "kind": "event_edition",
+    "description": "Council event program focused on innovation ecosystems and technology transfer; occurrence not independently verified.",
+    "topics": [
+      "technology transfer",
+      "innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Tabasco",
+        "city": "Villahermosa",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported city or service territory"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-congreso-vinculacion-tabasco-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations"
+        ],
+        "note": "Council event program focused on innovation ecosystems and technology transfer; occurrence not independently verified."
+      }
+    ]
+  },
+  {
+    "id": "cotacyt",
+    "name": "Consejo Tamaulipeco de Ciencia y Tecnología (COTACYT)",
+    "kind": "other",
+    "description": "State council supporting technology development, academic-industry collaboration and intellectual property.",
+    "topics": [
+      "science policy",
+      "innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Tamaulipas",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported city or service territory"
+      }
+    ],
+    "website": "https://cotacyt.gob.mx/fomento-a-la-tecnologia-e-innovacion/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cotacyt",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "State council supporting technology development, academic-industry collaboration and intellectual property."
+      }
+    ]
+  },
+  {
+    "id": "cotacyt-incubacion",
+    "name": "Programa de Incubación de Empresas de Base Tecnológica",
+    "kind": "public_program",
+    "description": "Council incubation initiative for technology-based enterprises.",
+    "topics": [
+      "entrepreneurship",
+      "incubation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Tamaulipas",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported city or service territory"
+      }
+    ],
+    "website": "https://cotacyt.gob.mx/incubacion/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cotacyt-incubacion",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Council incubation initiative for technology-based enterprises."
+      }
+    ]
+  },
+  {
+    "id": "clustec-tlaxcala",
+    "name": "Clúster de Tecnología de Información del Estado de Tlaxcala (CLUSTEC)",
+    "kind": "industry_cluster",
+    "description": "Regional technology industry cluster listed by AMITI.",
+    "topics": [
+      "software",
+      "IT"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Tlaxcala",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported city or service territory"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-clustec-tlaxcala",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations"
+        ],
+        "note": "Regional technology industry cluster listed by AMITI."
+      }
+    ]
+  },
+  {
+    "id": "concurso-exploradores-tlaxcala-2026",
+    "name": "Cuarto Concurso Estatal de Jóvenes Exploradores de la Ciencia y Tecnología 2026",
+    "kind": "event_edition",
+    "description": "Reported student science and technology competition featuring robotics and AI projects.",
+    "topics": [
+      "robotics",
+      "AI",
+      "science education"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Tlaxcala",
+        "city": "Tlaxcala",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported city or service territory"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-concurso-exploradores-tlaxcala-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations"
+        ],
+        "note": "Reported student science and technology competition featuring robotics and AI projects."
+      }
+    ]
   }
 ]

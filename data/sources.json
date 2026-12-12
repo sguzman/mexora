@@ -2700,5 +2700,145 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-11",
     "note": "July 2026 state announcement confirms full institutional name."
+  },
+  {
+    "id": "s-coecyt-sonora",
+    "url": "https://coecyt.sonora.gob.mx/contenidos/acerca-de",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State science council supporting research, innovation and specialist training."
+  },
+  {
+    "id": "s-seiis-sonora",
+    "url": "https://coecyt.sonora.gob.mx/seiis",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State innovation information and recognition system; 2025 registration documented."
+  },
+  {
+    "id": "s-gdg-hermosillo",
+    "url": "https://gdg.community.dev/gdg-hermosillo/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Local developer community listed on GDG platform."
+  },
+  {
+    "id": "s-kutsari",
+    "url": "https://www.gob.mx/presidencia/prensa/287812",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "National semiconductor design initiative with first centers projected in three states; operational status and individual facilities not established."
+  },
+  {
+    "id": "s-ccytet",
+    "url": "https://ccytet.tabasco.gob.mx/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State council supporting science, innovation and institutional collaboration."
+  },
+  {
+    "id": "s-seicyt-tabasco",
+    "url": "https://ccytet.tabasco.gob.mx/SEICYTP.html",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Information system cataloging research capabilities and services."
+  },
+  {
+    "id": "s-reicti-tabasco",
+    "url": "https://tabasco.gob.mx/noticias/presenta-ccytet-registro-estatal-de-instituciones-y-capacidades-de-ciencia-tecnologia-e",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Registry presented by state agencies to centralize infrastructure and institutional capabilities; relationship to SEICYT requires clarification."
+  },
+  {
+    "id": "s-gdg-villahermosa",
+    "url": "https://gdg.community.dev/gdg-villahermosa/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Independent local developer group founded in 2014."
+  },
+  {
+    "id": "s-congreso-vinculacion-tabasco-2026",
+    "url": "https://ccytet.tabasco.gob.mx/vinculacion/congreso-vinculacion.html",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Council event program focused on innovation ecosystems and technology transfer; occurrence not independently verified."
+  },
+  {
+    "id": "s-cotacyt",
+    "url": "https://cotacyt.gob.mx/fomento-a-la-tecnologia-e-innovacion/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State council supporting technology development, academic-industry collaboration and intellectual property."
+  },
+  {
+    "id": "s-cotacyt-incubacion",
+    "url": "https://cotacyt.gob.mx/incubacion/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Council incubation initiative for technology-based enterprises."
+  },
+  {
+    "id": "s-clustec-tlaxcala",
+    "url": "https://amiti.org.mx/quienes-somos/sedes-regionales%EF%BF%BC/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Regional technology industry cluster listed by AMITI."
+  },
+  {
+    "id": "s-concurso-exploradores-tlaxcala-2026",
+    "url": "https://oem.com.mx/elsoldetlaxcala/local/forma-tlaxcala-a-jovenes-en-ciencia-y-tecnologia-para-los-empleos-del-futuro-33504093",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Reported student science and technology competition featuring robotics and AI projects."
+  },
+  {
+    "id": "s-kutsari-sonora-agreement",
+    "url": "https://www.sonora.gob.mx/gobierno/acciones/gobernador/gobernador-durazo-posiciona-a-sonora-a-la-vanguardia-en-desarrollo-de-semiconductores-con-centro-kutsari",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State reports framework agreement involving Universidad de Sonora, InnovaBienestar and SECIHTI."
+  },
+  {
+    "id": "s-sonora-semiconductor-training",
+    "url": "https://www.sonora.gob.mx/gobierno/acciones/gobernador/gobernador-durazo-impulsa-profesionalizacion-academica-para-el-centro-de-diseno-de-semiconductores-con-respaldo-de-presidenta-sheinbaum",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Regional academic training and cleanroom collaboration leads."
+  },
+  {
+    "id": "s-tabasco-congreso-idi",
+    "url": "https://ccytet.tabasco.gob.mx/vinculacion/ConvocatoriaIDI.html",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "2026 innovation recognition call within Congreso de Vinculación."
+  },
+  {
+    "id": "s-cotacyt-semiconductor-project",
+    "url": "https://cotacyt.gob.mx/2026/06/cotacyt-impulsa-proyecto-estrategico-para-posicionar-a-tamaulipas-como-hub-de-innovacion-e-inversion-en-semiconductores/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "June 2026 report names El Colegio de Tamaulipas strategic semiconductor project."
+  },
+  {
+    "id": "s-clustec-csoftmty-agreement",
+    "url": "https://circulotne.com/csoftmty-firma-convenio-con-cluster-ti-de-tlaxcala-revista-tne.html",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Reports June 25 2024 signed collaboration agreement; current validity unknown."
+  },
+  {
+    "id": "s-clustec-2025",
+    "url": "https://abctlax.com/tlaxcala-es-pilar-en-el-desarrollo-de-software-con-crecimiento-sostenido-clustec/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Independent reporting corroborates cluster identity and historical operations."
+  },
+  {
+    "id": "s-tlaxcala-law-proposal-2026",
+    "url": "https://congresodetlaxcala.gob.mx/presenta-hector-ortiz-iniciativa-expedir-la-ley-humanidades-ciencias-tecnologias-e-innovacion-del-estado/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "February 2026 proposed new legal framework referred to committees; enactment not established."
   }
 ]

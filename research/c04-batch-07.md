@@ -1,0 +1,17 @@
+# C04 batch 07 — 2026-12-11
+
+- Consejo Estatal de Ciencia y Tecnología de Sonora (COECYT) — State science council supporting research, innovation and specialist training. [Source](https://coecyt.sonora.gob.mx/contenidos/acerca-de).
+- Sistema Estatal de Innovación e Información de Sonora (SEIIS) — State innovation information and recognition system; 2025 registration documented. [Source](https://coecyt.sonora.gob.mx/seiis).
+- GDG Hermosillo — Local developer community listed on GDG platform. [Source](https://gdg.community.dev/gdg-hermosillo/).
+- Centro Nacional de Diseño de Semiconductores Kutsari — National semiconductor design initiative with first centers projected in three states; operational status and individual facilities not established. [Source](https://www.gob.mx/presidencia/prensa/287812).
+- Consejo de Ciencia y Tecnología del Estado de Tabasco (CCYTET) — State council supporting science, innovation and institutional collaboration. [Source](https://ccytet.tabasco.gob.mx/).
+- Sistema Estatal de Información Científica y Tecnológica de Tabasco (SEICYT) — Information system cataloging research capabilities and services. [Source](https://ccytet.tabasco.gob.mx/SEICYTP.html).
+- Registro Estatal de Instituciones y Capacidades de Ciencia, Tecnología e Innovación (REICTI) — Registry presented by state agencies to centralize infrastructure and institutional capabilities; relationship to SEICYT requires clarification. [Source](https://tabasco.gob.mx/noticias/presenta-ccytet-registro-estatal-de-instituciones-y-capacidades-de-ciencia-tecnologia-e).
+- GDG Villahermosa — Independent local developer group founded in 2014. [Source](https://gdg.community.dev/gdg-villahermosa/).
+- Congreso de Vinculación 2026 — Council event program focused on innovation ecosystems and technology transfer; occurrence not independently verified. [Source](https://ccytet.tabasco.gob.mx/vinculacion/congreso-vinculacion.html).
+- Consejo Tamaulipeco de Ciencia y Tecnología (COTACYT) — State council supporting technology development, academic-industry collaboration and intellectual property. [Source](https://cotacyt.gob.mx/fomento-a-la-tecnologia-e-innovacion/).
+- Programa de Incubación de Empresas de Base Tecnológica — Council incubation initiative for technology-based enterprises. [Source](https://cotacyt.gob.mx/incubacion/).
+- Clúster de Tecnología de Información del Estado de Tlaxcala (CLUSTEC) — Regional technology industry cluster listed by AMITI. [Source](https://amiti.org.mx/quienes-somos/sedes-regionales%EF%BF%BC/).
+- Cuarto Concurso Estatal de Jóvenes Exploradores de la Ciencia y Tecnología 2026 — Reported student science and technology competition featuring robotics and AI projects. [Source](https://oem.com.mx/elsoldetlaxcala/local/forma-tlaxcala-a-jovenes-en-ciencia-y-tecnologia-para-los-empleos-del-futuro-33504093).
+
+Initial surveys completed for Sonora, Tabasco, Tamaulipas and Tlaxcala. Kutsari locations projected, not verified facilities. SEICYT and REICTI separately named; overlap unresolved. Tlaxcala current state council not confirmed; legislative proposal is not enacted law. Independent cluster and developer searches in Tamaulipas and Tlaxcala yielded limited verified results. Follow-up: COLTAM semiconductor project, Sonora academic training network, Tabasco registry, CLUSTEC agreement. Next: Veracruz, Yucatán, Zacatecas. No personal profiles or coordinates.

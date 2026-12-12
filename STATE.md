@@ -1,5 +1,5 @@
 # Project state — 2026-12-11
 
-C00–C03 complete; C04 active. Batch 06 added 11 entities, 20 sources and 3 relationships. Totals: 252 entities, 386 sources, 169 relationships. 25 of 32 federal entities have bounded initial coverage. Cancún district designated but operations unconfirmed. No coordinates or personal profiles. Standalone Python validator unexecuted; earlier source audit pending C11.
+C00–C03 complete; C04 active. Batch 07 added 13 entities. Totals: 265 entities, 406 sources, 176 relationships. 29 of 32 federal entities have bounded initial coverage. Kutsari projected presence only; Tabasco registry overlap and Tlaxcala science council operations unresolved. No coordinates or personal profiles. Standalone Python validator unexecuted; prior source audit pending C11.
 
-Next: Sonora, Tabasco, Tamaulipas, Tlaxcala. See research/c04-batch-06.md. No frontend/deployment.
+Next: Veracruz, Yucatán, Zacatecas and C04 closeout. See research/c04-batch-07.md. No frontend/deployment.

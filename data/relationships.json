@@ -3040,5 +3040,131 @@
         "note": "Council represented in installation announcement; governance not inferred."
       }
     ]
+  },
+  {
+    "id": "seiis-sonora-associated_with-coecyt-sonora",
+    "from_id": "seiis-sonora",
+    "to_id": "coecyt-sonora",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-seiis-sonora",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Council publishes system."
+      }
+    ]
+  },
+  {
+    "id": "seicyt-tabasco-associated_with-ccytet",
+    "from_id": "seicyt-tabasco",
+    "to_id": "ccytet",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-seicyt-tabasco",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Council operates information page."
+      }
+    ]
+  },
+  {
+    "id": "reicti-tabasco-associated_with-ccytet",
+    "from_id": "reicti-tabasco",
+    "to_id": "ccytet",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-reicti-tabasco",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Council co-presented registry."
+      }
+    ]
+  },
+  {
+    "id": "congreso-vinculacion-tabasco-2026-organized_by-ccytet",
+    "from_id": "congreso-vinculacion-tabasco-2026",
+    "to_id": "ccytet",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-tabasco-congreso-idi",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Council call identifies congress."
+      }
+    ]
+  },
+  {
+    "id": "cotacyt-incubacion-part_of-cotacyt",
+    "from_id": "cotacyt-incubacion",
+    "to_id": "cotacyt",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cotacyt-incubacion",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Council program."
+      }
+    ]
+  },
+  {
+    "id": "clustec-tlaxcala-associated_with-amiti",
+    "from_id": "clustec-tlaxcala",
+    "to_id": "amiti",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-clustec-tlaxcala",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed regional contact in AMITI directory; no membership inference."
+      }
+    ]
+  },
+  {
+    "id": "clustec-tlaxcala-partnered_with-csoftmty",
+    "from_id": "clustec-tlaxcala",
+    "to_id": "csoftmty",
+    "kind": "partnered_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-clustec-csoftmty-agreement",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Historical signed agreement."
+      }
+    ]
   }
 ]
