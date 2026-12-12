@@ -3225,5 +3225,54 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-12",
     "note": "Hacklab publishes call for contributions to FLISoL Chiapas on April 25."
+  },
+  {
+    "id": "s-python-cdmx-friends",
+    "url": "https://pythoncdmx.org/comunidad/comunidades/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Community-maintained directory names friendly Python and other technical communities; page dated 2025."
+  },
+  {
+    "id": "s-gulag-congreso-2026",
+    "url": "https://www.gulag.org.mx/convocatoria-de-ponentes-congreso-de-software-libre-y-open-source-2026.html",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "June 17 2026 call for talks and workshops; September 25 tentative in Torreón; group describes monthly meetings since 2005."
+  },
+  {
+    "id": "s-gulag-events",
+    "url": "https://www.gulag.org.mx/category/eventos.html",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Organizer archive includes September 20 2024 congress announcement at TecNM La Laguna."
+  },
+  {
+    "id": "s-pycon-latam-2024",
+    "url": "https://2024.pylatam.org/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Organizer archive announces September 19–22 2024 in Mazatlán; explains conference mission."
+  },
+  {
+    "id": "s-pycon-latam-2026",
+    "url": "https://www.pylatam.org/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "International series continues in Costa Rica in 2026; not a Mexican edition."
+  },
+  {
+    "id": "s-gnome-ccoss-2026",
+    "url": "https://events.gnome.org/event/409/overview",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Joint organizer program November 12–14 2026, Mérida and online; describes CCOSS history and contribution workshops."
+  },
+  {
+    "id": "s-ieee-gnome-ccoss-2026",
+    "url": "https://r9.ieee.org/mxc/events/cumbre-de-contribuidores-de-open-source-software-y-gnome-latam-2026/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "IEEE Council event listing includes open hardware and drone sessions."
   }
 ]
