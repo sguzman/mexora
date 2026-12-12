@@ -16253,7 +16253,7 @@
     "id": "cicese",
     "name": "Centro de Investigación Científica y de Educación Superior de Ensenada, Baja California",
     "kind": "research_institution",
-    "description": "Public research center listed in SECIHTI's institutional directory; detailed external service review pending.",
+    "description": "Public research center whose institutional linkage page describes industrial, government, educational and societal collaboration and knowledge transfer.",
     "topics": [
       "scientific research"
     ],
@@ -16282,6 +16282,13 @@
           "website"
         ],
         "note": "Public research center listed in SECIHTI's institutional directory; detailed external service review pending."
+      },
+      {
+        "source_id": "s-cicese-linkage",
+        "fields": [
+          "description"
+        ],
+        "note": "Indexed institutional page; direct open failed."
       }
     ]
   },
@@ -17338,15 +17345,23 @@
     "id": "lns",
     "name": "Laboratorio Nacional de Supercómputo del Sureste de México",
     "kind": "research_institution",
-    "description": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified.",
+    "description": "Academic and research HPC service physically located at BUAP Ciudad Universitaria. Indexed introduction names BUAP, INAOE and UNACH consortium. Current eligibility, costs and allocations unverified.",
     "topics": [
       "high-performance computing"
     ],
     "scope": "national",
     "status": "unknown",
     "verification": "source_supported",
-    "locations": [],
-    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "locations": [
+      {
+        "state": "Puebla",
+        "city": "Puebla",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://lns.buap.mx/",
     "last_reviewed": "2026-12-12",
     "evidence": [
       {
@@ -17357,6 +17372,22 @@
           "description"
         ],
         "note": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified."
+      },
+      {
+        "source_id": "s-lns-academic-services",
+        "fields": [
+          "description",
+          "website",
+          "locations"
+        ],
+        "note": "Academic and research HPC service physically located at BUAP Ciudad Universitaria. Indexed introduction names BUAP, INAOE and UNACH consortium. Current eligibility, costs and allocations unverified."
+      },
+      {
+        "source_id": "s-lns-consortium",
+        "fields": [
+          "description"
+        ],
+        "note": "Indexed institutional introduction."
       }
     ]
   },
@@ -17364,15 +17395,15 @@
     "id": "lancad",
     "name": "Laboratorio Nacional de Cómputo de Alto Desempeño",
     "kind": "research_institution",
-    "description": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified.",
+    "description": "Multi-institutional HPC collaboration. Processing resources are available through user accounts with CPU-hour allocations; application licenses are not included. Current eligibility and allocation terms require confirmation.",
     "topics": [
       "high-performance computing"
     ],
     "scope": "national",
     "status": "unknown",
-    "verification": "source_supported",
+    "verification": "primary_verified",
     "locations": [],
-    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "website": "https://www.lancad.mx/",
     "last_reviewed": "2026-12-12",
     "evidence": [
       {
@@ -17383,6 +17414,21 @@
           "description"
         ],
         "note": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified."
+      },
+      {
+        "source_id": "s-lancad-processing",
+        "fields": [
+          "description",
+          "website"
+        ],
+        "note": "Multi-institutional HPC collaboration. Processing resources are available through user accounts with CPU-hour allocations; application licenses are not included. Current eligibility and allocation terms require confirmation."
+      },
+      {
+        "source_id": "s-lancad-organization",
+        "fields": [
+          "description"
+        ],
+        "note": "Governance page identifies UNAM, UAM and Cinvestav."
       }
     ]
   },
@@ -17541,6 +17587,142 @@
           "description"
         ],
         "note": "Ninth workshop page establishes earlier edition."
+      }
+    ]
+  },
+  {
+    "id": "unam",
+    "name": "Universidad Nacional Autónoma de México (UNAM)",
+    "kind": "academic_unit",
+    "description": "Constituent institution of LANCAD, identified in its governance directory.",
+    "topics": [
+      "research",
+      "high-performance computing"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://www.unam.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-lancad-organization",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Constituent institution of LANCAD, identified in its governance directory."
+      }
+    ]
+  },
+  {
+    "id": "uam",
+    "name": "Universidad Autónoma Metropolitana (UAM)",
+    "kind": "academic_unit",
+    "description": "Constituent institution of LANCAD, identified in its governance directory.",
+    "topics": [
+      "research",
+      "high-performance computing"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://www.uam.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-lancad-organization",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Constituent institution of LANCAD, identified in its governance directory."
+      }
+    ]
+  },
+  {
+    "id": "unach",
+    "name": "Universidad Autónoma de Chiapas (UNACH)",
+    "kind": "academic_unit",
+    "description": "Named member of LNS consortium in indexed institutional introduction.",
+    "topics": [
+      "research",
+      "high-performance computing"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://www.unach.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-lns-consortium",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Named member of LNS consortium in indexed institutional introduction."
+      }
+    ]
+  },
+  {
+    "id": "cicese-diid",
+    "name": "Dirección de Impulso a la Innovación y el Desarrollo — CICESE",
+    "kind": "other",
+    "description": "Institutional office promoting external collaboration and knowledge transfer; direct service terms not verified.",
+    "topics": [
+      "technology transfer",
+      "industry collaboration"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://www.cicese.edu.mx/cicese2/welcome/vinculacion/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-cicese-linkage",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Institutional office promoting external collaboration and knowledge transfer; direct service terms not verified."
+      }
+    ]
+  },
+  {
+    "id": "ciatej-usam",
+    "name": "Unidad de Servicios Analíticos y Metrológicos (USAM) — CIATEJ",
+    "kind": "other",
+    "description": "Specialized analytical and metrological services for agroindustry described in institutional service catalog.",
+    "topics": [
+      "metrology",
+      "analytical services",
+      "agroindustry"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://www.ciatej.mx/server.php/servicios-industria/usam",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-ciatej-usam",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Specialized analytical and metrological services for agroindustry described in institutional service catalog."
       }
     ]
   }
