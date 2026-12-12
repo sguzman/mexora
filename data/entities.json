@@ -19176,5 +19176,141 @@
         "note": "Named organizer of Deskathon 2026; included solely for event attribution, not as a general company profile."
       }
     ]
+  },
+  {
+    "id": "tecmm",
+    "name": "Instituto Tecnológico José Mario Molina Pasquel y Henríquez (Tecnológico Superior de Jalisco)",
+    "kind": "academic_unit",
+    "description": "Public regional technological university formed by consolidation of previously separate institutes.",
+    "topics": [
+      "engineering",
+      "technical education"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://www.tecmm.edu.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-tsj-about",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Public regional technological university formed by consolidation of previously separate institutes."
+      }
+    ]
+  },
+  {
+    "id": "cunorte",
+    "name": "Centro Universitario del Norte (CUNorte)",
+    "kind": "academic_unit",
+    "description": "UdeG regional university center in Colotlán, documented as host of applied data-analysis hackathon.",
+    "topics": [
+      "technical education",
+      "data analysis"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Colotlán",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://cunorte.udg.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-cunorte-hackathon-excel",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "UdeG regional university center in Colotlán, documented as host of applied data-analysis hackathon."
+      }
+    ]
+  },
+  {
+    "id": "gobierno-colotlan",
+    "name": "Gobierno Municipal de Colotlán",
+    "kind": "other",
+    "description": "Municipal institution documented as providing challenges for CUNorte Excel hackathon; included for event collaboration.",
+    "topics": [
+      "public sector",
+      "data analysis"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Colotlán",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://www.gaceta.udg.mx/innovacion-estudiantil-en-hackathon-de-excel/4/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-cunorte-hackathon-gaceta",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Municipal institution documented as providing challenges for CUNorte Excel hackathon; included for event collaboration."
+      }
+    ]
+  },
+  {
+    "id": "solacyt",
+    "name": "Sociedad Latinoamericana de Ciencia y Tecnología (SOLACYT)",
+    "kind": "other",
+    "description": "Organization offering science competitions, clubs and training in Latin America.",
+    "topics": [
+      "science education",
+      "technical education"
+    ],
+    "scope": "international",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Zapopan",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://solacyt.org/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-solacyt-home",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations"
+        ],
+        "note": "Organization offering science competitions, clubs and training in Latin America."
+      }
+    ]
   }
 ]
