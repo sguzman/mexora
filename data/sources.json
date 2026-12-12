@@ -3274,5 +3274,54 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-12",
     "note": "IEEE Council event listing includes open hardware and drone sessions."
+  },
+  {
+    "id": "s-comrob-2026",
+    "url": "https://mecatronica.ibero.mx/comrob2026/en/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Official retrospective thanks attendees, documents October 26–28 program, organizers and 2027 venue call."
+  },
+  {
+    "id": "s-tmr-2026-history",
+    "url": "https://femexrobotica.org/tmr2026/index.php/tmr-2026/historia/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Federation history identifies UTBIS collaboration and April 16–18 dates."
+  },
+  {
+    "id": "s-tmr-2027",
+    "url": "https://femexrobotica.org/tmr2027/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Federation identifies annual series since 2008 and announces March 2027 in Zacatecas; exact dates pending."
+  },
+  {
+    "id": "s-mexcir-2026",
+    "url": "https://femexrobotica.org/mexcir2026/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Organizer program announces June 17–19 in Zacatecas, co-organized by FMR and COZCyT; identifies winter school initiative."
+  },
+  {
+    "id": "s-fmr-event-history",
+    "url": "https://femexrobotica.org/fmr/eventos/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Federation event archive lists first MEXCIR June 25–27 2025 in Mexico City and historical regional tournaments."
+  },
+  {
+    "id": "s-ropec-2026",
+    "url": "https://2026.ropec.org/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Conference site identifies four organizing institutions and 28th edition."
+  },
+  {
+    "id": "s-ropec-2026-ieee",
+    "url": "https://enotice.vtools.ieee.org/public/202998",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "IEEE call announces November 9–11 2026 at Centro Cultural Universitario, Morelia."
   }
 ]
