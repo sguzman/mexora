@@ -18495,5 +18495,515 @@
         "note": "Promotes innovation culture, knowledge networks, funding strategies and business development."
       }
     ]
+  },
+  {
+    "id": "parque-orion",
+    "name": "Parque Tecnológico Orión",
+    "kind": "technology_park",
+    "description": "Tec de Monterrey regional entrepreneurship infrastructure supporting technology companies and startup development.",
+    "topics": [
+      "innovation",
+      "entrepreneurship"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Chihuahua",
+        "city": "Chihuahua",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://tec.mx/es/emprendimiento/impacto-regional/chihuahua",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-parque-orion-institutional",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "Tec de Monterrey regional entrepreneurship infrastructure supporting technology companies and startup development."
+      }
+    ]
+  },
+  {
+    "id": "parque-tecnia",
+    "name": "Parque Tecnológico y de Innovación tecniA",
+    "kind": "technology_park",
+    "description": "University technology park operating incubation and acceleration programs for technology projects.",
+    "topics": [
+      "innovation",
+      "entrepreneurship"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Yucatán",
+        "city": "Mérida",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://merida.anahuac.mx/aceleracion",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-parque-tecnia-institutional",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "University technology park operating incubation and acceleration programs for technology projects."
+      }
+    ]
+  },
+  {
+    "id": "anahuac-ahub-aceleradora",
+    "name": "A-Hub Aceleradora Anáhuac Mayab",
+    "kind": "accelerator",
+    "description": "University accelerator advertises mentoring, industry networks and workshops for technology startups.",
+    "topics": [
+      "innovation",
+      "entrepreneurship"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Yucatán",
+        "city": "Mérida",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://merida.anahuac.mx/ahub/aceleradora",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-anahuac-ahub-aceleradora-institutional",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "University accelerator advertises mentoring, industry networks and workshops for technology startups."
+      }
+    ]
+  },
+  {
+    "id": "plai-conectar",
+    "name": "PLAi Conectar",
+    "kind": "public_program",
+    "description": "Public discovery portal for Jalisco innovation institutions and opportunities, including incubators, communities and research centers.",
+    "topics": [
+      "innovation",
+      "entrepreneurship"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://conectar.plai.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-plai-conectar",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "Public discovery portal for Jalisco innovation institutions and opportunities, including incubators, communities and research centers."
+      }
+    ]
+  },
+  {
+    "id": "idea-gto-incubadoras",
+    "name": "Directorio de Incubadoras IDEA GTO",
+    "kind": "public_program",
+    "description": "State institutional directory listing incubators and sector specializations; individual service availability not established.",
+    "topics": [
+      "innovation",
+      "entrepreneurship"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Guanajuato",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://innovacion.guanajuato.gob.mx/incubadoras/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-idea-gto-incubadoras-institutional",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "State institutional directory listing incubators and sector specializations; individual service availability not established."
+      }
+    ]
+  },
+  {
+    "id": "parque-cien",
+    "name": "Parque Tecnológico CIEN",
+    "kind": "technology_park",
+    "description": "Listed in Guanajuato institutional incubator directory, including industry 4.0, biotechnology and IT specializations.",
+    "topics": [
+      "innovation",
+      "entrepreneurship"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Guanajuato",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://innovacion.guanajuato.gob.mx/incubadoras/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-idea-gto-incubadoras-institutional",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "Listed in Guanajuato institutional incubator directory, including industry 4.0, biotechnology and IT specializations."
+      }
+    ]
+  },
+  {
+    "id": "ug-innova-tecnoparque",
+    "name": "Incubadora UG INNOVA TECNOPARQUE",
+    "kind": "incubator",
+    "description": "Listed by IDEA GTO with multiple technology and industry sectors.",
+    "topics": [
+      "innovation",
+      "entrepreneurship"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Guanajuato",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://innovacion.guanajuato.gob.mx/incubadoras/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-idea-gto-incubadoras-institutional",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "Listed by IDEA GTO with multiple technology and industry sectors."
+      }
+    ]
+  },
+  {
+    "id": "la-salle-emprende",
+    "name": "La Salle Emprende",
+    "kind": "incubator",
+    "description": "Listed by IDEA GTO with IT and other sector specializations.",
+    "topics": [
+      "innovation",
+      "entrepreneurship"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Guanajuato",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://innovacion.guanajuato.gob.mx/incubadoras/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-idea-gto-incubadoras-institutional",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "Listed by IDEA GTO with IT and other sector specializations."
+      }
+    ]
+  },
+  {
+    "id": "incubadora-tec-purisima",
+    "name": "Centro de Incubación de Negocios del Tec de Purísima del Rincón",
+    "kind": "incubator",
+    "description": "State directory identifies incubation in biotechnology, industry 4.0, IT and other sectors.",
+    "topics": [
+      "innovation",
+      "entrepreneurship"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Guanajuato",
+        "city": "Purísima del Rincón",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://innovacion.guanajuato.gob.mx/incubadoras/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-idea-gto-incubadoras-institutional",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "State directory identifies incubation in biotechnology, industry 4.0, IT and other sectors."
+      }
+    ]
+  },
+  {
+    "id": "parque-innovacion-lasalle",
+    "name": "Parque de Innovación De La Salle Bajío",
+    "kind": "technology_park",
+    "description": "Institutional website documents historical entrepreneurship programming and collaboration with Startup México; current intake unverified.",
+    "topics": [
+      "innovation",
+      "entrepreneurship"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Guanajuato",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://www.parquedeinnovacion.org.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-parque-innovacion-lasalle-institutional",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "Institutional website documents historical entrepreneurship programming and collaboration with Startup México; current intake unverified."
+      }
+    ]
+  },
+  {
+    "id": "impulsora-innovacion-mexico",
+    "name": "Impulsora de Innovación México",
+    "kind": "public_program",
+    "description": "Federal program website describes stage-dependent venture investment for eligible projects; no guarantee of funding or current intake inferred.",
+    "topics": [
+      "innovation",
+      "entrepreneurship"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://www.impulsorainnovacion.gob.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-impulsora-innovacion-mexico-institutional",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "Federal program website describes stage-dependent venture investment for eligible projects; no guarantee of funding or current intake inferred."
+      }
+    ]
+  },
+  {
+    "id": "concaem",
+    "name": "Consejo de Cámaras y Asociaciones Empresariales del Estado de México (CONCAEM)",
+    "kind": "coalition",
+    "description": "Business coalition identified by its entrepreneurship initiative.",
+    "topics": [
+      "innovation",
+      "entrepreneurship"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Estado de México",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://concaem.mx/emprende",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-concaem-institutional",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "Business coalition identified by its entrepreneurship initiative."
+      }
+    ]
+  },
+  {
+    "id": "concaem-emprende",
+    "name": "Ecosistema Emprende CONCAEM",
+    "kind": "public_program",
+    "description": "Initiative linking entrepreneurs, universities, investors, accelerators and government.",
+    "topics": [
+      "innovation",
+      "entrepreneurship"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Estado de México",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://concaem.mx/emprende",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-concaem-institutional",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "Initiative linking entrepreneurs, universities, investors, accelerators and government."
+      }
+    ]
+  },
+  {
+    "id": "concaem-impulsa-2027",
+    "name": "IMPULSA 2027",
+    "kind": "accelerator",
+    "description": "Organizer advertises acceleration and mentoring program with call opening December 7 2026; current application status and eligibility not independently verified.",
+    "topics": [
+      "innovation",
+      "entrepreneurship"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Estado de México",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": "https://concaem.mx/emprende",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-concaem-institutional",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "locations",
+          "website"
+        ],
+        "note": "Organizer advertises acceleration and mentoring program with call opening December 7 2026; current application status and eligibility not independently verified."
+      }
+    ]
   }
 ]
