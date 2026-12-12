@@ -3897,5 +3897,33 @@
     "kind": "primary_institutional_site",
     "accessed_on": "2026-12-12",
     "note": "ANFEI reports participation at a 2026 UMAI assembly; indexed text."
+  },
+  {
+    "id": "s-jalisco-innovation-decree-2026",
+    "url": "https://apiperiodico.jalisco.gob.mx/api/newspaper/getAsset?q=newspaper%2F26067%2F1794434071-2026-11-11-III.pdf",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-12",
+    "note": "Official gazette November 11 2026 section III p.16 directly inspected as image: transitory articles repeal 2022 and 2024 instruments, dissolve old council, mandate successor council installation call within 60 working days and transfer records. Installation not verified."
+  },
+  {
+    "id": "s-jug-kug-j4g-oct2026",
+    "url": "https://www.meetup.com/gdljug/events/316890154/",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-12",
+    "note": "Organizer event page directly inspected: October 22 2026 joint meetup planned by JUG, KUG and J4G; past event listing does not independently prove occurrence."
+  },
+  {
+    "id": "s-sicyt-jtha-talent-2023",
+    "url": "https://sicyt.jalisco.gob.mx/prensa/noticias/fortalece-la-sicyt-el-desarrollo-de-talento-a-tra",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-12",
+    "note": "August 24 2023 ministry announcement describes talent initiatives under Jalisco Tech Hub Act."
+  },
+  {
+    "id": "s-kutsari-jalisco-agreement-2025",
+    "url": "https://kutsari.innovabienestar.mx/firma-de-convenio-de-innovabienestar-de-mexico-con-el-gobierno-del-estado-de-jalisco/",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-12",
+    "note": "Directly inspected official project report dated August 18 2025: InnovaBienestar and state government signed framework agreement for implementation; does not prove operational facility."
   }
 ]

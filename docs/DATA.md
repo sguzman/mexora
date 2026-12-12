@@ -33,3 +33,5 @@ Use the directed endpoints as recorded. `has_listed_contact` means the source id
 ### Event role interpretation
 
 `listed_event_ally` is a roster claim, not demonstrated promotion; `historically_organized_by` is dated evidence only; `announced_by` identifies the publisher of a call or invitation, not necessarily the organizer; `presented_by` is the stated presenter; `event_collaborator` is bounded event cooperation with event as source endpoint; `call_organized_by` applies only to the documented call; `initiated_by` identifies program initiation; `administered_by` describes reported administration; `listed_tenant_at` is a tenant listing. `located_at` and `held_at` do not imply institutional hosting. Retain scope and date qualifiers. See research/c07-event-role-audit.json.
+
+`historical_implementation_by` records dated implementation participation; `superseded_by` denotes replacement of policy instruments, not cessation of every associated project; `governance_body_designated` records legal designation without proof of installation.

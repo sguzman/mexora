@@ -261,7 +261,7 @@
       }
     ],
     "website": null,
-    "last_reviewed": "2026-12-11",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-kug-gdl",
@@ -274,6 +274,13 @@
           "locations"
         ],
         "note": "Archived social repost identifies KUG_GDL; direct group channel not verified."
+      },
+      {
+        "source_id": "s-jug-kug-j4g-oct2026",
+        "fields": [
+          "description"
+        ],
+        "note": "Joint meetup announcement identifies KUG as collaborator."
       }
     ]
   },
@@ -2119,13 +2126,13 @@
     "id": "jalisco-tech-hub-act",
     "name": "Jalisco Tech Hub Act",
     "kind": "public_program",
-    "description": "State industrial and technology development policy supporting the technology ecosystem.",
+    "description": "Historical state industrial and technology development policy; governing instruments repealed November 11 2026. Individual legacy initiatives may continue.",
     "topics": [
       "semiconductors",
       "technology policy"
     ],
     "scope": "regional",
-    "status": "unknown",
+    "status": "defunct",
     "verification": "source_supported",
     "locations": [
       {
@@ -2137,7 +2144,7 @@
       }
     ],
     "website": null,
-    "last_reviewed": "2026-12-11",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-jalisco-tech-hub-act",
@@ -2150,6 +2157,14 @@
           "locations"
         ],
         "note": "CEPAL study identifies policy launched in 2022; secondary institutional source."
+      },
+      {
+        "source_id": "s-jalisco-innovation-decree-2026",
+        "fields": [
+          "description",
+          "status"
+        ],
+        "note": "Transitory articles second and third repeal original policy instruments; this status refers to the former policy framework, not every associated program."
       }
     ]
   },
@@ -10183,7 +10198,7 @@
       }
     ],
     "website": null,
-    "last_reviewed": "2026-12-11",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-kutsari",
@@ -10195,6 +10210,14 @@
           "locations"
         ],
         "note": "National semiconductor design initiative with first centers projected in three states; operational status and individual facilities not established."
+      },
+      {
+        "source_id": "s-kutsari-jalisco-agreement-2025",
+        "fields": [
+          "description",
+          "locations"
+        ],
+        "note": "2025 agreement establishes implementation basis in Jalisco, not operational facility."
       }
     ]
   },
@@ -19310,6 +19333,113 @@
           "locations"
         ],
         "note": "Organization offering science competitions, clubs and training in Latin America."
+      }
+    ]
+  },
+  {
+    "id": "jalisco-innovation-high-tech-policy",
+    "name": "Política Pública de Innovación y Alta Tecnología del Estado de Jalisco",
+    "kind": "public_program",
+    "description": "Successor policy framework under the decree published November 11 2026; implementation progress not established.",
+    "topics": [
+      "technology policy",
+      "innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-jalisco-innovation-decree-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "status"
+        ],
+        "note": "Decree transitional provisions establish successor framework and transfer of records; implementation unknown."
+      }
+    ]
+  },
+  {
+    "id": "jalisco-innovation-high-tech-council",
+    "name": "Consejo de la Política Pública de Innovación y Alta Tecnología del Estado de Jalisco",
+    "kind": "other",
+    "description": "Successor policy council established by decree; installation not yet verified.",
+    "topics": [
+      "technology policy",
+      "innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-jalisco-innovation-decree-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope",
+          "locations",
+          "status"
+        ],
+        "note": "Transitory provisions mandate call for installation within 60 working days; installation not established."
+      }
+    ]
+  },
+  {
+    "id": "innovabienestar-mexico",
+    "name": "InnovaBienestar de México (IBdMX)",
+    "kind": "research_institution",
+    "description": "Public center sectorized to Secihti, coordinating the Kutsari project and signing implementation agreements.",
+    "topics": [
+      "semiconductors",
+      "technology transfer"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://www.innovabienestar.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-kutsari-jalisco-agreement-2025",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "scope"
+        ],
+        "note": "Official project report identifies public center and coordination role."
       }
     ]
   }

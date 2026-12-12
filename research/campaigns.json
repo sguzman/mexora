@@ -45,13 +45,13 @@
     "id": "C07",
     "name": "Relationships",
     "acceptance": "Evidence-backed membership, chapter, organizing, venue, sponsor and partnership edges",
-    "status": "active"
+    "status": "complete"
   },
   {
     "id": "C08",
     "name": "Directory and analysis",
     "acceptance": "Searchable profiles, filters, coverage dashboard, sector and regional summaries, exports",
-    "status": "queued"
+    "status": "active"
   },
   {
     "id": "C09",

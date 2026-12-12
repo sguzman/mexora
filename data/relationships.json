@@ -7225,5 +7225,113 @@
         "note": "Institutional event page publishes hackathon; organizer exclusivity and funding not established."
       }
     ]
+  },
+  {
+    "id": "kug-gdl-jug-gdl-oct2026",
+    "from_id": "kug-gdl",
+    "to_id": "jug-gdl",
+    "kind": "event_collaboration",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-jug-kug-j4g-oct2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Joint October 22 2026 meetup announcement only."
+      }
+    ]
+  },
+  {
+    "id": "kug-gdl-j4guanatos-oct2026",
+    "from_id": "kug-gdl",
+    "to_id": "j4guanatos",
+    "kind": "event_collaboration",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-jug-kug-j4g-oct2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Joint October 22 2026 meetup announcement only."
+      }
+    ]
+  },
+  {
+    "id": "jtha-sicyt-historical-implementation",
+    "from_id": "jalisco-tech-hub-act",
+    "to_id": "sicyt-jalisco",
+    "kind": "historical_implementation_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-sicyt-jtha-talent-2023",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "2023 talent initiatives implemented under former policy; no exclusive governance claim."
+      }
+    ]
+  },
+  {
+    "id": "jtha-successor-policy",
+    "from_id": "jalisco-tech-hub-act",
+    "to_id": "jalisco-innovation-high-tech-policy",
+    "kind": "superseded_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-jalisco-innovation-decree-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Old instruments repealed and successor framework established; not a claim every program ceased."
+      }
+    ]
+  },
+  {
+    "id": "innovation-policy-successor-council",
+    "from_id": "jalisco-innovation-high-tech-policy",
+    "to_id": "jalisco-innovation-high-tech-council",
+    "kind": "governance_body_designated",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-jalisco-innovation-decree-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Council designated by decree; actual installation unverified."
+      }
+    ]
+  },
+  {
+    "id": "kutsari-coordinated-by-innovabienestar",
+    "from_id": "kutsari",
+    "to_id": "innovabienestar-mexico",
+    "kind": "coordinated_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-kutsari-jalisco-agreement-2025",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official report identifies project coordination and framework agreement."
+      }
+    ]
   }
 ]
