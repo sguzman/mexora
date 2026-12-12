@@ -1,0 +1,2139 @@
+{
+  "date": "2026-12-12",
+  "basis": "Stored notes only; no original source pages reopened. Retained relationships are not freshly verified.",
+  "reviewed": 124,
+  "reclassified": 51,
+  "counts": {
+    "supported_promotion_of": 11,
+    "listed_event_ally": 29,
+    "event_collaboration": 7,
+    "hosted_at": 1,
+    "historically_organized_by": 2,
+    "organized_by": 43,
+    "located_at": 2,
+    "administered_by": 1,
+    "listed_tenant_at": 1,
+    "announced_by": 9,
+    "coordinated_by": 1,
+    "hosted_by": 3,
+    "promotes": 3,
+    "held_at": 2,
+    "event_collaborator": 1,
+    "presented_by": 2,
+    "supports": 1,
+    "endorses": 2,
+    "call_organized_by": 1,
+    "initiated_by": 1,
+    "sponsors": 1
+  },
+  "changes": [
+    {
+      "id": "linuxeros-zapopan-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "supported_promotion_of",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed among communities supporting promotion of the 2026 event; not evidence of sponsorship or formal membership."
+        }
+      ]
+    },
+    {
+      "id": "hacker-garage-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "supported_promotion_of",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed among communities supporting promotion of the 2026 event; not evidence of sponsorship or formal membership."
+        }
+      ]
+    },
+    {
+      "id": "gdg-guadalajara-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "supported_promotion_of",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed among communities supporting promotion of the 2026 event; not evidence of sponsorship or formal membership."
+        }
+      ]
+    },
+    {
+      "id": "kcd-mexico-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "supported_promotion_of",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed among communities supporting promotion of the 2026 event; not evidence of sponsorship or formal membership."
+        }
+      ]
+    },
+    {
+      "id": "aws-ug-colima-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "listed_event_ally",
+      "rationale": "Roster listing alone does not demonstrate promotional action.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed allied community; no sponsorship or formal membership inferred."
+        }
+      ]
+    },
+    {
+      "id": "aws-sbg-univa-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "listed_event_ally",
+      "rationale": "Roster listing alone does not demonstrate promotional action.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed allied community; no sponsorship or formal membership inferred."
+        }
+      ]
+    },
+    {
+      "id": "aws-sbg-unam-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "listed_event_ally",
+      "rationale": "Roster listing alone does not demonstrate promotional action.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed allied community; no sponsorship or formal membership inferred."
+        }
+      ]
+    },
+    {
+      "id": "aws-ug-mariachi-builders-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "listed_event_ally",
+      "rationale": "Roster listing alone does not demonstrate promotional action.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed allied community; no sponsorship or formal membership inferred."
+        }
+      ]
+    },
+    {
+      "id": "cloud-native-cdmx-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "listed_event_ally",
+      "rationale": "Roster listing alone does not demonstrate promotional action.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed allied community; no sponsorship or formal membership inferred."
+        }
+      ]
+    },
+    {
+      "id": "gdg-tijuana-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "listed_event_ally",
+      "rationale": "Roster listing alone does not demonstrate promotional action.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed allied community; no sponsorship or formal membership inferred."
+        }
+      ]
+    },
+    {
+      "id": "embedded-geeks-guadalajara-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "listed_event_ally",
+      "rationale": "Roster listing alone does not demonstrate promotional action.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed allied community; no sponsorship or formal membership inferred."
+        }
+      ]
+    },
+    {
+      "id": "mobile-developer-community-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "listed_event_ally",
+      "rationale": "Roster listing alone does not demonstrate promotional action.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed allied community; no sponsorship or formal membership inferred."
+        }
+      ]
+    },
+    {
+      "id": "mdc-collaborated-with-gdg-gdl-2026",
+      "previous_kind": "event_collaboration",
+      "new_kind": "event_collaboration",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-mdc-gdg-coding",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Event-specific coding session collaboration; not a standing partnership."
+        }
+      ]
+    },
+    {
+      "id": "0xc-tech-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "supported_promotion_of",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed among allied communities supporting promotion; no sponsorship inferred."
+        }
+      ]
+    },
+    {
+      "id": "calzada-code-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "supported_promotion_of",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed among allied communities supporting promotion; no sponsorship inferred."
+        }
+      ]
+    },
+    {
+      "id": "chidas-tech-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "supported_promotion_of",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed among allied communities supporting promotion; no sponsorship inferred."
+        }
+      ]
+    },
+    {
+      "id": "code-miu-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "supported_promotion_of",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed among allied communities supporting promotion; no sponsorship inferred."
+        }
+      ]
+    },
+    {
+      "id": "codificadas-mx-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "supported_promotion_of",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed among allied communities supporting promotion; no sponsorship inferred."
+        }
+      ]
+    },
+    {
+      "id": "es-blockchain-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "supported_promotion_of",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed among allied communities supporting promotion; no sponsorship inferred."
+        }
+      ]
+    },
+    {
+      "id": "gluch-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "supported_promotion_of",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed among allied communities supporting promotion; no sponsorship inferred."
+        }
+      ]
+    },
+    {
+      "id": "chidas-tech-cloud-native-cdmx-posada-404",
+      "previous_kind": "event_collaboration",
+      "new_kind": "event_collaboration",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-chidas-tech",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Jointly announced December 17 event with FinOps Foundation Mexico; event-specific planned collaboration, not standing partnership or completed event."
+        }
+      ]
+    },
+    {
+      "id": "guayaba-devs-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "listed_event_ally",
+      "rationale": "Roster listing alone does not demonstrate promotional action.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed allied participant; no sponsorship or formal membership inferred."
+        }
+      ]
+    },
+    {
+      "id": "hackast-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "listed_event_ally",
+      "rationale": "Roster listing alone does not demonstrate promotional action.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed allied participant; no sponsorship or formal membership inferred."
+        }
+      ]
+    },
+    {
+      "id": "ketherlabs-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "listed_event_ally",
+      "rationale": "Roster listing alone does not demonstrate promotional action.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed allied participant; no sponsorship or formal membership inferred."
+        }
+      ]
+    },
+    {
+      "id": "mexai-community-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "listed_event_ally",
+      "rationale": "Roster listing alone does not demonstrate promotional action.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed allied participant; no sponsorship or formal membership inferred."
+        }
+      ]
+    },
+    {
+      "id": "movaira-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "listed_event_ally",
+      "rationale": "Roster listing alone does not demonstrate promotional action.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed allied participant; no sponsorship or formal membership inferred."
+        }
+      ]
+    },
+    {
+      "id": "n8n-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "listed_event_ally",
+      "rationale": "Roster listing alone does not demonstrate promotional action.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed allied participant; no sponsorship or formal membership inferred."
+        }
+      ]
+    },
+    {
+      "id": "nexis-oaxaca-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "listed_event_ally",
+      "rationale": "Roster listing alone does not demonstrate promotional action.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed allied participant; no sponsorship or formal membership inferred."
+        }
+      ]
+    },
+    {
+      "id": "oaxaca-ciberseguro-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "listed_event_ally",
+      "rationale": "Roster listing alone does not demonstrate promotional action.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed allied participant; no sponsorship or formal membership inferred."
+        }
+      ]
+    },
+    {
+      "id": "mexai-meets-hackergarage",
+      "previous_kind": "hosted_at",
+      "new_kind": "hosted_at",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-mexai-community",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Organizer profile describes recurring meetings at HackerGarage; not exclusive venue."
+        }
+      ]
+    },
+    {
+      "id": "open-source-upiita-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "listed_event_ally",
+      "rationale": "Roster listing alone does not demonstrate promotional action.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed allied participant; no sponsorship or formal membership inferred."
+        }
+      ]
+    },
+    {
+      "id": "playas-on-tech-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "listed_event_ally",
+      "rationale": "Roster listing alone does not demonstrate promotional action.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed allied participant; no sponsorship or formal membership inferred."
+        }
+      ]
+    },
+    {
+      "id": "pleblab-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "listed_event_ally",
+      "rationale": "Roster listing alone does not demonstrate promotional action.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed allied participant; no sponsorship or formal membership inferred."
+        }
+      ]
+    },
+    {
+      "id": "proyecto-ada-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "listed_event_ally",
+      "rationale": "Roster listing alone does not demonstrate promotional action.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed allied participant; no sponsorship or formal membership inferred."
+        }
+      ]
+    },
+    {
+      "id": "pytalavera-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "listed_event_ally",
+      "rationale": "Roster listing alone does not demonstrate promotional action.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed allied participant; no sponsorship or formal membership inferred."
+        }
+      ]
+    },
+    {
+      "id": "python-cdmx-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "listed_event_ally",
+      "rationale": "Roster listing alone does not demonstrate promotional action.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed allied participant; no sponsorship or formal membership inferred."
+        }
+      ]
+    },
+    {
+      "id": "rainbow-tech-mx-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "listed_event_ally",
+      "rationale": "Roster listing alone does not demonstrate promotional action.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed allied participant; no sponsorship or formal membership inferred."
+        }
+      ]
+    },
+    {
+      "id": "sudo-fciencias-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "listed_event_ally",
+      "rationale": "Roster listing alone does not demonstrate promotional action.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed allied participant; no sponsorship or formal membership inferred."
+        }
+      ]
+    },
+    {
+      "id": "playas-guayaba-anniversary",
+      "previous_kind": "event_collaboration",
+      "new_kind": "event_collaboration",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-guayaba-playas",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Seventh anniversary event alliance only."
+        }
+      ]
+    },
+    {
+      "id": "playas-proyecto-ada-anniversary",
+      "previous_kind": "event_collaboration",
+      "new_kind": "event_collaboration",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-proyecto-ada",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Seventh anniversary event alliance only."
+        }
+      ]
+    },
+    {
+      "id": "tech-quiero-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "listed_event_ally",
+      "rationale": "Roster listing alone does not demonstrate promotional action.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Allied roster; not evidence of sponsorship."
+        }
+      ]
+    },
+    {
+      "id": "technolatinas-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "listed_event_ally",
+      "rationale": "Roster listing alone does not demonstrate promotional action.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Allied roster; not evidence of sponsorship."
+        }
+      ]
+    },
+    {
+      "id": "tocino-code-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "listed_event_ally",
+      "rationale": "Roster listing alone does not demonstrate promotional action.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Allied roster; not evidence of sponsorship."
+        }
+      ]
+    },
+    {
+      "id": "web-dev-talks-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "listed_event_ally",
+      "rationale": "Roster listing alone does not demonstrate promotional action.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Allied roster; not evidence of sponsorship."
+        }
+      ]
+    },
+    {
+      "id": "wosec-mexico-promotes-posadev-2026",
+      "previous_kind": "supported_promotion_of",
+      "new_kind": "listed_event_ally",
+      "rationale": "Roster listing alone does not demonstrate promotional action.",
+      "evidence": [
+        {
+          "source_id": "s-posadev-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Allied roster; not evidence of sponsorship."
+        }
+      ]
+    },
+    {
+      "id": "posadev-historical-organizer",
+      "previous_kind": "organized_by",
+      "new_kind": "historically_organized_by",
+      "rationale": "2018 only",
+      "evidence": [
+        {
+          "source_id": "s-gdl-devcomms",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Documented in 2018 only; not proof of current governance."
+        }
+      ]
+    },
+    {
+      "id": "j4g-jug-joint-meetup",
+      "previous_kind": "event_collaboration",
+      "new_kind": "event_collaboration",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-j4guanatos",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Joint meetup July 2025; event-specific."
+        }
+      ]
+    },
+    {
+      "id": "ciat-organized-by-canieti-occidente",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-ciat-organizer",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Official conference organizer."
+        }
+      ]
+    },
+    {
+      "id": "jaltec-hosted-at-mind-mexico",
+      "previous_kind": "hosted_at",
+      "new_kind": "located_at",
+      "rationale": "Office location",
+      "evidence": [
+        {
+          "source_id": "s-jaltec-contact",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Office listed in MIND building; relationship describes location, not ownership."
+        }
+      ]
+    },
+    {
+      "id": "ceditej-hosted-at-mind-mexico",
+      "previous_kind": "hosted_at",
+      "new_kind": "located_at",
+      "rationale": "Office location",
+      "evidence": [
+        {
+          "source_id": "s-ceditej",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "CEDITEJ lists office in MIND building."
+        }
+      ]
+    },
+    {
+      "id": "innovatio-jalisco-organized-by-jaltec",
+      "previous_kind": "organized_by",
+      "new_kind": "historically_organized_by",
+      "rationale": "2018 only",
+      "evidence": [
+        {
+          "source_id": "s-innovatio-ciatej",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Historical 2018 meeting organized by JALTEC."
+        }
+      ]
+    },
+    {
+      "id": "jaltec-galardon-organized-by-jaltec",
+      "previous_kind": "organized_by",
+      "new_kind": "administered_by",
+      "rationale": "Award administration",
+      "evidence": [
+        {
+          "source_id": "s-jaltec-galardon",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Award administered through JALTEC."
+        }
+      ]
+    },
+    {
+      "id": "agencia-industrias-creativas-hosted-at-ciudad-creativa-digital",
+      "previous_kind": "hosted_at",
+      "new_kind": "listed_tenant_at",
+      "rationale": "Tenant listing",
+      "evidence": [
+        {
+          "source_id": "s-ciudad-creativa-digital",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "District website lists agency as tenant; no ownership inference."
+        }
+      ]
+    },
+    {
+      "id": "hackatecnm-ciudad-guzman-organized-by-tecnm-ciudad-guzman",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-hackatecnm-ciudad-guzman",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Campus documents local competition."
+        }
+      ]
+    },
+    {
+      "id": "cuvalles-hackathon-2026-organized-by-cuvalles",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-cuvalles-hackathon-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Campus report."
+        }
+      ]
+    },
+    {
+      "id": "cuvalles-foro-ciencia-organized-by-cuvalles",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-cuvalles-foro-ciencia",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Campus call."
+        }
+      ]
+    },
+    {
+      "id": "ciapem-partnered-with-centro-mexico-digital",
+      "previous_kind": "event_collaboration",
+      "new_kind": "event_collaboration",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-ciapem-events",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Joint accessibility seminar, event-specific."
+        }
+      ]
+    },
+    {
+      "id": "foro-semiconductores-mx-us-associated-with-canieti",
+      "previous_kind": "event_collaboration",
+      "new_kind": "event_collaboration",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-semiconductor-forum-arizona",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "CANIETI listed among joint organizers of Arizona forum; not exclusive organizer of every edition."
+        }
+      ]
+    },
+    {
+      "id": "foro-proveeduria-automotriz-organized-by-claugto",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-foro-proveeduria-automotriz",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Organizer report of ninth edition."
+        }
+      ]
+    },
+    {
+      "id": "foro-estudios-guerrero-organized-by-cocytieg",
+      "previous_kind": "organized_by",
+      "new_kind": "announced_by",
+      "rationale": "Edition announcement only",
+      "evidence": [
+        {
+          "source_id": "s-foro-estudios-guerrero",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Government announces 30th edition through council."
+        }
+      ]
+    },
+    {
+      "id": "saberes-emprendimiento-morelos-organized-by-ccytem",
+      "previous_kind": "organized_by",
+      "new_kind": "announced_by",
+      "rationale": "Session announcement only",
+      "evidence": [
+        {
+          "source_id": "s-saberes-emprendimiento-morelos",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Government announces session through council."
+        }
+      ]
+    },
+    {
+      "id": "congreso-vinculacion-tabasco-2026-organized-by-ccytet",
+      "previous_kind": "organized_by",
+      "new_kind": "announced_by",
+      "rationale": "Call identifies congress but does not explicitly establish organizer",
+      "evidence": [
+        {
+          "source_id": "s-tabasco-congreso-idi",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Council call identifies congress."
+        }
+      ]
+    },
+    {
+      "id": "congreso-ciencia-zacatecas-2026-organized-by-cozcyt",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-congreso-ciencia-zacatecas-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Government reports council organized event."
+        }
+      ]
+    },
+    {
+      "id": "encuentro-quantum-2026-organized-by-cozcyt",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-encuentro-quantum-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Government reports council organized event."
+        }
+      ]
+    },
+    {
+      "id": "micai-organized-by-smia-ai",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-micai",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Annual organizer."
+        }
+      ]
+    },
+    {
+      "id": "micai-2026-organized-by-smia-ai",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-micai-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Joint organizer."
+        }
+      ]
+    },
+    {
+      "id": "congreso-aniei-organized-by-aniei",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-congreso-aniei",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Association congress."
+        }
+      ]
+    },
+    {
+      "id": "devfest-guadalajara-2026-organized-by-gdg-guadalajara",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-devfest-guadalajara-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Local chapter organizer."
+        }
+      ]
+    },
+    {
+      "id": "devfest-campeche-2026-organized-by-gdg-campeche",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-devfest-campeche-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Local chapter organizer."
+        }
+      ]
+    },
+    {
+      "id": "gran-premio-mexico-organized-by-icpc-mexico",
+      "previous_kind": "organized_by",
+      "new_kind": "coordinated_by",
+      "rationale": "National coordination",
+      "evidence": [
+        {
+          "source_id": "s-icpc-gpmx-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "National coordination."
+        }
+      ]
+    },
+    {
+      "id": "aniei-programacion-2026-organized-by-aniei",
+      "previous_kind": "organized_by",
+      "new_kind": "announced_by",
+      "rationale": "Call issuer",
+      "evidence": [
+        {
+          "source_id": "s-aniei-2026-programming",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Call issued by ANIEI."
+        }
+      ]
+    },
+    {
+      "id": "icpc-masters-mexico-2026-organized-by-icpc-mexico",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-icpc-mexico-contests",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Directory organizer."
+        }
+      ]
+    },
+    {
+      "id": "codefem-2026-organized-by-icpc-mexico",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-icpc-mexico-contests",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Directory organizer."
+        }
+      ]
+    },
+    {
+      "id": "code-rush-puebla-2026-organized-by-club-algoritmia-puebla",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-icpc-mexico-contests",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Directory organizer."
+        }
+      ]
+    },
+    {
+      "id": "devfest-cancun-2026-organized-by-gdg-cancun",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-gdg-cancun-devfest-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Chapter organizer."
+        }
+      ]
+    },
+    {
+      "id": "devfest-tepic-2026-organized-by-gdg-tepic",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-devfest-tepic-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Chapter organizer."
+        }
+      ]
+    },
+    {
+      "id": "flisol-acayucan-2026-organized-by-itsa-acayucan",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-flisol-acayucan-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Academic institution organizing local FLISoL with its computing academy."
+        }
+      ]
+    },
+    {
+      "id": "flisol-tecamac-2026-hosted-by-ut-tecamac",
+      "previous_kind": "hosted_by",
+      "new_kind": "hosted_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-flisol-tecamac-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "University hosting FLISoL activities."
+        }
+      ]
+    },
+    {
+      "id": "simposio-software-libre-mixteca-2026-organized-by-universidad-tecnologica-mixteca",
+      "previous_kind": "organized_by",
+      "new_kind": "announced_by",
+      "rationale": "Program publisher",
+      "evidence": [
+        {
+          "source_id": "s-utm-simposio-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "University publishing the program for its free-software symposium."
+        }
+      ]
+    },
+    {
+      "id": "flisol-lapaz-bcs-2026-organized-by-uabcs-dasc",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-flisol-lapaz-bcs-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Local program identifies organizer or organizing institutional unit."
+        }
+      ]
+    },
+    {
+      "id": "flisol-el-rule-2026-organized-by-cdmx-infraestructura-cultural-tecnologica",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-flisol-el-rule-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Local program identifies organizer or organizing institutional unit."
+        }
+      ]
+    },
+    {
+      "id": "flisol-unam-2026-organized-by-lidsol",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-flisol-unam-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Local program identifies organizer or organizing institutional unit."
+        }
+      ]
+    },
+    {
+      "id": "flisol-tesoem-2026-organized-by-tesoem",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-flisol-tesoem-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Local program identifies organizer or organizing institutional unit."
+        }
+      ]
+    },
+    {
+      "id": "flisol-toluca-2026-organized-by-tecnm-toluca",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-flisol-toluca-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Local program identifies organizer or organizing institutional unit."
+        }
+      ]
+    },
+    {
+      "id": "flisol-ecatepec-2026-organized-by-ehekatl",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-flisol-ecatepec-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Local program identifies organizer or organizing institutional unit."
+        }
+      ]
+    },
+    {
+      "id": "flisol-boca-del-rio-2026-organized-by-uv-fiee",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-flisol-boca-del-rio-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Local program identifies organizer or organizing institutional unit."
+        }
+      ]
+    },
+    {
+      "id": "flisol-chalco-2026-organized-by-tescha",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-flisol-chalco-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Local program identifies organizer or organizing institutional unit."
+        }
+      ]
+    },
+    {
+      "id": "flisol-linuxcabal-2026-organized-by-linuxcabal",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-flisol-linuxcabal-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Local program identifies organizer or organizing institutional unit."
+        }
+      ]
+    },
+    {
+      "id": "flisol-tizayuca-2026-organized-by-uaeh-esti",
+      "previous_kind": "organized_by",
+      "new_kind": "announced_by",
+      "rationale": "Program supports announcement, not explicit organizer",
+      "evidence": [
+        {
+          "source_id": "s-flisol-tizayuca-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Program includes computer vision, IoT and open-source tools. Heading ends April 28 but prose ends April 27; end date withheld."
+        }
+      ]
+    },
+    {
+      "id": "flisol-patzcuaro-2026-organized-by-itspa",
+      "previous_kind": "organized_by",
+      "new_kind": "announced_by",
+      "rationale": "Institutional invitation, not explicit organizer",
+      "evidence": [
+        {
+          "source_id": "s-flisol-patzcuaro-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Institutional invitation lists Linux web servers, Godot, virtualization and programming workshops."
+        }
+      ]
+    },
+    {
+      "id": "flisol-san-andres-tuxtla-2026-organized-by-itssat",
+      "previous_kind": "organized_by",
+      "new_kind": "announced_by",
+      "rationale": "Program and faculty references, not explicit organizer",
+      "evidence": [
+        {
+          "source_id": "s-flisol-san-andres-tuxtla-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Program lists its LabSol coordinator and informatics faculty, with security, Godot and LaTeX workshops."
+        }
+      ]
+    },
+    {
+      "id": "flisol-xalapa-2026-hosted-by-uv-fei",
+      "previous_kind": "hosted_by",
+      "new_kind": "hosted_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-flisol-xalapa-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Student-organized invitation lists free software installation and CTF; April 17 is explicitly dated for the CTF within the festival."
+        }
+      ]
+    },
+    {
+      "id": "cybersivxs-promotes-flisol-san-cristobal-2026",
+      "previous_kind": "promotes",
+      "new_kind": "promotes",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-cybersivxs-flisol-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Publishes call for contributions; sole organizer not established."
+        }
+      ]
+    },
+    {
+      "id": "gulag-congreso-2024-organized-by-gulag",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-gulag-events",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "GULAG issued the announcement."
+        }
+      ]
+    },
+    {
+      "id": "gulag-congreso-2026-organized-by-gulag",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-gulag-congreso-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "GULAG issued the announcement."
+        }
+      ]
+    },
+    {
+      "id": "gnome-ccoss-2026-held-at-universidad-anahuac-mayab",
+      "previous_kind": "held_at",
+      "new_kind": "held_at",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-gnome-ccoss-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Organizer names university venue."
+        }
+      ]
+    },
+    {
+      "id": "ieee-mexico-council-promotes-gnome-ccoss-2026",
+      "previous_kind": "promotes",
+      "new_kind": "promotes",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-ieee-gnome-ccoss-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Council published event listing; sponsorship not inferred."
+        }
+      ]
+    },
+    {
+      "id": "comrob-2026-organized-by-amrob",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-comrob-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed organizer."
+        }
+      ]
+    },
+    {
+      "id": "comrob-2026-organized-by-ibero-cdmx",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-comrob-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed organizer."
+        }
+      ]
+    },
+    {
+      "id": "comrob-organized-by-amrob",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-comrob-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Annual congress of AMRob."
+        }
+      ]
+    },
+    {
+      "id": "tmr-organized-by-fmr",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-tmr-2027",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Federation identifies itself as annual organizer."
+        }
+      ]
+    },
+    {
+      "id": "tmr-2026-organized-by-fmr",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-tmr-2026-history",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Organizer and collaborating institution named."
+        }
+      ]
+    },
+    {
+      "id": "tmr-2026-organized-by-utbis-puebla",
+      "previous_kind": "organized_by",
+      "new_kind": "event_collaborator",
+      "rationale": "Federation identifies collaboration, not co-organization",
+      "evidence": [
+        {
+          "source_id": "s-tmr-2026-history",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Organizer and collaborating institution named."
+        }
+      ]
+    },
+    {
+      "id": "mexcir-2026-organized-by-fmr",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-mexcir-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Organizer explicitly names both institutions."
+        }
+      ]
+    },
+    {
+      "id": "mexcir-2026-organized-by-cozcyt",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-mexcir-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Organizer explicitly names both institutions."
+        }
+      ]
+    },
+    {
+      "id": "fmr-winter-school-organized-by-fmr",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-mexcir-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Federation identifies school among its initiatives."
+        }
+      ]
+    },
+    {
+      "id": "ropec-2026-organized-by-umsnh",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-ropec-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Conference site names institution as organizer."
+        }
+      ]
+    },
+    {
+      "id": "ropec-2026-organized-by-tecnm-morelia",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-ropec-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Conference site names institution as organizer."
+        }
+      ]
+    },
+    {
+      "id": "ropec-2026-organized-by-ieee-centro-occidente-section",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-ropec-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Conference site names section as organizer."
+        }
+      ]
+    },
+    {
+      "id": "smta-guadalajara-expo-organized-by-smta",
+      "previous_kind": "organized_by",
+      "new_kind": "presented_by",
+      "rationale": "Presenter explicitly named",
+      "evidence": [
+        {
+          "source_id": "s-smta-gdl-expo-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Official site names SMTA presenter."
+        }
+      ]
+    },
+    {
+      "id": "smta-guadalajara-foro-estudiantil-2026-organized-by-smta-guadalajara",
+      "previous_kind": "organized_by",
+      "new_kind": "presented_by",
+      "rationale": "Chapter presents forum",
+      "evidence": [
+        {
+          "source_id": "s-smta-gdl-student-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Chapter presents forum."
+        }
+      ]
+    },
+    {
+      "id": "sea-inaoe-organized-by-inaoe",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-sea-inaoe-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "INAOE electronics coordination organizes seminar."
+        }
+      ]
+    },
+    {
+      "id": "ieee-puebla-section-supports-sea-inaoe-2026",
+      "previous_kind": "supports",
+      "new_kind": "supports",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-sea-inaoe-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Named supporting IEEE section."
+        }
+      ]
+    },
+    {
+      "id": "fmr-endorses-ieee-sice-sii-2026",
+      "previous_kind": "endorses",
+      "new_kind": "endorses",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-sii-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Explicitly listed among endorsers."
+        }
+      ]
+    },
+    {
+      "id": "coqhcyt-endorses-ieee-sice-sii-2026",
+      "previous_kind": "endorses",
+      "new_kind": "endorses",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-sii-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Explicitly listed among endorsers."
+        }
+      ]
+    },
+    {
+      "id": "ieee-eds-cinvestav-seminar-cycle-organized-by-ieee-eds-cinvestav-zacatenco",
+      "previous_kind": "organized_by",
+      "new_kind": "announced_by",
+      "rationale": "Invitation issuer",
+      "evidence": [
+        {
+          "source_id": "s-ieee-eds-cinvestav-seminars",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Chapter issues invitation."
+        }
+      ]
+    },
+    {
+      "id": "cimav-semiconductor-forum-2026-organized-by-cimav",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-cimav-forum-2026-recap",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Institution reports organizing event."
+        }
+      ]
+    },
+    {
+      "id": "creativa-gdl-organized-by-guadalajara-emprendimiento",
+      "previous_kind": "organized_by",
+      "new_kind": "call_organized_by",
+      "rationale": "2026 call only",
+      "evidence": [
+        {
+          "source_id": "s-plai-creativa-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listing explicitly identifies organizer of 2026 call; not a claim about every historical edition."
+        }
+      ]
+    },
+    {
+      "id": "circuito-14-organized-by-sedeco-jalisco",
+      "previous_kind": "organized_by",
+      "new_kind": "initiated_by",
+      "rationale": "Indexed announcement identifies initiator",
+      "evidence": [
+        {
+          "source_id": "s-circuito-14",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Indexed state announcement identifies SEDECO as initiating Circuito 14; direct page yielded no readable lines."
+        }
+      ]
+    },
+    {
+      "id": "deskathon-2026-hosted-by-uniat",
+      "previous_kind": "hosted_by",
+      "new_kind": "hosted_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-deskathon-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "University announcement explicitly identifies itself as host."
+        }
+      ]
+    },
+    {
+      "id": "uniat-sponsors-deskathon-2026",
+      "previous_kind": "sponsors",
+      "new_kind": "sponsors",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-deskathon-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "University announcement explicitly names itself as sponsor; contribution amount unspecified."
+        }
+      ]
+    },
+    {
+      "id": "deskathon-2026-organized-by-deska",
+      "previous_kind": "organized_by",
+      "new_kind": "organized_by",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-deskathon-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "University announcement explicitly names Deska organizer."
+        }
+      ]
+    },
+    {
+      "id": "cunorte-hackathon-excel-hosted-by-cunorte",
+      "previous_kind": "hosted_by",
+      "new_kind": "held_at",
+      "rationale": "Event location, not necessarily host",
+      "evidence": [
+        {
+          "source_id": "s-cunorte-hackathon-excel",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Report identifies event at CUNorte; does not establish sole organizer."
+        }
+      ]
+    },
+    {
+      "id": "solacyt-promotes-hackathon-jalisco-internacional",
+      "previous_kind": "promotes",
+      "new_kind": "promotes",
+      "rationale": "Stored evidence supports role as recorded, subject to its time and scope qualifiers.",
+      "evidence": [
+        {
+          "source_id": "s-solacyt-hackathon-page",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Institutional event page publishes hackathon; organizer exclusivity and funding not established."
+        }
+      ]
+    }
+  ]
+}

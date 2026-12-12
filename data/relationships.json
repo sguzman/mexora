@@ -75,8 +75,8 @@
     "id": "aws-ug-colima-promotes-posadev-2026",
     "from_id": "aws-ug-colima",
     "to_id": "event-posadev-2026",
-    "kind": "supported_promotion_of",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_event_ally",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-posadev-2026",
@@ -93,8 +93,8 @@
     "id": "aws-sbg-univa-promotes-posadev-2026",
     "from_id": "aws-sbg-univa",
     "to_id": "event-posadev-2026",
-    "kind": "supported_promotion_of",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_event_ally",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-posadev-2026",
@@ -111,8 +111,8 @@
     "id": "aws-sbg-unam-promotes-posadev-2026",
     "from_id": "aws-sbg-unam",
     "to_id": "event-posadev-2026",
-    "kind": "supported_promotion_of",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_event_ally",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-posadev-2026",
@@ -129,8 +129,8 @@
     "id": "aws-ug-mariachi-builders-promotes-posadev-2026",
     "from_id": "aws-ug-mariachi-builders",
     "to_id": "event-posadev-2026",
-    "kind": "supported_promotion_of",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_event_ally",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-posadev-2026",
@@ -147,8 +147,8 @@
     "id": "cloud-native-cdmx-promotes-posadev-2026",
     "from_id": "cloud-native-cdmx",
     "to_id": "event-posadev-2026",
-    "kind": "supported_promotion_of",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_event_ally",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-posadev-2026",
@@ -165,8 +165,8 @@
     "id": "gdg-tijuana-promotes-posadev-2026",
     "from_id": "gdg-tijuana",
     "to_id": "event-posadev-2026",
-    "kind": "supported_promotion_of",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_event_ally",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-posadev-2026",
@@ -183,8 +183,8 @@
     "id": "embedded-geeks-guadalajara-promotes-posadev-2026",
     "from_id": "embedded-geeks-guadalajara",
     "to_id": "event-posadev-2026",
-    "kind": "supported_promotion_of",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_event_ally",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-posadev-2026",
@@ -201,8 +201,8 @@
     "id": "mobile-developer-community-promotes-posadev-2026",
     "from_id": "mobile-developer-community",
     "to_id": "event-posadev-2026",
-    "kind": "supported_promotion_of",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_event_ally",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-posadev-2026",
@@ -381,8 +381,8 @@
     "id": "guayaba-devs-promotes-posadev-2026",
     "from_id": "guayaba-devs",
     "to_id": "event-posadev-2026",
-    "kind": "supported_promotion_of",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_event_ally",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-posadev-2026",
@@ -399,8 +399,8 @@
     "id": "hackast-promotes-posadev-2026",
     "from_id": "hackast",
     "to_id": "event-posadev-2026",
-    "kind": "supported_promotion_of",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_event_ally",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-posadev-2026",
@@ -417,8 +417,8 @@
     "id": "ketherlabs-promotes-posadev-2026",
     "from_id": "ketherlabs",
     "to_id": "event-posadev-2026",
-    "kind": "supported_promotion_of",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_event_ally",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-posadev-2026",
@@ -435,8 +435,8 @@
     "id": "mexai-community-promotes-posadev-2026",
     "from_id": "mexai-community",
     "to_id": "event-posadev-2026",
-    "kind": "supported_promotion_of",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_event_ally",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-posadev-2026",
@@ -453,8 +453,8 @@
     "id": "movaira-promotes-posadev-2026",
     "from_id": "movaira",
     "to_id": "event-posadev-2026",
-    "kind": "supported_promotion_of",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_event_ally",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-posadev-2026",
@@ -471,8 +471,8 @@
     "id": "n8n-promotes-posadev-2026",
     "from_id": "n8n",
     "to_id": "event-posadev-2026",
-    "kind": "supported_promotion_of",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_event_ally",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-posadev-2026",
@@ -489,8 +489,8 @@
     "id": "nexis-oaxaca-promotes-posadev-2026",
     "from_id": "nexis-oaxaca",
     "to_id": "event-posadev-2026",
-    "kind": "supported_promotion_of",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_event_ally",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-posadev-2026",
@@ -507,8 +507,8 @@
     "id": "oaxaca-ciberseguro-promotes-posadev-2026",
     "from_id": "oaxaca-ciberseguro",
     "to_id": "event-posadev-2026",
-    "kind": "supported_promotion_of",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_event_ally",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-posadev-2026",
@@ -579,8 +579,8 @@
     "id": "open-source-upiita-promotes-posadev-2026",
     "from_id": "open-source-upiita",
     "to_id": "event-posadev-2026",
-    "kind": "supported_promotion_of",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_event_ally",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-posadev-2026",
@@ -597,8 +597,8 @@
     "id": "playas-on-tech-promotes-posadev-2026",
     "from_id": "playas-on-tech",
     "to_id": "event-posadev-2026",
-    "kind": "supported_promotion_of",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_event_ally",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-posadev-2026",
@@ -615,8 +615,8 @@
     "id": "pleblab-promotes-posadev-2026",
     "from_id": "pleblab",
     "to_id": "event-posadev-2026",
-    "kind": "supported_promotion_of",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_event_ally",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-posadev-2026",
@@ -633,8 +633,8 @@
     "id": "proyecto-ada-promotes-posadev-2026",
     "from_id": "proyecto-ada",
     "to_id": "event-posadev-2026",
-    "kind": "supported_promotion_of",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_event_ally",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-posadev-2026",
@@ -651,8 +651,8 @@
     "id": "pytalavera-promotes-posadev-2026",
     "from_id": "pytalavera",
     "to_id": "event-posadev-2026",
-    "kind": "supported_promotion_of",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_event_ally",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-posadev-2026",
@@ -669,8 +669,8 @@
     "id": "python-cdmx-promotes-posadev-2026",
     "from_id": "python-cdmx",
     "to_id": "event-posadev-2026",
-    "kind": "supported_promotion_of",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_event_ally",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-posadev-2026",
@@ -687,8 +687,8 @@
     "id": "rainbow-tech-mx-promotes-posadev-2026",
     "from_id": "rainbow-tech-mx",
     "to_id": "event-posadev-2026",
-    "kind": "supported_promotion_of",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_event_ally",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-posadev-2026",
@@ -705,8 +705,8 @@
     "id": "sudo-fciencias-promotes-posadev-2026",
     "from_id": "sudo-fciencias",
     "to_id": "event-posadev-2026",
-    "kind": "supported_promotion_of",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_event_ally",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-posadev-2026",
@@ -813,8 +813,8 @@
     "id": "tech-quiero-promotes-posadev-2026",
     "from_id": "tech-quiero",
     "to_id": "event-posadev-2026",
-    "kind": "supported_promotion_of",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_event_ally",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-posadev-2026",
@@ -831,8 +831,8 @@
     "id": "technolatinas-promotes-posadev-2026",
     "from_id": "technolatinas",
     "to_id": "event-posadev-2026",
-    "kind": "supported_promotion_of",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_event_ally",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-posadev-2026",
@@ -849,8 +849,8 @@
     "id": "tocino-code-promotes-posadev-2026",
     "from_id": "tocino-code",
     "to_id": "event-posadev-2026",
-    "kind": "supported_promotion_of",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_event_ally",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-posadev-2026",
@@ -867,8 +867,8 @@
     "id": "web-dev-talks-promotes-posadev-2026",
     "from_id": "web-dev-talks",
     "to_id": "event-posadev-2026",
-    "kind": "supported_promotion_of",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_event_ally",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-posadev-2026",
@@ -885,8 +885,8 @@
     "id": "wosec-mexico-promotes-posadev-2026",
     "from_id": "wosec-mexico",
     "to_id": "event-posadev-2026",
-    "kind": "supported_promotion_of",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_event_ally",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-posadev-2026",
@@ -921,8 +921,8 @@
     "id": "posadev-historical-organizer",
     "from_id": "posadev",
     "to_id": "gdl-devcomms",
-    "kind": "organized_by",
-    "last_reviewed": "2026-12-11",
+    "kind": "historically_organized_by",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-gdl-devcomms",
@@ -1371,8 +1371,8 @@
     "id": "jaltec-hosted-at-mind-mexico",
     "from_id": "jaltec",
     "to_id": "mind-mexico",
-    "kind": "hosted_at",
-    "last_reviewed": "2026-12-11",
+    "kind": "located_at",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-jaltec-contact",
@@ -1389,8 +1389,8 @@
     "id": "ceditej-hosted-at-mind-mexico",
     "from_id": "ceditej",
     "to_id": "mind-mexico",
-    "kind": "hosted_at",
-    "last_reviewed": "2026-12-11",
+    "kind": "located_at",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-ceditej",
@@ -1443,8 +1443,8 @@
     "id": "innovatio-jalisco-organized-by-jaltec",
     "from_id": "innovatio-jalisco",
     "to_id": "jaltec",
-    "kind": "organized_by",
-    "last_reviewed": "2026-12-11",
+    "kind": "historically_organized_by",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-innovatio-ciatej",
@@ -1569,8 +1569,8 @@
     "id": "jaltec-galardon-organized-by-jaltec",
     "from_id": "jaltec-galardon",
     "to_id": "jaltec",
-    "kind": "organized_by",
-    "last_reviewed": "2026-12-11",
+    "kind": "administered_by",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-jaltec-galardon",
@@ -1641,8 +1641,8 @@
     "id": "agencia-industrias-creativas-hosted-at-ciudad-creativa-digital",
     "from_id": "agencia-industrias-creativas",
     "to_id": "ciudad-creativa-digital",
-    "kind": "hosted_at",
-    "last_reviewed": "2026-12-11",
+    "kind": "listed_tenant_at",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-ciudad-creativa-digital",
@@ -2856,8 +2856,8 @@
     "id": "foro-estudios-guerrero-organized-by-cocytieg",
     "from_id": "foro-estudios-guerrero",
     "to_id": "cocytieg",
-    "kind": "organized_by",
-    "last_reviewed": "2026-12-11",
+    "kind": "announced_by",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-foro-estudios-guerrero",
@@ -2946,8 +2946,8 @@
     "id": "saberes-emprendimiento-morelos-organized-by-ccytem",
     "from_id": "saberes-emprendimiento-morelos",
     "to_id": "ccytem",
-    "kind": "organized_by",
-    "last_reviewed": "2026-12-11",
+    "kind": "announced_by",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-saberes-emprendimiento-morelos",
@@ -3144,8 +3144,8 @@
     "id": "congreso-vinculacion-tabasco-2026-organized-by-ccytet",
     "from_id": "congreso-vinculacion-tabasco-2026",
     "to_id": "ccytet",
-    "kind": "organized_by",
-    "last_reviewed": "2026-12-11",
+    "kind": "announced_by",
+    "last_reviewed": "2026-12-12",
     "evidence": [
       {
         "source_id": "s-tabasco-congreso-idi",
@@ -3540,7 +3540,7 @@
     "id": "gran-premio-mexico-organized-by-icpc-mexico",
     "from_id": "gran-premio-mexico",
     "to_id": "icpc-mexico",
-    "kind": "organized_by",
+    "kind": "coordinated_by",
     "last_reviewed": "2026-12-12",
     "evidence": [
       {
@@ -3594,7 +3594,7 @@
     "id": "aniei-programacion-2026-organized-by-aniei",
     "from_id": "aniei-programacion-2026",
     "to_id": "aniei",
-    "kind": "organized_by",
+    "kind": "announced_by",
     "last_reviewed": "2026-12-12",
     "evidence": [
       {
@@ -4134,7 +4134,7 @@
     "id": "simposio-software-libre-mixteca-2026-organized-by-universidad-tecnologica-mixteca",
     "from_id": "simposio-software-libre-mixteca-2026",
     "to_id": "universidad-tecnologica-mixteca",
-    "kind": "organized_by",
+    "kind": "announced_by",
     "last_reviewed": "2026-12-12",
     "evidence": [
       {
@@ -4494,7 +4494,7 @@
     "id": "flisol-tizayuca-2026-organized-by-uaeh-esti",
     "from_id": "flisol-tizayuca-2026",
     "to_id": "uaeh-esti",
-    "kind": "organized_by",
+    "kind": "announced_by",
     "last_reviewed": "2026-12-12",
     "evidence": [
       {
@@ -4530,7 +4530,7 @@
     "id": "flisol-patzcuaro-2026-organized-by-itspa",
     "from_id": "flisol-patzcuaro-2026",
     "to_id": "itspa",
-    "kind": "organized_by",
+    "kind": "announced_by",
     "last_reviewed": "2026-12-12",
     "evidence": [
       {
@@ -4566,7 +4566,7 @@
     "id": "flisol-san-andres-tuxtla-2026-organized-by-itssat",
     "from_id": "flisol-san-andres-tuxtla-2026",
     "to_id": "itssat",
-    "kind": "organized_by",
+    "kind": "announced_by",
     "last_reviewed": "2026-12-12",
     "evidence": [
       {
@@ -5196,7 +5196,7 @@
     "id": "tmr-2026-organized-by-utbis-puebla",
     "from_id": "tmr-2026",
     "to_id": "utbis-puebla",
-    "kind": "organized_by",
+    "kind": "event_collaborator",
     "last_reviewed": "2026-12-12",
     "evidence": [
       {
@@ -5430,7 +5430,7 @@
     "id": "smta-guadalajara-expo-organized-by-smta",
     "from_id": "smta-guadalajara-expo",
     "to_id": "smta",
-    "kind": "organized_by",
+    "kind": "presented_by",
     "last_reviewed": "2026-12-12",
     "evidence": [
       {
@@ -5484,7 +5484,7 @@
     "id": "smta-guadalajara-foro-estudiantil-2026-organized-by-smta-guadalajara",
     "from_id": "smta-guadalajara-foro-estudiantil-2026",
     "to_id": "smta-guadalajara",
-    "kind": "organized_by",
+    "kind": "presented_by",
     "last_reviewed": "2026-12-12",
     "evidence": [
       {
@@ -5646,7 +5646,7 @@
     "id": "ieee-eds-cinvestav-seminar-cycle-organized-by-ieee-eds-cinvestav-zacatenco",
     "from_id": "ieee-eds-cinvestav-seminar-cycle",
     "to_id": "ieee-eds-cinvestav-zacatenco",
-    "kind": "organized_by",
+    "kind": "announced_by",
     "last_reviewed": "2026-12-12",
     "evidence": [
       {
@@ -7014,7 +7014,7 @@
     "id": "creativa-gdl-organized-by-guadalajara-emprendimiento",
     "from_id": "creativa-gdl",
     "to_id": "guadalajara-emprendimiento",
-    "kind": "organized_by",
+    "kind": "call_organized_by",
     "last_reviewed": "2026-12-12",
     "evidence": [
       {
@@ -7050,7 +7050,7 @@
     "id": "circuito-14-organized-by-sedeco-jalisco",
     "from_id": "circuito-14",
     "to_id": "sedeco-jalisco",
-    "kind": "organized_by",
+    "kind": "initiated_by",
     "last_reviewed": "2026-12-12",
     "evidence": [
       {
@@ -7158,7 +7158,7 @@
     "id": "cunorte-hackathon-excel-hosted-by-cunorte",
     "from_id": "cunorte-hackathon-excel",
     "to_id": "cunorte",
-    "kind": "hosted_by",
+    "kind": "held_at",
     "last_reviewed": "2026-12-12",
     "evidence": [
       {
