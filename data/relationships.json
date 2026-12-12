@@ -3328,5 +3328,167 @@
         "note": "Government reports council organized event."
       }
     ]
+  },
+  {
+    "id": "micai-organized_by-smia-ai",
+    "from_id": "micai",
+    "to_id": "smia-ai",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-micai",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Annual organizer."
+      }
+    ]
+  },
+  {
+    "id": "micai-2026-part_of-micai",
+    "from_id": "micai-2026",
+    "to_id": "micai",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-micai-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "25th edition."
+      }
+    ]
+  },
+  {
+    "id": "micai-2026-organized_by-smia-ai",
+    "from_id": "micai-2026",
+    "to_id": "smia-ai",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-micai-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Joint organizer."
+      }
+    ]
+  },
+  {
+    "id": "congreso-aniei-organized_by-aniei",
+    "from_id": "congreso-aniei",
+    "to_id": "aniei",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-congreso-aniei",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Association congress."
+      }
+    ]
+  },
+  {
+    "id": "congreso-aniei-2026-part_of-congreso-aniei",
+    "from_id": "congreso-aniei-2026",
+    "to_id": "congreso-aniei",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-congreso-aniei-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Dated edition."
+      }
+    ]
+  },
+  {
+    "id": "devfest-guadalajara-2026-part_of-devfest",
+    "from_id": "devfest-guadalajara-2026",
+    "to_id": "devfest",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-devfest-guadalajara-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Local edition."
+      }
+    ]
+  },
+  {
+    "id": "devfest-guadalajara-2026-organized_by-gdg-guadalajara",
+    "from_id": "devfest-guadalajara-2026",
+    "to_id": "gdg-guadalajara",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-devfest-guadalajara-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Local chapter organizer."
+      }
+    ]
+  },
+  {
+    "id": "devfest-campeche-2026-part_of-devfest",
+    "from_id": "devfest-campeche-2026",
+    "to_id": "devfest",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-devfest-campeche-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Local edition."
+      }
+    ]
+  },
+  {
+    "id": "devfest-campeche-2026-organized_by-gdg-campeche",
+    "from_id": "devfest-campeche-2026",
+    "to_id": "gdg-campeche",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-devfest-campeche-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Local chapter organizer."
+      }
+    ]
   }
 ]

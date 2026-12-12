@@ -2973,5 +2973,68 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-12",
     "note": "October 2026 outreach involving schools in Jerez."
+  },
+  {
+    "id": "s-micai",
+    "url": "https://micai.org/2026/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Annual peer-reviewed AI conference organized by SMIA since 2000."
+  },
+  {
+    "id": "s-micai-2026",
+    "url": "https://micai.org/2026/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "25th edition at Tec de Monterrey Campus Chihuahua; participation corroborated by university report."
+  },
+  {
+    "id": "s-congreso-aniei",
+    "url": "https://www.aniei.org.mx/eventos-aniei/congreso-nacional-e-internacional/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Recurring academic computing congress."
+  },
+  {
+    "id": "s-congreso-aniei-2026",
+    "url": "https://www.cuc.udg.mx/node/4375",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Host university reports inauguration; dates are published congress schedule."
+  },
+  {
+    "id": "s-devfest",
+    "url": "https://developers.google.com/community/devfest/faq",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Worldwide community-led conference series independently hosted by local GDG chapters."
+  },
+  {
+    "id": "s-devfest-guadalajara-2026",
+    "url": "https://gdg.community.dev/events/details/google-gdg-guadalajara-presents-devfest-2026/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Organizer advertised AI, cloud and web development conference at CUGDL; occurrence not independently confirmed."
+  },
+  {
+    "id": "s-micai-2026-up-report",
+    "url": "https://www.up.edu.mx/noticias/investigacion/investigadores-y-estudiantes-de-la-up-destacan-en-micai-2026/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "December 4 2026 participant university report corroborates occurrence."
+  },
+  {
+    "id": "s-aniei-2026-participation",
+    "url": "https://transparenciafocalizada.qroo.gob.mx/comisionesabiertas-27-octubre-1-noviembre-asistencia-xxxix-congreso-nacional-y-xxv-congreso",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Government travel report corroborates congress participation; travel dates not event dates."
+  },
+  {
+    "id": "s-aniei-2026-programming",
+    "url": "https://www.aniei.org.mx/eventos-aniei/congreso-nacional-e-internacional/concurso-de-programacion-aniei-2026-2/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "ANIEI and ICPC México programming contest call; follow-up event candidate."
   }
 ]

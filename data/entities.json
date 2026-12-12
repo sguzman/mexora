@@ -10948,5 +10948,278 @@
         "note": "Fourth research center meeting reported August 28 2026 at Quantum."
       }
     ]
+  },
+  {
+    "id": "micai",
+    "name": "Mexican International Conference on Artificial Intelligence (MICAI)",
+    "kind": "conference_series",
+    "description": "Annual peer-reviewed AI conference organized by SMIA since 2000.",
+    "topics": [
+      "AI",
+      "research"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://micai.org/2026/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-micai",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope",
+          "website"
+        ],
+        "note": "Annual peer-reviewed AI conference organized by SMIA since 2000."
+      }
+    ]
+  },
+  {
+    "id": "micai-2026",
+    "name": "MICAI 2026",
+    "kind": "event_edition",
+    "description": "25th edition at Tec de Monterrey Campus Chihuahua; participation corroborated by university report.",
+    "topics": [
+      "AI",
+      "research"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Chihuahua",
+        "city": "Chihuahua",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Published edition venue city"
+      }
+    ],
+    "website": "https://micai.org/2026/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-micai-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope",
+          "website",
+          "locations",
+          "start_date",
+          "end_date"
+        ],
+        "note": "25th edition at Tec de Monterrey Campus Chihuahua; participation corroborated by university report."
+      },
+      {
+        "source_id": "s-micai-2026-up-report",
+        "fields": [
+          "description"
+        ],
+        "note": "Participant report corroborates occurrence."
+      }
+    ],
+    "start_date": "2026-11-02",
+    "end_date": "2026-11-06"
+  },
+  {
+    "id": "congreso-aniei",
+    "name": "Congreso Nacional e Internacional de Informática y Computación ANIEI",
+    "kind": "conference_series",
+    "description": "Recurring academic computing congress.",
+    "topics": [
+      "computing",
+      "technical education"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://www.aniei.org.mx/eventos-aniei/congreso-nacional-e-internacional/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-congreso-aniei",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope",
+          "website"
+        ],
+        "note": "Recurring academic computing congress."
+      }
+    ]
+  },
+  {
+    "id": "congreso-aniei-2026",
+    "name": "XXXIX Congreso Nacional y XXV Internacional de Informática y Computación ANIEI 2026",
+    "kind": "event_edition",
+    "description": "Host university reports inauguration; dates are published congress schedule.",
+    "topics": [
+      "computing",
+      "technical education"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Puerto Vallarta",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Published edition venue city"
+      }
+    ],
+    "website": "https://www.cuc.udg.mx/node/4375",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-congreso-aniei-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope",
+          "website",
+          "locations",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Host university reports inauguration; dates are published congress schedule."
+      },
+      {
+        "source_id": "s-aniei-2026-participation",
+        "fields": [
+          "description"
+        ],
+        "note": "Government report corroborates participation."
+      }
+    ],
+    "start_date": "2026-10-28",
+    "end_date": "2026-10-30"
+  },
+  {
+    "id": "devfest",
+    "name": "DevFest",
+    "kind": "conference_series",
+    "description": "Worldwide community-led conference series independently hosted by local GDG chapters.",
+    "topics": [
+      "computing",
+      "technical education"
+    ],
+    "scope": "international",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [],
+    "website": "https://developers.google.com/community/devfest/faq",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-devfest",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope",
+          "website"
+        ],
+        "note": "Worldwide community-led conference series independently hosted by local GDG chapters."
+      }
+    ]
+  },
+  {
+    "id": "devfest-guadalajara-2026",
+    "name": "DevFest Guadalajara 2026",
+    "kind": "event_edition",
+    "description": "Organizer advertised AI, cloud and web development conference at CUGDL; occurrence not independently confirmed.",
+    "topics": [
+      "computing",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Jalisco",
+        "city": "Guadalajara",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Published edition venue city"
+      }
+    ],
+    "website": "https://gdg.community.dev/events/details/google-gdg-guadalajara-presents-devfest-2026/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-devfest-guadalajara-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope",
+          "website",
+          "locations",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Organizer advertised AI, cloud and web development conference at CUGDL; occurrence not independently confirmed."
+      }
+    ],
+    "start_date": "2026-11-21",
+    "end_date": "2026-11-21"
+  },
+  {
+    "id": "devfest-campeche-2026",
+    "name": "DevFest Campeche 2026",
+    "kind": "event_edition",
+    "description": "Organizer advertised talks and AI/cloud workshops at Campeche XXI convention center; occurrence not independently confirmed.",
+    "topics": [
+      "computing",
+      "technical education"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Campeche",
+        "city": "San Francisco de Campeche",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Published edition venue city"
+      }
+    ],
+    "website": "https://www.devfestcampeche.com/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-devfest-campeche-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "scope",
+          "website",
+          "locations",
+          "start_date",
+          "end_date"
+        ],
+        "note": "Organizer advertised talks and AI/cloud workshops at Campeche XXI convention center; occurrence not independently confirmed."
+      }
+    ],
+    "start_date": "2026-11-14",
+    "end_date": "2026-11-14"
   }
 ]
