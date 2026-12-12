@@ -4660,5 +4660,365 @@
         "note": "Listed in national festival directory."
       }
     ]
+  },
+  {
+    "id": "python-cdmx-lists-as-friendly-community-pymty",
+    "from_id": "python-cdmx",
+    "to_id": "pymty",
+    "kind": "lists_as_friendly_community",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-python-cdmx-friends",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Directory designation only; not formal affiliation."
+      }
+    ]
+  },
+  {
+    "id": "python-cdmx-lists-as-friendly-community-pythonistas-gdl",
+    "from_id": "python-cdmx",
+    "to_id": "pythonistas-gdl",
+    "kind": "lists_as_friendly_community",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-python-cdmx-friends",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Directory designation only; not formal affiliation."
+      }
+    ]
+  },
+  {
+    "id": "python-cdmx-lists-as-friendly-community-pyladies-cuernavaca",
+    "from_id": "python-cdmx",
+    "to_id": "pyladies-cuernavaca",
+    "kind": "lists_as_friendly_community",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-python-cdmx-friends",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Directory designation only; not formal affiliation."
+      }
+    ]
+  },
+  {
+    "id": "python-cdmx-lists-as-friendly-community-ajolotes-nube",
+    "from_id": "python-cdmx",
+    "to_id": "ajolotes-nube",
+    "kind": "lists_as_friendly_community",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-python-cdmx-friends",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Directory designation only; not formal affiliation."
+      }
+    ]
+  },
+  {
+    "id": "python-cdmx-lists-as-friendly-community-rustmx",
+    "from_id": "python-cdmx",
+    "to_id": "rustmx",
+    "kind": "lists_as_friendly_community",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-python-cdmx-friends",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Directory designation only; not formal affiliation."
+      }
+    ]
+  },
+  {
+    "id": "python-cdmx-lists-as-friendly-community-enchiladas-devops",
+    "from_id": "python-cdmx",
+    "to_id": "enchiladas-devops",
+    "kind": "lists_as_friendly_community",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-python-cdmx-friends",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Directory designation only; not formal affiliation."
+      }
+    ]
+  },
+  {
+    "id": "python-cdmx-lists-as-friendly-community-salamandra-devs",
+    "from_id": "python-cdmx",
+    "to_id": "salamandra-devs",
+    "kind": "lists_as_friendly_community",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-python-cdmx-friends",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Directory designation only; not formal affiliation."
+      }
+    ]
+  },
+  {
+    "id": "python-cdmx-lists-as-friendly-community-pytalavera",
+    "from_id": "python-cdmx",
+    "to_id": "pytalavera",
+    "kind": "lists_as_friendly_community",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-python-cdmx-friends",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Directory designation only; not formal affiliation."
+      }
+    ]
+  },
+  {
+    "id": "python-cdmx-lists-as-friendly-community-lidsol",
+    "from_id": "python-cdmx",
+    "to_id": "lidsol",
+    "kind": "lists_as_friendly_community",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-python-cdmx-friends",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Directory designation only; not formal affiliation."
+      }
+    ]
+  },
+  {
+    "id": "python-cdmx-lists-as-friendly-community-sudo-fciencias",
+    "from_id": "python-cdmx",
+    "to_id": "sudo-fciencias",
+    "kind": "lists_as_friendly_community",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-python-cdmx-friends",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Directory designation only; not formal affiliation."
+      }
+    ]
+  },
+  {
+    "id": "python-cdmx-lists-as-friendly-community-fedora-mexico",
+    "from_id": "python-cdmx",
+    "to_id": "fedora-mexico",
+    "kind": "lists_as_friendly_community",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-python-cdmx-friends",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Directory designation only; not formal affiliation."
+      }
+    ]
+  },
+  {
+    "id": "gulag-congreso-2024-part-of-gulag-congreso-software-libre",
+    "from_id": "gulag-congreso-2024",
+    "to_id": "gulag-congreso-software-libre",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-gulag-events",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer congress announcement."
+      }
+    ]
+  },
+  {
+    "id": "gulag-congreso-2024-organized-by-gulag",
+    "from_id": "gulag-congreso-2024",
+    "to_id": "gulag",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-gulag-events",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "GULAG issued the announcement."
+      }
+    ]
+  },
+  {
+    "id": "gulag-congreso-2026-part-of-gulag-congreso-software-libre",
+    "from_id": "gulag-congreso-2026",
+    "to_id": "gulag-congreso-software-libre",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-gulag-congreso-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer congress announcement."
+      }
+    ]
+  },
+  {
+    "id": "gulag-congreso-2026-organized-by-gulag",
+    "from_id": "gulag-congreso-2026",
+    "to_id": "gulag",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-gulag-congreso-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "GULAG issued the announcement."
+      }
+    ]
+  },
+  {
+    "id": "pycon-latam-2024-part-of-pycon-latam",
+    "from_id": "pycon-latam-2024",
+    "to_id": "pycon-latam",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-pycon-latam-2024",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer edition site."
+      }
+    ]
+  },
+  {
+    "id": "gnome-ccoss-2026-part-of-ccoss",
+    "from_id": "gnome-ccoss-2026",
+    "to_id": "ccoss",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-gnome-ccoss-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Joint event program."
+      }
+    ]
+  },
+  {
+    "id": "gnome-ccoss-2026-part-of-gnome-latam",
+    "from_id": "gnome-ccoss-2026",
+    "to_id": "gnome-latam",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-gnome-ccoss-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Joint event program."
+      }
+    ]
+  },
+  {
+    "id": "gnome-ccoss-2026-held-at-universidad-anahuac-mayab",
+    "from_id": "gnome-ccoss-2026",
+    "to_id": "universidad-anahuac-mayab",
+    "kind": "held_at",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-gnome-ccoss-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Organizer names university venue."
+      }
+    ]
+  },
+  {
+    "id": "ieee-mexico-council-promotes-gnome-ccoss-2026",
+    "from_id": "ieee-mexico-council",
+    "to_id": "gnome-ccoss-2026",
+    "kind": "promotes",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-ieee-gnome-ccoss-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Council published event listing; sponsorship not inferred."
+      }
+    ]
   }
 ]
