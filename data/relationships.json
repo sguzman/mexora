@@ -4102,5 +4102,329 @@
         "note": "University publishing the program for its free-software symposium."
       }
     ]
+  },
+  {
+    "id": "flisol-lapaz-bcs-2026-part-of-flisol-mexico-2026",
+    "from_id": "flisol-lapaz-bcs-2026",
+    "to_id": "flisol-mexico-2026",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-lapaz-bcs-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed local edition in national festival."
+      }
+    ]
+  },
+  {
+    "id": "flisol-lapaz-bcs-2026-organized-by-uabcs-dasc",
+    "from_id": "flisol-lapaz-bcs-2026",
+    "to_id": "uabcs-dasc",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-lapaz-bcs-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Local program identifies organizer or organizing institutional unit."
+      }
+    ]
+  },
+  {
+    "id": "flisol-el-rule-2026-part-of-flisol-mexico-2026",
+    "from_id": "flisol-el-rule-2026",
+    "to_id": "flisol-mexico-2026",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-el-rule-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed local edition in national festival."
+      }
+    ]
+  },
+  {
+    "id": "flisol-el-rule-2026-organized-by-cdmx-infraestructura-cultural-tecnologica",
+    "from_id": "flisol-el-rule-2026",
+    "to_id": "cdmx-infraestructura-cultural-tecnologica",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-el-rule-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Local program identifies organizer or organizing institutional unit."
+      }
+    ]
+  },
+  {
+    "id": "flisol-unam-2026-part-of-flisol-mexico-2026",
+    "from_id": "flisol-unam-2026",
+    "to_id": "flisol-mexico-2026",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-unam-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed local edition in national festival."
+      }
+    ]
+  },
+  {
+    "id": "flisol-unam-2026-organized-by-lidsol",
+    "from_id": "flisol-unam-2026",
+    "to_id": "lidsol",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-unam-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Local program identifies organizer or organizing institutional unit."
+      }
+    ]
+  },
+  {
+    "id": "flisol-tesoem-2026-part-of-flisol-mexico-2026",
+    "from_id": "flisol-tesoem-2026",
+    "to_id": "flisol-mexico-2026",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-tesoem-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed local edition in national festival."
+      }
+    ]
+  },
+  {
+    "id": "flisol-tesoem-2026-organized-by-tesoem",
+    "from_id": "flisol-tesoem-2026",
+    "to_id": "tesoem",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-tesoem-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Local program identifies organizer or organizing institutional unit."
+      }
+    ]
+  },
+  {
+    "id": "flisol-toluca-2026-part-of-flisol-mexico-2026",
+    "from_id": "flisol-toluca-2026",
+    "to_id": "flisol-mexico-2026",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-toluca-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed local edition in national festival."
+      }
+    ]
+  },
+  {
+    "id": "flisol-toluca-2026-organized-by-tecnm-toluca",
+    "from_id": "flisol-toluca-2026",
+    "to_id": "tecnm-toluca",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-toluca-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Local program identifies organizer or organizing institutional unit."
+      }
+    ]
+  },
+  {
+    "id": "flisol-ecatepec-2026-part-of-flisol-mexico-2026",
+    "from_id": "flisol-ecatepec-2026",
+    "to_id": "flisol-mexico-2026",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-ecatepec-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed local edition in national festival."
+      }
+    ]
+  },
+  {
+    "id": "flisol-ecatepec-2026-organized-by-ehekatl",
+    "from_id": "flisol-ecatepec-2026",
+    "to_id": "ehekatl",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-ecatepec-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Local program identifies organizer or organizing institutional unit."
+      }
+    ]
+  },
+  {
+    "id": "flisol-boca-del-rio-2026-part-of-flisol-mexico-2026",
+    "from_id": "flisol-boca-del-rio-2026",
+    "to_id": "flisol-mexico-2026",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-boca-del-rio-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed local edition in national festival."
+      }
+    ]
+  },
+  {
+    "id": "flisol-boca-del-rio-2026-organized-by-uv-fiee",
+    "from_id": "flisol-boca-del-rio-2026",
+    "to_id": "uv-fiee",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-boca-del-rio-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Local program identifies organizer or organizing institutional unit."
+      }
+    ]
+  },
+  {
+    "id": "flisol-chalco-2026-part-of-flisol-mexico-2026",
+    "from_id": "flisol-chalco-2026",
+    "to_id": "flisol-mexico-2026",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-chalco-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed local edition in national festival."
+      }
+    ]
+  },
+  {
+    "id": "flisol-chalco-2026-organized-by-tescha",
+    "from_id": "flisol-chalco-2026",
+    "to_id": "tescha",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-chalco-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Local program identifies organizer or organizing institutional unit."
+      }
+    ]
+  },
+  {
+    "id": "flisol-linuxcabal-2026-part-of-flisol-mexico-2026",
+    "from_id": "flisol-linuxcabal-2026",
+    "to_id": "flisol-mexico-2026",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-linuxcabal-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Listed local edition in national festival."
+      }
+    ]
+  },
+  {
+    "id": "flisol-linuxcabal-2026-organized-by-linuxcabal",
+    "from_id": "flisol-linuxcabal-2026",
+    "to_id": "linuxcabal",
+    "kind": "organized_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-flisol-linuxcabal-2026",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Local program identifies organizer or organizing institutional unit."
+      }
+    ]
   }
 ]
