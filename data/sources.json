@@ -3883,5 +3883,19 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-12",
     "note": "Institutional event page lists hackathon; publishing role only."
+  },
+  {
+    "id": "s-anfei-umai-2024",
+    "url": "https://www.anfei.mx/noticias/anfei-levanta-la-mano-por-el-pais-y-los-ingenieros-junto-con-la-umai/",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-12",
+    "note": "ANFEI explicitly identifies itself among UMAI members at the January 31, 2024 assembly; indexed text."
+  },
+  {
+    "id": "s-anfei-umai-2026",
+    "url": "https://www.anfei.mx/noticias/anfei-fortalece-su-participacion-en-la-umai-y-la-vinculacion-entre-organizaciones-de-ingenieria/",
+    "kind": "primary_institutional_site",
+    "accessed_on": "2026-12-12",
+    "note": "ANFEI reports participation at a 2026 UMAI assembly; indexed text."
   }
 ]

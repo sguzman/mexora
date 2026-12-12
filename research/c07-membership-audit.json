@@ -1,0 +1,544 @@
+{
+  "date": "2026-12-12",
+  "basis": "Stored notes with targeted indexed primary-source checks; not full live re-verification.",
+  "changes": [
+    {
+      "id": "canieti-occidente-member-of-ccij",
+      "previous_kind": "member_of",
+      "new_kind": "member_of",
+      "rationale": "Council directory corroborates profile; legal membership terms not independently checked.",
+      "evidence": [
+        {
+          "source_id": "s-ccij-canieti",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Council member profile."
+        },
+        {
+          "source_id": "s-ccij-directory-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Fresh indexed governing council directory names institution."
+        }
+      ]
+    },
+    {
+      "id": "cadelec-member-of-ccij",
+      "previous_kind": "member_of",
+      "new_kind": "member_of",
+      "rationale": "Council directory corroborates profile; legal membership terms not independently checked.",
+      "evidence": [
+        {
+          "source_id": "s-industriales-cadelec",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Council association profile."
+        },
+        {
+          "source_id": "s-ccij-directory-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Fresh indexed governing council directory names institution."
+        }
+      ]
+    },
+    {
+      "id": "ccias-member-of-ccij",
+      "previous_kind": "member_of",
+      "new_kind": "member_of",
+      "rationale": "Retained on stored evidence; no independent re-verification in this pass.",
+      "evidence": [
+        {
+          "source_id": "s-ccij-directory-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed on council's institutional directory."
+        }
+      ]
+    },
+    {
+      "id": "index-occidente-member-of-ccij",
+      "previous_kind": "member_of",
+      "new_kind": "member_of",
+      "rationale": "Retained on stored evidence; no independent re-verification in this pass.",
+      "evidence": [
+        {
+          "source_id": "s-ccij-directory-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed on council's institutional directory."
+        }
+      ]
+    },
+    {
+      "id": "apiej-member-of-ccij",
+      "previous_kind": "member_of",
+      "new_kind": "member_of",
+      "rationale": "Retained on stored evidence; no independent re-verification in this pass.",
+      "evidence": [
+        {
+          "source_id": "s-ccij-directory-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed on council's institutional directory."
+        }
+      ]
+    },
+    {
+      "id": "aisac-member-of-ccij",
+      "previous_kind": "member_of",
+      "new_kind": "member_of",
+      "rationale": "Retained on stored evidence; no independent re-verification in this pass.",
+      "evidence": [
+        {
+          "source_id": "s-ccij-directory-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed on council's institutional directory."
+        }
+      ]
+    },
+    {
+      "id": "hacking-hub-partnered-with-sicyt-jalisco",
+      "previous_kind": "partnered_with",
+      "new_kind": "reported_alliance",
+      "rationale": "Organizer's stored alliance claim lacks verified timing or agreement; no formal partnership inferred.",
+      "evidence": [
+        {
+          "source_id": "s-hacking-hub",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Organizer describes state ministry alliance; historical timing not verified."
+        }
+      ]
+    },
+    {
+      "id": "amicee-member-of-umai",
+      "previous_kind": "member_of",
+      "new_kind": "member_of",
+      "rationale": "Retained on stored evidence; no independent re-verification in this pass.",
+      "evidence": [
+        {
+          "source_id": "s-umai-members",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed in official member directory."
+        }
+      ]
+    },
+    {
+      "id": "fecime-member-of-umai",
+      "previous_kind": "member_of",
+      "new_kind": "member_of",
+      "rationale": "Retained on stored evidence; no independent re-verification in this pass.",
+      "evidence": [
+        {
+          "source_id": "s-umai-members",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed in official member directory."
+        }
+      ]
+    },
+    {
+      "id": "anfei-associated-with-umai",
+      "previous_kind": "associated_with",
+      "new_kind": "member_of",
+      "rationale": "Explicit dated membership statement plus later participation.",
+      "evidence": [
+        {
+          "source_id": "s-anfei-umai",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "ANFEI reports participation; formal membership not inferred."
+        },
+        {
+          "source_id": "s-anfei-umai-2024",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Explicit self-reported membership in January 2024."
+        },
+        {
+          "source_id": "s-anfei-umai-2026",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Later assembly participation corroborates continuing institutional involvement, not independent roster confirmation."
+        }
+      ]
+    },
+    {
+      "id": "amcid-member-of-fiadi",
+      "previous_kind": "member_of",
+      "new_kind": "member_of",
+      "rationale": "Retained on stored evidence; no independent re-verification in this pass.",
+      "evidence": [
+        {
+          "source_id": "s-fiadi-amcid",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Federation lists AMCID under name variant; academy legal name retained."
+        }
+      ]
+    },
+    {
+      "id": "ujai-member-of-umai",
+      "previous_kind": "member_of",
+      "new_kind": "member_of",
+      "rationale": "Retained on stored evidence; no independent re-verification in this pass.",
+      "evidence": [
+        {
+          "source_id": "s-umai-members",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed engineering umbrella member."
+        }
+      ]
+    },
+    {
+      "id": "claut-jalisco-member-of-redcam",
+      "previous_kind": "member_of",
+      "new_kind": "member_of",
+      "rationale": "Official network homepage corroborates earlier announcement; indexed evidence.",
+      "evidence": [
+        {
+          "source_id": "s-redcam-member-announcement",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Network announcement lists Jalisco cluster; current roster should be refreshed during C04."
+        },
+        {
+          "source_id": "s-redcam-ciac",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Fresh indexed official REDCAM homepage identifies Jalisco cluster among member logos."
+        }
+      ]
+    },
+    {
+      "id": "red-ecos-associated-with-sectei-cdmx",
+      "previous_kind": "associated_with",
+      "new_kind": "associated_with",
+      "rationale": "Weak association retained; no stronger role established.",
+      "evidence": [
+        {
+          "source_id": "s-ecos-industrial",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Official ministry working group site."
+        }
+      ]
+    },
+    {
+      "id": "ciac-member-of-redcam",
+      "previous_kind": "member_of",
+      "new_kind": "member_of",
+      "rationale": "Retained on stored evidence; no independent re-verification in this pass.",
+      "evidence": [
+        {
+          "source_id": "s-redcam-ciac",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed in current national network directory."
+        }
+      ]
+    },
+    {
+      "id": "claut-metropolitano-member-of-redcam",
+      "previous_kind": "member_of",
+      "new_kind": "member_of",
+      "rationale": "Retained on stored evidence; no independent re-verification in this pass.",
+      "evidence": [
+        {
+          "source_id": "s-redcam-edomex-roster",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Directory uses former name, reconciled through cluster's own about page."
+        }
+      ]
+    },
+    {
+      "id": "cluster-puebla-tic-member-of-mxti",
+      "previous_kind": "member_of",
+      "new_kind": "member_of",
+      "rationale": "Retained on stored evidence; no independent re-verification in this pass.",
+      "evidence": [
+        {
+          "source_id": "s-cluster-puebla-tic",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Cluster self-identifies membership in national software cluster council."
+        }
+      ]
+    },
+    {
+      "id": "cluster-puebla-tic-member-of-canieti",
+      "previous_kind": "member_of",
+      "new_kind": "member_of",
+      "rationale": "Retained on stored evidence; no independent re-verification in this pass.",
+      "evidence": [
+        {
+          "source_id": "s-cluster-puebla-tic",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Cluster self-identifies membership in CANIETI."
+        }
+      ]
+    },
+    {
+      "id": "cluster-automotriz-slp-member-of-redcam",
+      "previous_kind": "member_of",
+      "new_kind": "member_of",
+      "rationale": "Retained on stored evidence; no independent re-verification in this pass.",
+      "evidence": [
+        {
+          "source_id": "s-redcam-slp",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Listed national network member."
+        }
+      ]
+    },
+    {
+      "id": "red-ecos-qroo-associated-with-coqhcyt",
+      "previous_kind": "associated_with",
+      "new_kind": "associated_with",
+      "rationale": "Weak association retained; no stronger role established.",
+      "evidence": [
+        {
+          "source_id": "s-red-ecos-qroo",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Council represented in installation announcement; governance not inferred."
+        }
+      ]
+    },
+    {
+      "id": "ott-uv-member-of-red-votcyt",
+      "previous_kind": "member_of",
+      "new_kind": "historical_member_of",
+      "rationale": "2022 institutional membership confirmed in indexed UV article; current status not established.",
+      "evidence": [
+        {
+          "source_id": "s-votcyt-2022-roster",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "2022 participation and election as secretary; present membership unverified."
+        }
+      ]
+    },
+    {
+      "id": "smta-guadalajara-chapter-of-smta",
+      "previous_kind": "chapter_of",
+      "new_kind": "chapter_of",
+      "rationale": "Retained on stored evidence; no independent re-verification in this pass.",
+      "evidence": [
+        {
+          "source_id": "s-smta-gdl-chapter",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Official chapter directory."
+        }
+      ]
+    },
+    {
+      "id": "smta-juarez-chapter-of-smta",
+      "previous_kind": "chapter_of",
+      "new_kind": "chapter_of",
+      "rationale": "Retained on stored evidence; no independent re-verification in this pass.",
+      "evidence": [
+        {
+          "source_id": "s-smta-juarez-chapter",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Official chapter directory."
+        }
+      ]
+    },
+    {
+      "id": "lancad-has-constituent-unam",
+      "previous_kind": "has_constituent",
+      "new_kind": "has_constituent",
+      "rationale": "Retained on stored evidence; no independent re-verification in this pass.",
+      "evidence": [
+        {
+          "source_id": "s-lancad-organization",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Governance directory identifies this institution as one of three constituent organizations."
+        }
+      ]
+    },
+    {
+      "id": "lancad-has-constituent-uam",
+      "previous_kind": "has_constituent",
+      "new_kind": "has_constituent",
+      "rationale": "Retained on stored evidence; no independent re-verification in this pass.",
+      "evidence": [
+        {
+          "source_id": "s-lancad-organization",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Governance directory identifies this institution as one of three constituent organizations."
+        }
+      ]
+    },
+    {
+      "id": "lancad-has-constituent-cinvestav",
+      "previous_kind": "has_constituent",
+      "new_kind": "has_constituent",
+      "rationale": "Retained on stored evidence; no independent re-verification in this pass.",
+      "evidence": [
+        {
+          "source_id": "s-lancad-organization",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Governance directory identifies this institution as one of three constituent organizations."
+        }
+      ]
+    },
+    {
+      "id": "lns-has-consortium-member-buap",
+      "previous_kind": "has_consortium_member",
+      "new_kind": "has_consortium_member",
+      "rationale": "Indexed introduction only; current governance not independently verified.",
+      "evidence": [
+        {
+          "source_id": "s-lns-consortium",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Indexed introduction names consortium member."
+        }
+      ]
+    },
+    {
+      "id": "lns-has-consortium-member-inaoe",
+      "previous_kind": "has_consortium_member",
+      "new_kind": "has_consortium_member",
+      "rationale": "Indexed introduction only; current governance not independently verified.",
+      "evidence": [
+        {
+          "source_id": "s-lns-consortium",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Indexed introduction names consortium member."
+        }
+      ]
+    },
+    {
+      "id": "lns-has-consortium-member-unach",
+      "previous_kind": "has_consortium_member",
+      "new_kind": "has_consortium_member",
+      "rationale": "Indexed introduction only; current governance not independently verified.",
+      "evidence": [
+        {
+          "source_id": "s-lns-consortium",
+          "fields": [
+            "kind",
+            "from_id",
+            "to_id"
+          ],
+          "note": "Indexed introduction names consortium member."
+        }
+      ]
+    }
+  ]
+}
