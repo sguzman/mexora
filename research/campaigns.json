@@ -57,13 +57,13 @@
     "id": "C09",
     "name": "Map and graph",
     "acceptance": "Geographic precision-aware map and organization relationship graph",
-    "status": "active"
+    "status": "complete"
   },
   {
     "id": "C10",
     "name": "Participation and opportunities",
     "acceptance": "Public calls, memberships, workshops, grants and collaboration routes; no outreach without approval",
-    "status": "queued"
+    "status": "active"
   },
   {
     "id": "C11",

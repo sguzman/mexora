@@ -1,0 +1,3 @@
+# C09 closeout — 2026-12-12
+
+CI #91 passed registry, geographic, model and Chromium tests. User approved visual presentation and reported enabling GitHub Pages. Expected project URL: https://sguzman.github.io/mexora/ . Pages settings endpoint unavailable through connector; independent live HTTP verification pending. No hosting settings changed by agent. C09 complete: state-level reference atlas, shared filters, unknown-location alternative, directed relationship explorer with evidence and profiles. No institutional coordinates inferred. Comprehensive accessibility audit remains outside smoke coverage. C10 active: participation and opportunities, no outreach or registration without approval.

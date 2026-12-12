@@ -18,3 +18,8 @@ Mexico nationwide, including local and national groups, regional chapters and on
 
 ## Directory preview
 Run `python3 -m http.server 8000` from the repository root and open <http://localhost:8000/>. See [directory implementation](docs/DIRECTORY.md).
+
+## Hosted directory
+[Mexora on GitHub Pages](https://sguzman.github.io/mexora/)
+
+The owner enabled GitHub Pages; the application uses relative asset paths and requires no backend.
