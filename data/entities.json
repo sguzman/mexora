@@ -16174,7 +16174,7 @@
     "id": "ciatej",
     "name": "Centro de Investigación y Asistencia en Tecnología y Diseño",
     "kind": "research_institution",
-    "description": "Public research center listed in SECIHTI's institutional directory; detailed external service review pending.",
+    "description": "Applied technology research center; indexed institutional technology-transfer page describes industrial R&D, licensing and entrepreneurship services.",
     "topics": [
       "applied technology"
     ],
@@ -16203,6 +16203,13 @@
           "website"
         ],
         "note": "Public research center listed in SECIHTI's institutional directory; detailed external service review pending."
+      },
+      {
+        "source_id": "s-ciatej-transfer",
+        "fields": [
+          "description"
+        ],
+        "note": "Applied technology research center; indexed institutional technology-transfer page describes industrial R&D, licensing and entrepreneurship services."
       }
     ]
   },
@@ -16390,7 +16397,7 @@
     "id": "cimat",
     "name": "Centro de Investigación en Matemáticas A.C.",
     "kind": "research_institution",
-    "description": "Public research center listed in SECIHTI's institutional directory; detailed external service review pending.",
+    "description": "Public mathematical research center with indexed institutional descriptions of applied mathematical services, optimization, data science, HPC infrastructure, training and technology transfer.",
     "topics": [
       "mathematics"
     ],
@@ -16419,6 +16426,13 @@
           "website"
         ],
         "note": "Public research center listed in SECIHTI's institutional directory; detailed external service review pending."
+      },
+      {
+        "source_id": "s-cimat-hpc-services",
+        "fields": [
+          "description"
+        ],
+        "note": "Public mathematical research center with indexed institutional descriptions of applied mathematical services, optimization, data science, HPC infrastructure, training and technology transfer."
       }
     ]
   },
@@ -16641,6 +16655,892 @@
           "topics"
         ],
         "note": "Indexed cloud training admission page."
+      }
+    ]
+  },
+  {
+    "id": "ipn-cicata-queretaro",
+    "name": "Centro de Investigación en Ciencia Aplicada y Tecnología Avanzada, Unidad Querétaro, IPN",
+    "kind": "academic_unit",
+    "description": "Institution named as representative of a national laboratory in the SECIHTI directory.",
+    "topics": [
+      "research infrastructure"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Institution named as representative of a national laboratory in the SECIHTI directory."
+      }
+    ]
+  },
+  {
+    "id": "unam-icat",
+    "name": "Instituto de Ciencias Aplicadas y Tecnología, UNAM",
+    "kind": "academic_unit",
+    "description": "Institution named as representative of a national laboratory in the SECIHTI directory.",
+    "topics": [
+      "research infrastructure"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Institution named as representative of a national laboratory in the SECIHTI directory."
+      }
+    ]
+  },
+  {
+    "id": "uaz",
+    "name": "Universidad Autónoma de Zacatecas Francisco García Salinas",
+    "kind": "academic_unit",
+    "description": "Institution named as representative of a national laboratory in the SECIHTI directory.",
+    "topics": [
+      "research infrastructure"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Institution named as representative of a national laboratory in the SECIHTI directory."
+      }
+    ]
+  },
+  {
+    "id": "unam-neurobiologia",
+    "name": "Instituto de Neurobiología, UNAM",
+    "kind": "academic_unit",
+    "description": "Institution named as representative of a national laboratory in the SECIHTI directory.",
+    "topics": [
+      "research infrastructure"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Institution named as representative of a national laboratory in the SECIHTI directory."
+      }
+    ]
+  },
+  {
+    "id": "imt",
+    "name": "Instituto Mexicano del Transporte",
+    "kind": "research_institution",
+    "description": "Institution named as representative of a national laboratory in the SECIHTI directory.",
+    "topics": [
+      "research infrastructure"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Institution named as representative of a national laboratory in the SECIHTI directory."
+      }
+    ]
+  },
+  {
+    "id": "unam-centro-complejidad",
+    "name": "Centro de Ciencias de la Complejidad, UNAM",
+    "kind": "academic_unit",
+    "description": "Institution named as representative of a national laboratory in the SECIHTI directory.",
+    "topics": [
+      "research infrastructure"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Institution named as representative of a national laboratory in the SECIHTI directory."
+      }
+    ]
+  },
+  {
+    "id": "unam-geografia",
+    "name": "Instituto de Geografía, UNAM",
+    "kind": "academic_unit",
+    "description": "Institution named as representative of a national laboratory in the SECIHTI directory.",
+    "topics": [
+      "research infrastructure"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Institution named as representative of a national laboratory in the SECIHTI directory."
+      }
+    ]
+  },
+  {
+    "id": "tecnm-ciudad-madero",
+    "name": "Instituto Tecnológico de Ciudad Madero",
+    "kind": "academic_unit",
+    "description": "Institution named as representative of a national laboratory in the SECIHTI directory.",
+    "topics": [
+      "research infrastructure"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Institution named as representative of a national laboratory in the SECIHTI directory."
+      }
+    ]
+  },
+  {
+    "id": "buap",
+    "name": "Benemérita Universidad Autónoma de Puebla",
+    "kind": "academic_unit",
+    "description": "Institution named as representative of a national laboratory in the SECIHTI directory.",
+    "topics": [
+      "research infrastructure"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Institution named as representative of a national laboratory in the SECIHTI directory."
+      }
+    ]
+  },
+  {
+    "id": "uam-iztapalapa",
+    "name": "Universidad Autónoma Metropolitana Unidad Iztapalapa",
+    "kind": "academic_unit",
+    "description": "Institution named as representative of a national laboratory in the SECIHTI directory.",
+    "topics": [
+      "research infrastructure"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Institution named as representative of a national laboratory in the SECIHTI directory."
+      }
+    ]
+  },
+  {
+    "id": "uaemex",
+    "name": "Universidad Autónoma del Estado de México",
+    "kind": "academic_unit",
+    "description": "Institution named as representative of a national laboratory in the SECIHTI directory.",
+    "topics": [
+      "research infrastructure"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Institution named as representative of a national laboratory in the SECIHTI directory."
+      }
+    ]
+  },
+  {
+    "id": "uacj",
+    "name": "Universidad Autónoma de Ciudad Juárez",
+    "kind": "academic_unit",
+    "description": "Institution named as representative of a national laboratory in the SECIHTI directory.",
+    "topics": [
+      "research infrastructure"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Institution named as representative of a national laboratory in the SECIHTI directory."
+      }
+    ]
+  },
+  {
+    "id": "lanitef",
+    "name": "Laboratorio Nacional de Investigación en Tecnologías del Frío",
+    "kind": "research_institution",
+    "description": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified.",
+    "topics": [
+      "refrigeration technology"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified."
+      }
+    ]
+  },
+  {
+    "id": "lnmg",
+    "name": "Laboratorio Nacional de Materiales Grafénicos",
+    "kind": "research_institution",
+    "description": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified.",
+    "topics": [
+      "graphene materials"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified."
+      }
+    ]
+  },
+  {
+    "id": "lancei",
+    "name": "Laboratorio Nacional Conahcyt en Electromovilidad Inteligente",
+    "kind": "research_institution",
+    "description": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified.",
+    "topics": [
+      "intelligent electromobility"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified."
+      }
+    ]
+  },
+  {
+    "id": "madit",
+    "name": "Laboratorio Nacional de Manufactura Aditiva y Digital",
+    "kind": "research_institution",
+    "description": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified.",
+    "topics": [
+      "additive manufacturing"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified."
+      }
+    ]
+  },
+  {
+    "id": "lanmib",
+    "name": "Laboratorio Nacional Conahcyt en Microtecnología y Biomems",
+    "kind": "research_institution",
+    "description": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified.",
+    "topics": [
+      "microtechnology"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified."
+      }
+    ]
+  },
+  {
+    "id": "labmyn",
+    "name": "Laboratorio Nacional de Micro y Nanofluídica",
+    "kind": "research_institution",
+    "description": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified.",
+    "topics": [
+      "microfluidics"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified."
+      }
+    ]
+  },
+  {
+    "id": "sedeam",
+    "name": "Laboratorio Nacional de Sistemas Embebidos, Diseño Electrónico Avanzado y Microsistemas",
+    "kind": "research_institution",
+    "description": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified.",
+    "topics": [
+      "embedded systems"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified."
+      }
+    ]
+  },
+  {
+    "id": "lavis",
+    "name": "Laboratorio Nacional de Visualización Científica Avanzada",
+    "kind": "research_institution",
+    "description": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified.",
+    "topics": [
+      "scientific visualization"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified."
+      }
+    ]
+  },
+  {
+    "id": "sit-log",
+    "name": "Laboratorio Nacional Sistemas de Transporte y Logística",
+    "kind": "research_institution",
+    "description": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified.",
+    "topics": [
+      "transport and logistics"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified."
+      }
+    ]
+  },
+  {
+    "id": "lncc",
+    "name": "Laboratorio Nacional en Ciencias de la Complejidad",
+    "kind": "research_institution",
+    "description": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified.",
+    "topics": [
+      "complex systems"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified."
+      }
+    ]
+  },
+  {
+    "id": "lanited",
+    "name": "Laboratorio Nacional Conahcyt de Investigación en Tecnologías Digitales",
+    "kind": "research_institution",
+    "description": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified.",
+    "topics": [
+      "digital technologies"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified."
+      }
+    ]
+  },
+  {
+    "id": "linan",
+    "name": "Laboratorio Nacional de Investigaciones en Nanociencias y Nanotecnología",
+    "kind": "research_institution",
+    "description": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified.",
+    "topics": [
+      "nanotechnology"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified."
+      }
+    ]
+  },
+  {
+    "id": "lanot",
+    "name": "Laboratorio Nacional de Observación de la Tierra",
+    "kind": "research_institution",
+    "description": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified.",
+    "topics": [
+      "earth observation"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified."
+      }
+    ]
+  },
+  {
+    "id": "lanti",
+    "name": "Laboratorio Nacional de Tecnologías de la Información",
+    "kind": "research_institution",
+    "description": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified.",
+    "topics": [
+      "information technology"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified."
+      }
+    ]
+  },
+  {
+    "id": "lns",
+    "name": "Laboratorio Nacional de Supercómputo del Sureste de México",
+    "kind": "research_institution",
+    "description": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified.",
+    "topics": [
+      "high-performance computing"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified."
+      }
+    ]
+  },
+  {
+    "id": "lancad",
+    "name": "Laboratorio Nacional de Cómputo de Alto Desempeño",
+    "kind": "research_institution",
+    "description": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified.",
+    "topics": [
+      "high-performance computing"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified."
+      }
+    ]
+  },
+  {
+    "id": "lanavex",
+    "name": "Laboratorio Nacional en Vehículos Autónomos y Exoesqueletos",
+    "kind": "research_institution",
+    "description": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified.",
+    "topics": [
+      "autonomous vehicles"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified."
+      }
+    ]
+  },
+  {
+    "id": "eicar",
+    "name": "Laboratorio Nacional Conahcyt de Enseñanza e Innovación Aplicando Cómputo de Alto Rendimiento",
+    "kind": "research_institution",
+    "description": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified.",
+    "topics": [
+      "high-performance computing"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified."
+      }
+    ]
+  },
+  {
+    "id": "lanmise",
+    "name": "Laboratorio Nacional Conahcyt en Microtecnología y Semiconductores",
+    "kind": "research_institution",
+    "description": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified.",
+    "topics": [
+      "semiconductors"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://secihti.mx/tecnologias-e-innovacion/laboratorios-nacionales/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-secihti-national-labs-2026",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Listed in the federal table of recognized or renewal-pending national laboratories. Service availability and individual recognition status not yet verified."
+      }
+    ]
+  },
+  {
+    "id": "cimat-cst",
+    "name": "Coordinación de Servicios Tecnológicos (CIMAT)",
+    "kind": "other",
+    "description": "Institutional technology-transfer unit covering applied mathematics, industrial optimization and data science. Indexed service descriptions also list HPC training and placements.",
+    "topics": [
+      "applied mathematics",
+      "data science",
+      "high-performance computing",
+      "technology transfer"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://www.cimat.mx/cst-servicios-tecnologicos/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-cimat-applied-linkage",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Institutional technology-transfer unit covering applied mathematics, industrial optimization and data science. Indexed service descriptions also list HPC training and placements."
+      },
+      {
+        "source_id": "s-cimat-cst-services",
+        "fields": [
+          "description",
+          "topics"
+        ],
+        "note": "Indexed CST service overview."
+      },
+      {
+        "source_id": "s-cimat-hpc-services",
+        "fields": [
+          "description",
+          "topics"
+        ],
+        "note": "Indexed official service page; direct open failed."
+      }
+    ]
+  },
+  {
+    "id": "cimat-industrial-problem-workshop",
+    "name": "Taller de Solución de Problemas Industriales (CIMAT)",
+    "kind": "workshop_series",
+    "description": "Historical 2016 and 2019 workshop pages describe student participation in industrial problem-solving projects. Current edition not established.",
+    "topics": [
+      "applied mathematics",
+      "industrial optimization",
+      "technical education"
+    ],
+    "scope": "national",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [],
+    "website": "https://spiacademico2019.eventos.cimat.mx/",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-cimat-industrial-workshop-2019",
+        "fields": [
+          "name",
+          "kind",
+          "description"
+        ],
+        "note": "Historical 2016 and 2019 workshop pages describe student participation in industrial problem-solving projects. Current edition not established."
+      },
+      {
+        "source_id": "s-cimat-industrial-workshop-2016",
+        "fields": [
+          "description"
+        ],
+        "note": "Ninth workshop page establishes earlier edition."
       }
     ]
   }
