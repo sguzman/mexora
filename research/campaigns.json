@@ -39,13 +39,13 @@
     "id": "C06",
     "name": "Research and industry interfaces",
     "acceptance": "Labs, universities, tech parks, accelerators and public programs with ecosystem-facing activities",
-    "status": "active"
+    "status": "complete"
   },
   {
     "id": "C07",
     "name": "Relationships",
     "acceptance": "Evidence-backed membership, chapter, organizing, venue, sponsor and partnership edges",
-    "status": "queued"
+    "status": "active"
   },
   {
     "id": "C08",
