@@ -7072,5 +7072,113 @@
         "note": "University announcement explicitly names Deska organizer."
       }
     ]
+  },
+  {
+    "id": "tecnologico-tamazula-part-of-tecmm",
+    "from_id": "tecnologico-tamazula",
+    "to_id": "tecmm",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-tsj-units",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Official campus directory identifies Tamazula academic unit."
+      }
+    ]
+  },
+  {
+    "id": "cunorte-part-of-udg",
+    "from_id": "cunorte",
+    "to_id": "udg",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-cunorte-hackathon-excel",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "University report expressly identifies CUNorte as UdeG center."
+      }
+    ]
+  },
+  {
+    "id": "cunorte-hackathon-excel-hosted-by-cunorte",
+    "from_id": "cunorte-hackathon-excel",
+    "to_id": "cunorte",
+    "kind": "hosted_by",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-cunorte-hackathon-excel",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Report identifies event at CUNorte; does not establish sole organizer."
+      }
+    ]
+  },
+  {
+    "id": "cei-cunorte-part-of-cunorte",
+    "from_id": "cei-cunorte",
+    "to_id": "cunorte",
+    "kind": "part_of",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-cei-cunorte",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "University directory identifies campus entrepreneurship center."
+      }
+    ]
+  },
+  {
+    "id": "gobierno-colotlan-participates-in-cunorte-hackathon-excel",
+    "from_id": "gobierno-colotlan",
+    "to_id": "cunorte-hackathon-excel",
+    "kind": "participates_in",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-cunorte-hackathon-gaceta",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "University newspaper identifies municipal government among challenge providers; no sponsorship inferred."
+      }
+    ]
+  },
+  {
+    "id": "solacyt-promotes-hackathon-jalisco-internacional",
+    "from_id": "solacyt",
+    "to_id": "hackathon-jalisco-internacional",
+    "kind": "promotes",
+    "last_reviewed": "2026-12-12",
+    "evidence": [
+      {
+        "source_id": "s-solacyt-hackathon-page",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Institutional event page publishes hackathon; organizer exclusivity and funding not established."
+      }
+    ]
   }
 ]
