@@ -3505,5 +3505,47 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-12",
     "note": "Institutional calendar lists November 3–4 2026 in Querétaro."
+  },
+  {
+    "id": "s-secihti-public-centers",
+    "url": "https://secihti.mx/tecnologias-e-innovacion/centros-publicos/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Federal directory lists institutional names, principal locations and websites; directory is not proof of service availability."
+  },
+  {
+    "id": "s-cidesi-nl-services",
+    "url": "https://cidesi.com/desarrollo/sede-nuevo-leon/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Regional site lists PIIT location, engineering simulation, manufacturing, prototypes, metrology and technical courses."
+  },
+  {
+    "id": "s-cidesi-trust-skills",
+    "url": "https://trusthub.cidesi.com/skills-accelerator-portal/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Hub publishes free ASU semiconductor learning route and complementary Mexican institutional activities."
+  },
+  {
+    "id": "s-infotec-placements",
+    "url": "https://educacionejecutiva.infotec.mx/es_mx/Infotec/Servicio_Social__",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Indexed institutional page describes student placements."
+  },
+  {
+    "id": "s-infotec-consulting",
+    "url": "https://educacionejecutiva.infotec.mx/consultoria",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Indexed institutional page describes ICT consulting and innovation workshops; direct open failed."
+  },
+  {
+    "id": "s-infotec-cloud",
+    "url": "https://educacionejecutiva.infotec.mx/es_mx/Infotec/Convocatoria_de_Admision_TSU",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-12",
+    "note": "Indexed institutional admission page describes cloud computing technical training."
   }
 ]
