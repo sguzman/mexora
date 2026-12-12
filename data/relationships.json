@@ -2932,5 +2932,59 @@
         "note": "Council coordinated event."
       }
     ]
+  },
+  {
+    "id": "piit-nl-associated_with-i2t2-nl",
+    "from_id": "piit-nl",
+    "to_id": "i2t2-nl",
+    "kind": "associated_with",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-i2t2-nl",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "State institute lists park in services; no legal ownership inferred."
+      }
+    ]
+  },
+  {
+    "id": "cluster-puebla-tic-member_of-mxti",
+    "from_id": "cluster-puebla-tic",
+    "to_id": "mxti",
+    "kind": "member_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cluster-puebla-tic",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Cluster self-identifies membership in national software cluster council."
+      }
+    ]
+  },
+  {
+    "id": "cluster-puebla-tic-member_of-canieti",
+    "from_id": "cluster-puebla-tic",
+    "to_id": "canieti",
+    "kind": "member_of",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cluster-puebla-tic",
+        "fields": [
+          "kind",
+          "from_id",
+          "to_id"
+        ],
+        "note": "Cluster self-identifies membership in CANIETI."
+      }
+    ]
   }
 ]

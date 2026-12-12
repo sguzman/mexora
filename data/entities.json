@@ -8983,5 +8983,532 @@
         "note": "Government reports completed 2026 summit linking technology firms to investors and international partners."
       }
     ]
+  },
+  {
+    "id": "cocyten",
+    "name": "Consejo de Ciencia y Tecnología del Estado de Nayarit (COCYTEN)",
+    "kind": "other",
+    "description": "Decentralized state science and technology council based in Tepic.",
+    "topics": [
+      "science policy",
+      "innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Nayarit",
+        "city": "Tepic",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported institutional city or service territory, not exact facility"
+      }
+    ],
+    "website": "https://www.cocyten.gob.mx/conocenos",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cocyten",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Decentralized state science and technology council based in Tepic."
+      }
+    ]
+  },
+  {
+    "id": "cenitt",
+    "name": "Centro Nayarita de Innovación y Transferencia de Tecnología A.C. (CENITT)",
+    "kind": "research_institution",
+    "description": "Technology transfer center emphasizing strategic partnerships and regional problem solving.",
+    "topics": [
+      "technology transfer",
+      "innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Nayarit",
+        "city": "Tepic",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported institutional city or service territory, not exact facility"
+      }
+    ],
+    "website": "https://cenitt.uan.mx/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cenitt",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Technology transfer center emphasizing strategic partnerships and regional problem solving."
+      }
+    ]
+  },
+  {
+    "id": "gdg-tepic",
+    "name": "GDG Tepic",
+    "kind": "community",
+    "description": "Developer community whose page advertises Dev Fest 2026 collaboration with Instituto Tecnológico de Tepic.",
+    "topics": [
+      "software",
+      "training"
+    ],
+    "scope": "local",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Nayarit",
+        "city": "Tepic",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported institutional city or service territory, not exact facility"
+      }
+    ],
+    "website": "https://gdg.community.dev/gdg-tepic/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-gdg-tepic",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Developer community whose page advertises Dev Fest 2026 collaboration with Instituto Tecnológico de Tepic."
+      }
+    ]
+  },
+  {
+    "id": "hackaton-nayarit-2025",
+    "name": "Hackatón Nayarit 2025",
+    "kind": "hackathon",
+    "description": "State education department announced student hackathon focused on educational technology; occurrence not independently confirmed.",
+    "topics": [
+      "education technology",
+      "innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Nayarit",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported institutional city or service territory, not exact facility"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-hackaton-nayarit-2025",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations"
+        ],
+        "note": "State education department announced student hackathon focused on educational technology; occurrence not independently confirmed."
+      }
+    ]
+  },
+  {
+    "id": "i2t2-nl",
+    "name": "Instituto de Innovación y Transferencia de Tecnología de Nuevo León (I2T2)",
+    "kind": "other",
+    "description": "State innovation and technology transfer institute with technology entrepreneurship services.",
+    "topics": [
+      "technology transfer",
+      "innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Nuevo León",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported institutional city or service territory, not exact facility"
+      }
+    ],
+    "website": "https://www.nl.gob.mx/es/i2t2",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-i2t2-nl",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "State innovation and technology transfer institute with technology entrepreneurship services."
+      }
+    ]
+  },
+  {
+    "id": "piit-nl",
+    "name": "Parque de Investigación e Innovación Tecnológica (PIIT)",
+    "kind": "technology_park",
+    "description": "Research and innovation park identified in state institute services; city corroborated by state investment portal.",
+    "topics": [
+      "research infrastructure",
+      "innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Nuevo León",
+        "city": "Apodaca",
+        "precision": "city",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported institutional city or service territory, not exact facility"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-piit-nl",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations"
+        ],
+        "note": "Research and innovation park identified in state institute services; city corroborated by state investment portal."
+      },
+      {
+        "source_id": "s-nl-strategic-clusters",
+        "fields": [
+          "locations"
+        ],
+        "note": "Investment portal identifies 15 strategic clusters and PIIT in Apodaca."
+      }
+    ]
+  },
+  {
+    "id": "csoftmty",
+    "name": "Consejo de Software de Nuevo León (Csoftmty)",
+    "kind": "industry_cluster",
+    "description": "Triple-helix alliance of businesses, universities and government promoting the ICT sector.",
+    "topics": [
+      "software",
+      "IT",
+      "industry collaboration"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Nuevo León",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported institutional city or service territory, not exact facility"
+      }
+    ],
+    "website": "https://csoftmty.org/nosotros/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-csoftmty",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Triple-helix alliance of businesses, universities and government promoting the ICT sector."
+      }
+    ]
+  },
+  {
+    "id": "cocitei",
+    "name": "Consejo Oaxaqueño de Ciencia, Tecnología e Innovación (COCITEI)",
+    "kind": "other",
+    "description": "State council promoting science and technology projects across public, private and research institutions.",
+    "topics": [
+      "science policy",
+      "innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Oaxaca",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported institutional city or service territory, not exact facility"
+      }
+    ],
+    "website": "https://www.oaxaca.gob.mx/detalle-portal/cocitei/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cocitei",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "State council promoting science and technology projects across public, private and research institutions."
+      }
+    ]
+  },
+  {
+    "id": "cluster-ti-oaxaca",
+    "name": "Clúster TI Oaxaca",
+    "kind": "industry_cluster",
+    "description": "Organization's public profile describes nonprofit collaboration among IT firms, educational institutions, research centers and government; operating status unconfirmed.",
+    "topics": [
+      "IT",
+      "industry collaboration"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "source_supported",
+    "locations": [
+      {
+        "state": "Oaxaca",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported institutional city or service territory, not exact facility"
+      }
+    ],
+    "website": null,
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cluster-ti-oaxaca",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations"
+        ],
+        "note": "Organization's public profile describes nonprofit collaboration among IT firms, educational institutions, research centers and government; operating status unconfirmed."
+      }
+    ]
+  },
+  {
+    "id": "secihti-puebla",
+    "name": "Secretaría de Ciencia, Humanidades, Tecnología e Innovación de Puebla",
+    "kind": "other",
+    "description": "State ministry responsible for science, humanities, technology and innovation; legislative committee documented transfer of former CONCyTEP functions.",
+    "topics": [
+      "science policy",
+      "innovation"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Puebla",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported institutional city or service territory, not exact facility"
+      }
+    ],
+    "website": "https://secihti.puebla.gob.mx/index.php/quienes-somos",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-secihti-puebla",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "State ministry responsible for science, humanities, technology and innovation; legislative committee documented transfer of former CONCyTEP functions."
+      },
+      {
+        "source_id": "s-puebla-concytep-transition",
+        "fields": [
+          "description"
+        ],
+        "note": "Legislative committee approved extinction proposal and transfer of functions; final dissolution decree not checked."
+      }
+    ]
+  },
+  {
+    "id": "cluster-puebla-tic",
+    "name": "Clúster Puebla TIC A.C.",
+    "kind": "industry_cluster",
+    "description": "Software-oriented cluster of universities and businesses with declared national institutional affiliations.",
+    "topics": [
+      "software",
+      "IT"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Puebla",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported institutional city or service territory, not exact facility"
+      }
+    ],
+    "website": "https://www.clusterpueblatic.mx/sitio/home/",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-cluster-puebla-tic",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Software-oriented cluster of universities and businesses with declared national institutional affiliations."
+      }
+    ]
+  },
+  {
+    "id": "clauz",
+    "name": "Clúster Automotriz Zona Centro (CLAUZ)",
+    "kind": "industry_cluster",
+    "description": "Automotive cluster connecting industrial actors across Puebla and Tlaxcala.",
+    "topics": [
+      "automotive",
+      "manufacturing"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Puebla",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported institutional city or service territory, not exact facility"
+      },
+      {
+        "state": "Tlaxcala",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported institutional city or service territory, not exact facility"
+      }
+    ],
+    "website": "https://www.clauz.mx/es/about-us",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-clauz",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Automotive cluster connecting industrial actors across Puebla and Tlaxcala."
+      }
+    ]
+  },
+  {
+    "id": "i-cluster-puebla",
+    "name": "I-Clúster Puebla",
+    "kind": "public_program",
+    "description": "Geographic, statistical and economic information initiative replicated in Puebla through state collaboration with INEGI.",
+    "topics": [
+      "economic geography",
+      "industrial data"
+    ],
+    "scope": "regional",
+    "status": "unknown",
+    "verification": "primary_verified",
+    "locations": [
+      {
+        "state": "Puebla",
+        "city": null,
+        "precision": "region",
+        "latitude": null,
+        "longitude": null,
+        "note": "Reported institutional city or service territory, not exact facility"
+      }
+    ],
+    "website": "https://sedetra.puebla.gob.mx/i-clusters",
+    "last_reviewed": "2026-12-11",
+    "evidence": [
+      {
+        "source_id": "s-i-cluster-puebla",
+        "fields": [
+          "name",
+          "kind",
+          "description",
+          "topics",
+          "locations",
+          "website"
+        ],
+        "note": "Geographic, statistical and economic information initiative replicated in Puebla through state collaboration with INEGI."
+      }
+    ]
   }
 ]

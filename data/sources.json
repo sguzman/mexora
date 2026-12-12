@@ -2420,5 +2420,145 @@
     "kind": "institutional_source",
     "accessed_on": "2026-12-11",
     "note": "Government reports collaboration with TecNM/Cenidet; research institution candidate."
+  },
+  {
+    "id": "s-cocyten",
+    "url": "https://www.cocyten.gob.mx/conocenos",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Decentralized state science and technology council based in Tepic."
+  },
+  {
+    "id": "s-cenitt",
+    "url": "https://cenitt.uan.mx/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Technology transfer center emphasizing strategic partnerships and regional problem solving."
+  },
+  {
+    "id": "s-gdg-tepic",
+    "url": "https://gdg.community.dev/gdg-tepic/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Developer community whose page advertises Dev Fest 2026 collaboration with Instituto Tecnológico de Tepic."
+  },
+  {
+    "id": "s-hackaton-nayarit-2025",
+    "url": "https://educa.nayarit.gob.mx/?p=7684",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State education department announced student hackathon focused on educational technology; occurrence not independently confirmed."
+  },
+  {
+    "id": "s-i2t2-nl",
+    "url": "https://www.nl.gob.mx/es/i2t2",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State innovation and technology transfer institute with technology entrepreneurship services."
+  },
+  {
+    "id": "s-piit-nl",
+    "url": "https://www.nl.gob.mx/es/i2t2",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Research and innovation park identified in state institute services; city corroborated by state investment portal."
+  },
+  {
+    "id": "s-csoftmty",
+    "url": "https://csoftmty.org/nosotros/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Triple-helix alliance of businesses, universities and government promoting the ICT sector."
+  },
+  {
+    "id": "s-cocitei",
+    "url": "https://www.oaxaca.gob.mx/detalle-portal/cocitei/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State council promoting science and technology projects across public, private and research institutions."
+  },
+  {
+    "id": "s-cluster-ti-oaxaca",
+    "url": "https://mx.linkedin.com/company/clustertioaxaca",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Organization's public profile describes nonprofit collaboration among IT firms, educational institutions, research centers and government; operating status unconfirmed."
+  },
+  {
+    "id": "s-secihti-puebla",
+    "url": "https://secihti.puebla.gob.mx/index.php/quienes-somos",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "State ministry responsible for science, humanities, technology and innovation; legislative committee documented transfer of former CONCyTEP functions."
+  },
+  {
+    "id": "s-cluster-puebla-tic",
+    "url": "https://www.clusterpueblatic.mx/sitio/home/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Software-oriented cluster of universities and businesses with declared national institutional affiliations."
+  },
+  {
+    "id": "s-clauz",
+    "url": "https://www.clauz.mx/es/about-us",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Automotive cluster connecting industrial actors across Puebla and Tlaxcala."
+  },
+  {
+    "id": "s-i-cluster-puebla",
+    "url": "https://sedetra.puebla.gob.mx/i-clusters",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Geographic, statistical and economic information initiative replicated in Puebla through state collaboration with INEGI."
+  },
+  {
+    "id": "s-cocyten-2026",
+    "url": "https://www.cocyten.gob.mx/vocaciones2026",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Official 2026 strengthening program page."
+  },
+  {
+    "id": "s-nl-strategic-clusters",
+    "url": "https://investnuevoleon.com/es/clusters/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Investment portal identifies 15 strategic clusters and PIIT in Apodaca."
+  },
+  {
+    "id": "s-puebla-concytep-transition",
+    "url": "https://congresopuebla.gob.mx/index.php?id=22043%3Aavalan-en-comisi%C3%B3n-del-congreso-extinci%C3%B3n-del-concytep-inpode-e-ipj&option=com_k2&view=item",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Legislative committee approved extinction proposal and transfer of functions; final dissolution decree not checked."
+  },
+  {
+    "id": "s-puebla-tic-mxti",
+    "url": "https://www.clusterpueblatic.mx/sitio/home1/index2.php",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Cluster describes strategic alliance with national mxTI."
+  },
+  {
+    "id": "s-puebla-tic-public-directory",
+    "url": "https://agenda2030.puebla.gob.mx/sociedad/cluster-puebla-tic-ac",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Government directory lists cluster but expressly disclaims endorsement or formal affiliation."
+  },
+  {
+    "id": "s-clauz-ibero",
+    "url": "https://www.iberopuebla.mx/noticias/vinculacion-clauz",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "University reports letter of intent for automotive training collaboration."
+  },
+  {
+    "id": "s-amiti-regional-leads",
+    "url": "https://amiti.org.mx/quienes-somos/sedes-regionales%EF%BF%BC/",
+    "kind": "institutional_source",
+    "accessed_on": "2026-12-11",
+    "note": "Regional directory identifies additional collective leads, including CLUSTEC Tlaxcala."
   }
 ]

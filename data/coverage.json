@@ -126,23 +126,31 @@
   },
   {
     "state": "Nayarit",
-    "status": "not_started",
-    "notes": []
+    "status": "reviewed",
+    "notes": [
+      "2026-12-11: bounded initial institutional and community searches. COCYTEN, CENITT, GDG Tepic and 2025 hackathon; secondary municipalities and independent industry bodies remain gaps."
+    ]
   },
   {
     "state": "Nuevo León",
-    "status": "not_started",
-    "notes": []
+    "status": "reviewed",
+    "notes": [
+      "2026-12-11: bounded initial institutional and community searches. I2T2, PIIT and Csoftmty; 15 strategic cluster directory retained for deeper discovery; existing Monterrey entities retained."
+    ]
   },
   {
     "state": "Oaxaca",
-    "status": "not_started",
-    "notes": []
+    "status": "reviewed",
+    "notes": [
+      "2026-12-11: bounded initial institutional and community searches. COCITEI and self-described IT cluster; existing Nexis Oaxaca and Oaxacaciberseguro retained; independent chapter searches inconclusive."
+    ]
   },
   {
     "state": "Puebla",
-    "status": "not_started",
-    "notes": []
+    "status": "reviewed",
+    "notes": [
+      "2026-12-11: bounded initial institutional and community searches. SECIHTI, Puebla TIC, CLAUZ and I-Clúster; former CONCyTEP transition documented at committee stage; final decree not verified; CLAUZ also serves Tlaxcala."
+    ]
   },
   {
     "state": "Querétaro",
