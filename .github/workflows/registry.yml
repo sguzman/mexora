@@ -20,6 +20,7 @@ jobs:
           node --check web/core.mjs
           node --check web/network.mjs
           node --check web/atlas.mjs
+          node --check web/opportunities.mjs
           python3 scripts/check-geography.py
           node scripts/check-directory.mjs
 

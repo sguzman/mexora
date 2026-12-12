@@ -76,6 +76,16 @@ def run():
         expect(page.locator("#state")).to_have_value("__unknown")
         page.locator("#atlas-clear").click()
         expect(page.locator("#state")).to_have_value("")
+        expect(page.locator("#op-results .opportunity").first).to_be_visible()
+        page.locator("#op-kind").select_option("funding")
+        expect(page.locator('#op-results [data-opportunity="coecytjal-ies-ci-2026-2027"]')).to_be_visible()
+        page.locator("#op-kind").select_option("")
+        page.locator("#op-query").fill("linuxeros")
+        expect(page.locator('#op-results [data-opportunity="linuxeros-join"]')).to_be_visible()
+        page.locator('#op-results [data-opportunity="linuxeros-join"]').get_by_role("button", name="View institution").click()
+        expect(page.locator("#profile-content")).to_contain_text("Participation opportunities")
+        page.keyboard.press("Escape")
+        page.locator("#op-query").fill("")
         for width in (390, 768, 1440):
             page.set_viewport_size({"width": width, "height": 900})
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), f"horizontal overflow at {width}"
